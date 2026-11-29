@@ -1,6 +1,6 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-11-28T08:23:43Z",
+ "scanned_at": "2026-11-29T07:55:57Z",
  "group_stats": {
   "linkedin:business operations": 0,
   "indeed:business operations": 0,
@@ -9,157 +9,66 @@
   "linkedin:strategy and operations": 25,
   "indeed:strategy and operations": 0,
   "linkedin:digital transformation": 25,
-  "indeed:digital transformation": 7,
+  "indeed:digital transformation": 4,
   "linkedin:AI implementation": 25,
-  "indeed:AI implementation": 7,
+  "indeed:AI implementation": 6,
   "linkedin:經營企劃": 25,
   "indeed:經營企劃": 1,
   "linkedin:策略規劃": 25,
   "indeed:策略規劃": 3,
-  "linkedin:AI導入": 25,
-  "indeed:AI導入": 0
+  "linkedin:AI導入": 10,
+  "indeed:AI導入": 6
  },
- "total_listed": 100,
- "new_count": 20,
+ "total_listed": 89,
+ "new_count": 8,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4486857309",
-   "title": "Sr. Director of Product Management",
-   "company": "Supermicro",
-   "location": "Bade District, Taoyuan City, Taiwan",
-   "datePosted": "2026-11-25",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4488109346",
-   "title": "Manager, Vertical Planning & Operations (New Experiences)",
-   "company": "Klook",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "**About Klook** We are a leading pan-regional experiences platform in Asia Pacific, purpose built to digitalize experiences and make them accessible to every traveler. Our mission is to build the digital infrastructure for the global experience economy — empowering merchants to share their passions and travelers to discover the heartbeat of each destination. We operate a mobile-first, curated platform featuring diverse experiences across global destinations. Do you share our belief in the wonders of travel? Global citizens ourselves, Klookers are not only curating memorable experiences for others but co-creating our world of joy within Klook. We work hard and play hard, up-keeping our high-performing culture as we are guided daily by our 6 core values: * Customer First * Push Boundaries * Critical Thinking * Build for Scale * Less is More * Win as One We never settle, and together, we believe in achieving greater heights and realizing endless possibilities ahead of us in the dynamic new era of travel. Care to be a part of this revolution? Join us! **About The Role** We're looking for an experienced Manager to help grow Klook's New Experiences vertical globally. You'll solve operational challenges, build scalable processes, and lead initiatives that improve commercial performance and the customer and merchant experience. The ideal candidate combines sound business judgment with hands-on execution and a strong track record of delivering measurable improvements in travel, delivery platforms, or e-commerce. **What You'll Do** * Drive vertical performance: Partner with regional and functional teams to improve commercial results and service quality across New Experiences, balancing growth, customer satisfaction, profitability, and operational efficiency. * Solve operational challenges: Identify bottlenecks across the customer and merchant journey, investigate root causes, and implement sustainable solutions. * Build for scale: Develop processes, playbooks, and automation that support growth across markets while reducing manual work and operational complexity. * Lead cross-functional initiatives: Own projects from problem definition and prioritization through implementation and performance tracking. Align stakeholders across Business Development, Operations, Customer Service, Marketing, Product, and Technology. * Shape strategy and execution: Translate the vertical's priorities into actionable roadmaps and work with regional teams to launch and scale new offerings. * Improve product and technology: Partner with Product and Technology teams to turn operational needs into improvements to merchant tools, internal workflows, and the customer booking experience. * Use data to drive decisions: Define success metrics, establish performance monitoring, and translate insights into actions across supply coverage, availability, pricing, conversion, service quality, and costs. **What You'll Need** * At least 5 years of relevant experience in business operations, strategy and operations, program management, category management, or a related role. * A strong track record of solving complex operational problems and scaling processes, with measurable improvements in efficiency, service quality, customer experience, or business performance. * Experience in travel or an OTA, delivery platforms, or e-commerce is strongly preferred. * Proven ability to lead cross-functional projects from start to finish, manage dependencies, and deliver results through stakeholders in a matrix organization. * Strong analytical skills, with the ability to use data from multiple sources to identify root causes, assess trade-offs, and prioritize solutions. * Sound commercial judgment and the ability to balance customer needs, merchant needs, operational costs, and growth. * Clear communication and strong stakeholder management skills, including the ability to translate complex issues into practical recommendations. * A hands-on, entrepreneurial mindset, with the ownership and adaptability to work independently through ambiguity. * Experience collaborating across markets, cultures, and time zones. * Fluency in English and Mandarin. *Klook is proud to be an equal opportunity employer. We hire talented and passionate people of all backgrounds. We believe that a joyful workplace is an inclusive workplace, one where employees from all walks of life have an equal opportunity to thrive. We’re dedicated to creating a welcoming and supportive culture where everyone belongs.* *Klook does not accept unsolicited resumes from any temporary staffing agency, placement service or professional recruiter (“Agency”). Klook will not be responsible for, and will not pay, any fees, commissions or other payments related to such unsolicited resumes.* *An Agency must obtain advance written approval from Klook’s Talent Acquisition Team to submit resumes, and then only in conjunction with a valid fully-executed agreement for service and in response to a specific job opening for which the Agency has been requested to submit resumes for. Klook will not be responsible for, and will not pay, any fees, commissions or other payments to any Agency that does not have such agreement in place or does not comply with the foregoing.*",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495829650",
-   "title": "MPM Division Head (AI Server)",
-   "company": "Michael Page",
-   "location": "Xinyi District, Taipei City, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "* Lead global AI server manufacturing strategy and governance. * Drive capacity, cost optimization, and customer success worldwide. **About Our Client** Our client is a global technology manufacturing leader specializing in cloud computing, AI servers, high-performance computing (HPC), and data center infrastructure solutions. With a rapidly expanding global manufacturing footprint, the company delivers innovative, high-quality, and scalable solutions to world-renowned enterprise customers. **Job Description** * Lead the global Manufacturing Program Management organization and establish standardized governance frameworks across regions. * Drive end-to-end NPI-to-MP execution, including Manufacturing Readiness Reviews and production ramp management. * Develop and execute global capacity planning strategies to optimize manufacturing utilization and scalability. * Oversee RFQ, NRE, and MOH cost structures while improving manufacturing efficiency and pricing competitiveness. * Serve as the primary manufacturing interface for customers and global manufacturing sites, ensuring successful delivery and issue resolution. **The Successful Applicant** **A Successful 'MPM Division Head' Should Have** * 15+ years of experience in ODM/EMS manufacturing operations, NPI, supply chain, or program management. * Strong knowledge of the complete product lifecycle from new product introduction through mass production. * 10+ years of leadership experience managing cross-regional manufacturing teams, including organizations of 30+ employees. * Prior experience in AI Server, HPC, or Data Center manufacturing environments is highly preferred. * Excellent English communication skills with proven customer-facing experience; TOEIC 750+ is preferred. **What's on Offer** * A highly visible leadership role driving global AI infrastructure manufacturing growth. * Opportunity to shape global manufacturing strategy and influence executive-level business decisions. **Quote job ref: JN-112026-7152802**",
-   "keywords": [
-    "strategy and operations",
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495835213",
-   "title": "3PL Management Manager",
-   "company": "Merck Electronics",
-   "location": "Hsinchu County, Taiwan, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495072532",
-   "title": "Strategic Commodity Mgr 4",
-   "company": "Lam Research",
-   "location": "Taoyuan City, Taoyuan City, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "**The group you’ll be a part of** The Global Operations Group brings information systems, facilities, supply chain, logistics, and high-volume manufacturing together to drive the engine of our global business operations. We help Lam deliver industry-leading solutions with speed and efficiency, while actively supporting the resilient and profitable growth of Lam's business. **The impact you’ll make** At Lam, as a Strategic Commodity Manager, you play a crucial role in managing industry suppliers. You’ll develop and implement commodity strategies, align development deliverables, benchmark suppliers, negotiate agreements, and resolve delivery, cost, and production challenges. Navigating a highly visible and dynamic environment, your strategic expertise in implementing initiatives will support commodity availability, quality, and cost to maintain Lam's reliability and competitive edge. **What You’ll Do** This position is an individual contributor that plays a vital role as the Commodity manager for VAF (Value Added Frames) within the Build to Print Fabrication space with core responsibility to get the Finished Goods delivered as per plan. The self-motived candidate will plan, organize and controlbusiness/contracts/negotiations for strategic acquisition of materials and services of technical or contractual nature within Global Supply Chain. This Strategic Commodity Managers will be responsible for driving supplier contract management, conducting supplier negotiations, analytically formulating and executing comprehensive supplier management strategies based on semiconductor technology landscapes and global business environments within our VAF commodity. **Other Job Responsibilities** * Facilitate most supplier Global Agreement negotiations, renegotiations and contractaddendums. Negotiate performance-based, preferred supplier agreements, to provideincentive for continuous supplier improvement. Advises commodity team leader on strategicplans. * Represents strategic commodity management on a cross-functional strategic commodity teamthat focuses on supply challenges and ensures internal/external customer needs are satisfied. Works cross-functionally with product, manufacturing, and quality engineers as well asprocurement, finance, and product support * Define and monitor metrics in line with AOP (annual operating plan) objectives relative tosupplier performance against these expectations to ensure continuous supplier improvement;then drives team to address and close gaps to meet objectives. * Regularly evaluate cost and quality performance benchmarks, and the risks associated withthe preferred supply base selection. * Develop and apply a strategic commodity plans to define a preferred supplier base for metalmachining commodity. * Encourage and coordinate early supplier involvement on new product designs using the suppliers’ expertise to optimize quality, cost and manufacturability. **Who We’re Looking For** * Minimum Education: BA/BS/MS degree in Business or a technical field listed herein (but notlimited to) the following: Industrial Engineering, Manufacturing Engineering, Applied Science Operations Management, Global Supply Chain Management. MBA preferred. * Minimum Experience: 7-10+ years of experience in a Supply Chain, Operations, orproduction/planning environment. Preferably in Semiconductor industry. * Exceptional interpersonal relationship skills and professional level of emotional intelligencenecessary to achieve the desired objective deliverables. * Proven experience of strong analytical and problem-solving skills with history of successfulresolution. * Exhibit attention to detail, sense of urgency and ability to handle multiple tasks in fast pacedenvironment. * Six sigma green belt or above is a plus. **Preferred Qualifications** * Business and technical background with an understanding of frame fabrication and system integration process. * Requires excellent analytical and written/oral communication skills with ability to communicatecross-functionally and with various levels of the organization including executives. * Previous project management experience and knowledge of basic project management concepts. * Experience with continuity planning and risk mitigation development with suppliers. * Experience in capacity planning, cost reduction approaches and lead time reduction. **Our commitment** We believe it is important for every person to feel valued, included, and empowered to achieve their full potential. By bringing unique individuals and viewpoints together, we achieve extraordinary results. Lam Research (\"Lam\" or the \"Company\") is an equal opportunity employer. Lam is committed to and reaffirms support of equal opportunity in employment and non-discrimination in employment policies, practices and procedures on the basis of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex (including pregnancy, childbirth and related medical conditions), gender, gender identity, gender expression, age, sexual orientation, or military and veteran status or any other category protected by applicable federal, state, or local laws. It is the Company's intention to comply with all applicable laws and regulations. Company policy prohibits unlawful discrimination against applicants or employees. *Lam offers a variety of work location models based on the needs of each role. Our hybrid roles combine the benefits of on-site collaboration with colleagues and the flexibility to work remotely and fall into two categories – On-site Flex and Virtual Flex. ‘On-site Flex’ you’ll work 3+ days per week on-site at a Lam or customer/supplier location, with the opportunity to work remotely for the balance of the week. ‘Virtual Flex’ you’ll work 1-2 days per week on-site at a Lam or customer/supplier location, and remotely the rest of the time.*",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495295345",
-   "title": "Senior Staff－IT Strategy & Operations－Information Technology－ICS",
-   "company": "Deloitte",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-26",
-   "salary": "None-None",
-   "jd": "Req Id: 692 Job Function: Internal Client Service Job Location: Taipei **About The Business** **Work You'll do**",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495286460",
-   "title": "MPM Head(Global Manufacturing Program Management Head)",
-   "company": "Wiwynn",
-   "location": "Xizhi District, New Taipei City, Taiwan",
-   "datePosted": "2026-11-26",
-   "salary": "None-None",
-   "jd": "【Job Title】 MPM Head(Global Manufacturing Program Management Head) 【Position Summary】 As the Head of Global Manufacturing Program Management (MPM), you will lead Wiwynn’s global MPM organization across the Americas, Europe, and Asia through dotted-line reporting, driving end-to-end AI server manufacturing execution from NPI to MP. You will ensure global alignment, operational excellence, and cost competitiveness while serving as the primary manufacturing POC for customers.. 【Key Responsibilities】 1. Global Manufacturing Program Leadership • Lead the global MPM organization from headquarters, with oversight of regional teams across the Americas, Europe, and Asia • Establish a strong governance model with dotted-line management across all regional MPM teams • Define and standardize NPI-to-MP program management frameworks, processes, and execution metrics 2. NPI & Mass Production Ramp Management • Own and standardize the Manufacturing Readiness Review (MRR) process across all sites • Drive full lifecycle execution from pilot builds to production ramp and mass production • Ensure alignment of factory readiness, capacity, quality, and delivery across regions 3. Capacity & Cost Governance • Lead global capacity planning strategy, allocation, and utilization optimization • Oversee cost structures including RFQ, NRE, and MOH to ensure competitiveness and transparency • Partner with finance and business teams to enhance cost efficiency and pricing strategies • Review, govern, and control Manufacturing CAPEX investments to ensure alignment with capacity strategy, operational readiness, and return objectives. 4. Cross-Region Factory & Customer Integration • Serve as the key interface between headquarters and global manufacturing sites • Act as the primary Manufacturing POC for customers on all manufacturing-related matters • Drive alignment across regions to resolve prioritization conflicts, resource constraints, and delivery risks 5. Issue Resolution & Continuous Improvement • Lead cross-functional teams to resolve critical manufacturing and execution issues • Establish proactive risk management frameworks for NPI and MP phases • Drive continuous improvement initiatives to enhance global manufacturing performance and scalability 【 **Qualifications** 】 1. Experience • 15+ years of experience in manufacturing program management, NPI, or supply chain within ODM/EMS environments • 10+ years of leadership experience managing cross-regional manufacturing teams (Americas, Europe, Asia), with team sizes of 30+ members • Experience in AI server, HPC, or data center product manufacturing is highly preferred • Proven track record in leading medium- to large-scale PM organizations is a strong advantage 2. Technical & Domain Expertise • Deep understanding of the NPI-to-MP lifecycle and manufacturing operations • Strong experience in capacity planning and global supply chain coordination • Familiarity with RFQ, NRE, and MOH cost structures • Solid knowledge of ODM/EMS business models and global manufacturing operations 3. Core Competencies • Global Collaboration: Ability to lead effectively across regions and cultures • Strategic Execution: Strong ability to translate strategy into disciplined execution • Problem Solving: Capable of driving cross-functional alignment and decision-making • Leadership: Proven experience building and leading program management organizations and governance models • Communication: Strong business English proficiency (TOEIC 850+ or equivalent preferred)",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495888946",
-   "title": "【TW Life】Senior AI Project Manager, Transformation Dept.",
-   "company": "Chubb",
-   "location": "Taipei, Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4485544276",
+   "title": "Senior Manager-Digital and Technology-Hong Kong and Taiwan",
+   "company": "GSK",
+   "location": "Zhongzheng District, Taipei City, Taiwan",
    "datePosted": "2026-11-28",
    "salary": "None-None",
-   "jd": "**Role Overview** **JOB DESCRIPTION** This role sits within the Technology Division's AI & Innovation Center and is responsible for leading end-to-end AI product strategy, requirements definition, and post-launch optimization. The Senior AI PM must be capable of independently driving large-scale AI initiatives, communicating product vision to C-level stakeholders, and possessing sufficient technical depth to co-design system architecture with AI engineers and data scientists. This role also owns the AI governance framework, ensuring AI decisions comply with regulatory requirements, ethical standards, and Chubb's business objectives. **Key Responsibilities** * Lead AI product roadmap development, integrating business strategy, technical feasibility, and regulatory requirements * Independently produce product specifications for complex AI systems — including multi-agent architectures, RAG systems, and workflow automation * Define the AI Observability Framework: design model drift detection mechanisms and incident response playbooks * Lead cross-functional AI programs (claims, underwriting, customer service), synthesizing requirements from business, legal, compliance, and IT * Design and implement A/B testing frameworks for AI features; build a data-driven product decision culture * Ensure AI products comply with relevant regulations (e.g., FSC, GDPR); lead AI ethics and fairness reviews * Coach and develop Junior PMs; build AI product capabilities across the product team * Present AI product progress, outcomes, and risks to senior leadership; influence the organization's AI investment decisions **Qualifications** **Education & Experience** * Bachelor's degree or above in Computer Science, Information Systems, Business, Statistics, or a related field; Master's degree preferred * 5+ years of product management experience, with at least 2 years as the primary PM on AI/ML products **Technical Skills** * Deep understanding of LLM / Agentic AI architecture: RAG, Tool Calling, Prompt Engineering, Fine-tuning, Quantization * Ability to write product specifications for multi-agent systems — including agent collaboration, failure modes, and graceful degradation strategies * Fluent in interpreting AI performance metrics in business terms: Precision, Recall, Calibration, Drift Detection * Knowledge of AI ethics and regulatory requirements * Familiarity with MLOps concepts: model versioning, A/B testing, canary releases, model monitoring * Ability to perform basic data analysis with SQL to support product decisions **Personal Attributes** * Strong product ownership mindset; able to set clear direction and drive execution in ambiguous environments * Able to communicate complex AI concepts to C-level and business stakeholders without technical jargon * Data-driven decision habits; able to design measurable success criteria * Outstanding cross-functional and cross-cultural influencing skills; skilled at building consensus * Strong written and verbal communication in English; Chinese proficiency is a plus **Nice to Have** * Deep experience with AI products in insurance (claims, underwriting, actuarial) or financial services * Track record as PM on enterprise-scale AI systems (>100K users) * Experience designing AI governance frameworks or Responsible AI practices * Experience with AI-related regulatory submissions or regulator communications * Relevant certifications: CSPO, PMI-ACP, Google Professional ML Engineer, or equivalent * Familiarity with RPA (UiPath, Power Automate) and AI-integrated product design",
+   "jd": "nan",
    "keywords": [
+    "chief of staff",
     "digital transformation",
-    "AI implementation",
+    "策略規劃",
     "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495074759",
-   "title": "SAP Manager",
-   "company": "BizLink Group",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "* Leading an international SAP team with a focus on business consulting and strategic solution finding, specifications, and customizing * Responsible for the global S/4 HANA roll-out on the IT side * Increasing standardization in the SAP area within the group * Supporting departments with complex issues in SAP R/3 and S/4 HANA in the finance and controlling environment * Standardization and further development of processes/functions and proactive co-design of solutions for the future * In-depth knowledge in the area of master data and ETL processes * Please attach your English resume.",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495076026",
-   "title": "Infra Solution Architect",
-   "company": "LTM",
-   "location": "Taipei, Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4495092273",
+   "title": "Head, National Account Management",
+   "company": "foodpanda",
+   "location": "Xinyi District, Taipei City, Taiwan",
    "datePosted": "2026-11-27",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "digital transformation"
+    "strategy and operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495863179",
+   "url": "https://www.linkedin.com/jobs/view/4495532480",
+   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
+   "company": "Sanofi",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-11-26",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4495081212",
    "title": "Director, Solution Architect",
-   "company": "Ugam Solutions Pvt. Ltd.",
+   "company": "dentsu",
    "location": "Taipei–Keelung Metropolitan area",
    "datePosted": "2026-11-27",
    "salary": "None-None",
@@ -170,118 +79,53 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495250015",
-   "title": "流程優化管理師",
-   "company": "BizLink Group",
-   "location": "Zhonghe District, New Taipei City, Taiwan",
-   "datePosted": "2026-11-26",
-   "salary": "None-None",
-   "jd": "推動企業數位轉型與流程再造(Business process re-engineering, BPR)的工作展開： 1. 因應企業進行數位轉型規劃，收集與分析數據 2. 瞭解使用者需求，進行流程梳理 3. 設計TO-BE流程與需求單位溝通確認產出需求文件及教育訓練手冊，須以英 文撰寫 4. 與工程師協同合作，並且協助測試與使用者教育訓練 5. 推展至其他事業單位 其他條件 ● 熟悉ERP作業流程，SAP平台尤佳 ● 熟悉RPA工具，UiPath尤佳 ● 具備流程梳理改善能力，具系統導入工作經驗為佳 ● 溝通能力好，反應快，能夠快速適應跨部門合作",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495272942",
-   "title": "Senior Solution Program Manager - Data Center & Energy",
-   "company": "Michael Page",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-26",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "digital transformation",
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495014414",
-   "title": "(竹北) Senior Software Product Manager ESG系統",
-   "company": "Winbond",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-11-26",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4494784909",
-   "title": "Senior System Analyst",
-   "company": "Medicom Inc. (Asia Pacific)",
-   "location": "Yilan County, Taiwan, Taiwan",
-   "datePosted": "2026-11-25",
-   "salary": "None-None",
-   "jd": "**Working Location : Yilan (Housing can be provided if needed)** This role helps integrate systems across divisions by acting as a process architect: defining end-to-end workflows, translating business needs into functional requirements, and supporting the implementation of system improvements. The incumbent also supports existing systems and the IS team by contributing to initiatives that require strong data, process, and technology skills. This position requires a highly autonomous individual who can work independently and make informed decisions with minimal supervision, while effectively collaborating with a team primarily based in North America. **RESPONSIBILITIES** SYSTEMS IMPLEMENTATION (65 **%** ) * Lead the selection, implementation, and management of information systems, ensuring that appropriate governance, processes, and operating standards are defined, implemented, and followed. * Translate business needs to functional requirements according to system standards * Assess system options and recommend solutions based on technology fit, cost, scalability, and future business needs. * Build target architecture diagrams and data flow in collaboration with other systems and business specialists * Elaborate project plan in deliverables and tasks with estimations * Build UAT scripts, follow results and prioritize defects * Provide user and technical documentation after each project and keep it up to date. * Participate in system implementations across business units, promoting reusable processes, scalable designs, and consistent ways of working. DATA INTEGRITY AND DATA ARCHITECTURE (10 **%** ) * Ensure the quality of master data in key systems and support ongoing maintenance and data integrity activities. * In collaboration with subject matter experts, defines and implements data strategy, policies, controls, and programs to ensure the enterprise data is accurate, complete, secure, and reliable * Supports the Change Advisory Boards (C.A.B.) meetings, by working with internal customers to ensure data requests are complete and comply with standards SYSTEM SUPPORT AND IMPROVEMENT (20 **%** ) * Implement improvements across the systems based on business units needs in collaboration with internal or external resources if required * Identify opportunities to improve data quality and help resolve defects through error detection and correction, process control, process improvement, or process redesign. SELF DEVELOPMENT (5 **%** ) * Build and follow personal development plan * Identify and attend trainings (webinars, conferences, workshops, etc.) relevant to development plan **REQUIREMENTS** * **10 years of experience as a systems analyst.** * **10 years of experience working with ERP or related information systems.** * Bachelor's degree in software development, engineering, Information Systems, or relevant experience * Proficiency in some Microsoft automation tooling (i.e. power platform, ERP, Power BI) * Strong skills implementing small and large systems with reusability perspective across an organisation * Strong skills in data administration, design, and architecture * Ability to translate business needs to functional requirements aligned with system standards * Strong analytical and problem-solving skills * Ability to communicate effectively with customers, team members, external providers, and management. * Autonomous, rigorous and structured * Hands-on approach with the ability to work effectively at all levels of the organization. * Experience in working in an agile scrum environment * Strong work ethic, collaborative mindset, and ability to work autonomously.",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495361072",
-   "title": "Solution Product Marketing Manager",
-   "company": "Giga Computing",
-   "location": "New Taipei City, New Taipei City, Taiwan",
-   "datePosted": "2026-11-28",
-   "salary": "None-None",
-   "jd": "**Job Deccription** **1. Product Strategy & Roadmap** ●Conduct in-depth analysis of development trends in key technologies, including server platforms (e.g., x86, ARM), AI/GPU, networking, and storage. ●Plan the long-term product roadmap based on new technology and platform evolutions. ●Define clear target market segments, solution portfolio and positioning. ●Dynamically assess and adjust product planning strategies based on market intelligence and customer feedback. **2. Partner & Ecosystem Management** ●Act as the primary point of contact to establish and maintain deep, collaborative relationships with key platform technology partners (e.g., Intel, AMD, NVIDIA, Broadcom) and suppliers. ●Gain a deep understanding of partners' technical product roadmaps, specifications, and timelines to ensure our product strategy is aligned and forward-thinking. **3. Go-to-Market (GTM) Strategy & Execution** ●Develop and lead the Go-to-Market strategy for new products, working closely with the Pre-sales team to ensure effective execution. ●Collaborate with regional Sales and Pre-sales teams during customer engagements to gather precise market intelligence and customer feedback, using it to refine product strategy. **4. Product Marketing & Content Collaboration** ●Align with product promotion and marketing strategies to plan and execute related activities in collaboration with the Marketing team. ●Support global or regional marketing events (e.g., technical seminars, trade shows) and SI partner events. ●Lead or collaborate on the creation of high-quality marketing content, including website product releases, technical white papers, and customer success stories. **5. Strategic Account Engagement & Technical Consultation** ●Engage directly with key decision-makers at Global Accounts and Strategic Accounts. ●Conduct preliminary technical discussions, needs discovery, and product planning to address customers' current and future product requirements. ●Assist customers during their early design and planning stages by evaluating the feasibility of technical specifications and designs, providing expert consultation. **Talent Required:** ●Education: Bachelor's degree or higher in Business Administration, Computer Science, MIS, or a related technical field is preferred. ●Experience: 3 years of experience in the IT or technology industry, with at least 1 years in Product Management (PM), Technical Marketing (TMM), or Pre-sales roles related to servers, storage, or networking. ●Technical Knowledge: Strong understanding of server hardware architecture (x86/ARM), key components (CPU, GPU, memory, networking), and the surrounding technology ecosystem. ● Strategic Mindset: Proven ability in market analysis, product positioning, and long-term strategic planning. ● Communication: Exceptional cross-functional communication, presentation, and coordination skills. Ability to effectively engage with both internal teams and external partners/customers. ●Language: Fluency in both English and Mandarin (spoken and written) is essential for communicating with global partners and customers. **Preferred:** ●Prior experience in product planning or management at a server OEM/ODM company. ●Familiarity with market trends and applications for Cloud Service Providers (CSP), AI/ML, HPC, or Edge Computing. ●Demonstrated experience working directly with Global Accounts or Strategic Accounts. ●A background in Pre-sales or Field Application Engineering (FAE) with a deep understanding of customer technical requirements.",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495595658",
-   "title": "Marketing Head - Consumer Healthcare",
-   "company": "Michael Page",
+   "url": "https://www.linkedin.com/jobs/view/4495060676",
+   "title": "Associate Consultant, Launch Graduate Program 2027 - Taipei, Taiwan",
+   "company": "Mastercard",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-11-27",
    "salary": "None-None",
-   "jd": "* Strong category leader with good product quality * Great company vision **About Our Client** Our client is a globally recognized organization known for its commitment to innovation, excellence, and long-term business growth. With a strong international presence and a portfolio of market-leading solutions, the company continues to drive industry advancement through customer-centric strategies, cutting-edge technologies, and a culture of continuous improvement. They are now looking for a Marketing Head to drive its marketing strategy in Taiwan. **Job Description** * Develop and implement the country's marketing strategy aligned with regional and global business objectives. * Drive long-term brand and portfolio growth through data-driven business planning and market analysis. * Identify emerging market opportunities, customer needs, and competitive trends to optimize commercial performance. * Lead annual strategic planning, forecasting, and budget management processes. * Partner closely with the Sales leadership team to maximize market penetration and customer engagement. * Drive integrated customer-centric campaigns across multiple channels and customer segments. * Monitor market dynamics and competitive activities, recommending strategic adjustments when necessary. * Ensure effective allocation of marketing resources to maximize return on investment. * Oversee portfolio lifecycle management, including product launches, growth acceleration initiatives, and market development activities. * Collaborate with regional and global stakeholders to execute successful go-to-market strategies. * Leverage customer and market insights to strengthen value propositions and differentiation strategies. * Build organizational capabilities in strategic marketing, digital engagement, customer experience, and analytics. * Establish strong relationships with internal and external stakeholders. **The Successful Applicant** * 12+ years solid marketing experience in consumer healthcare or FMCG industry * Growth mindset with high learning agility and flexibility to embrace new changes * Resilient to a challenging and competitive consumer market * Proven success leading country-level marketing strategies and commercial growth initiatives. * Experience managing and developing high-performing marketing teams. * Strong P&L awareness and business acumen. * Demonstrated success in launching new products and driving market share growth. * Strategic thinker with strong analytical and commercial capabilities. * Strong stakeholder management and influencing abilities across local, regional, and global organizations. * Ability to operate effectively in a matrix and highly collaborative environment. * Excellent communication and presentation skills in both English and Mandarin. **What's On Offer** * Competitive salary package and benefits * Strong ownership of marketing strategy in Taiwan * Collaborative and supportive company culture * High visibility leadership role with direct influence on business strategy and growth. **Quote job ref: JN-112026-7153909**",
+   "jd": "Services within Mastercard is responsible for acquiring, engaging, and retaining customers by managing fraud and risk, enhancing cybersecurity, and improving the digital payments experience. We provide value-added services and leverage expertise, data-driven insights, and execution. Make an Impact as an Associate Consultant As an Associate Consultant, you will collaborate within small teams to help some of the world's biggest brands answer and often implement solutions for their most challenging strategic questions. You will immediately create meaningful contributions through taking ownership of deliverables and building external relationships with clients. Focusing on technology and data, you will gain broad exposure to a range of industries, including financial services, retail, restaurants, hospitality and more. We are looking for passionate and talented professionals, who share our vision for helping our customers with their most urgent business needs, and we are recruiting for 3 career tracks that make up our team: 1. Business Experimentation Leverage Mastercard's industry-leading predictive analytics platform, Test & Learn®, and SQL to run data-backed business experiments for our clients. Consultants focus on data science-based solutions to provide insights on various business initiatives, including product launches, marketing campaigns, customer loyalty, and pricing across various industries that touch many Fortune 500 companies. Partner directly with clients to share findings and help determine which ideas are effective, as well as where, when, and how to implement them. Sampling of questions we help our customers answer: Where should a retailer open new stores to maximize profitability and minimize the cannibalization of nearby omnichannel sales? What bonus should be provided to someone opening a credit card account to entice them to use the card regularly? Team members will typically support 2-4 clients concurrently, and develop a deep understanding of client business challenges through longer term engagements (typically lasting 1-2 years). 2. Strategy & Transformation Guide clients through strategic, tactical, operational, and transformational challenges to enhance performance and operations. Our engagements cover diverse areas, including product development, marketing, customer loyalty, and innovation. Working with clients from various industries, many S&T engagements directly interface with numerous Fortune 500 companies. This role aligns with the practices of traditional management consulting firms. Sampling of questions we help our customers answer: How can a global financial services institution be successful at entering a hyper competitive new market? How can a customer improve its operating model to better achieve operational, financial and strategic goals? Team members typically support 1-3 projects concurrently, with each project lasting for approximately 8-16 weeks. 3. Marketing Services Develop strategies and lead implementation of marketing campaigns and engagements; evaluate results to drive performance on behalf of Mastercard’s clients. Provide deep direct marketing expertise across channels, leveraging customer, behavioral and transactional data and defining tangible results to both the client and Mastercard. Sampling of questions we help our clients answer: How does a fintech client optimize new customer acquisition and existing customers’ life cycle value through effective targeting and communications? How does a retail client drive foot traffic into store post-covid and/or optimize their ecommerce website to increase basket-size and average spend per customer? How can a large financial institution best execute on a portfolio conversion – for example, after purchasing another issuer’s portfolio – including components like internal and external communications, market launch, and more? Team members typically support 1-3 projects from any domain and build fundamental marketing and consulting toolkit. Bring your Passion and Expertise We recruit for and value the following core competencies: Passion: Actively seeks responsibility and takes pride in delivering the highest quality results and recommendations to our clients. Proven record of leadership in a work setting and/or through extracurricular activities. Analytic Excellence: Demonstrates a strong aptitude for structured problem solving, analytical and quantitative skills. Experience using data analysis or querying tools (e.g., SQL, SAS, Excel or Tableau) is an asset (particularly for Performance Analytics or Business Experimentation tracks). Business Interest: Clear interest in the world of business, and intuition for the way that companies make decisions. Rapid Growth: Eagerness to learn quickly, both through Mastercard's structured training curriculum and organic development opportunities. Teamwork: Willingness to work within small teams to produce outstanding deliverables, with a will to win attitude. Integrity: Outstanding record of academic achievement. Commitment to Mastercard's values of honesty and integrity with a willingness to embrace and learn from mistakes. Diverse Perspective: Brings a unique skillset or approach to the table in every client engagement or internal activity. Communication: Ability to communicate complex ideas effectively. Excellent written and verbal communication skills. AI-Native Mindset (important): Ability to leverage AI for analysis, research, and real-world problem solving, with curiosity to explore new tools and turn technology into tangible outcomes. Qualifications: • Undergraduate or master’s degree with an expected graduation date between Dec 2026-July 2027 • Able to start work on 19 July 2027. • You do not require any work visa sponsorships to work in Taiwan. • Ability to communicate complex ideas effectively – both verbally and in writing – in English and the local office language (viz. Mandarin Chinese). Application Instructions: You are highly encouraged to submit a cover letter, resume and transcript (unofficial/official). After the application deadline, candidates will receive a short survey to indicate their track preferences. This information will be leveraged to best match applicants with their desired track. Track placement will indicate the types of projects where you will spend most of your time; however, we encourage and enable working across tracks to allow team members to acquire diverse skills and experiences. Application deadline: Dec 7, 2026 (Mon), 23:59 \\* Important: The end date at the top of the page is displayed as Dec 8, 2026, 00:00. This corresponds to the deadline at the end of Dec 7, so please make sure to submit your application no later than 23:59 on Dec 7, 2026. To participate in our job simulation and experience what it’s like to work as a Consultant at Mastercard visit: https://www.theforage.com/simulations/mastercard/advisors-client-services-xvlw",
+   "keywords": [
+    "經營企劃",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4495592768",
+   "title": "知名上市醫藥企業：(資深) 藥品產品經理",
+   "company": "Adecco",
+   "location": "Taipei–Keelung Metropolitan area",
+   "datePosted": "2026-11-27",
+   "salary": "None-None",
+   "jd": "nan",
    "keywords": [
     "策略規劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495594676",
-   "title": "Digital Marketing Manager",
-   "company": "Michael Page",
+   "url": "https://www.linkedin.com/jobs/view/4495597510",
+   "title": "(Sr.) Product Manager, OHBU (Lung)",
+   "company": "Amgen",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-11-27",
    "salary": "None-None",
-   "jd": "* \\* Drive the launch of cutting-edge digital health solutions in Taiwan. * \\* Gain high visibility across regional and global leadership teams. **About Our Client** Our client is a global healthcare technology leader at the forefront of digital innovation. With significant investment in next-generation healthcare solutions, the organization is transforming how technology supports healthcare professionals and improves patient outcomes. **Job Description** * Lead the launch and market introduction of digital healthcare solutions in Taiwan. * Own end-to-end project execution, including deployment planning, product readiness, and implementation milestones. * Collaborate with global, regional, and local stakeholders to ensure successful product commercialization. * Act as the key liaison between commercial, IT, regulatory, and technical teams. * Drive digital transformation initiatives through cloud-based solutions and system integration projects. * Develop localized product positioning, value propositions, and go-to-market strategies. * Generate customer insights and market intelligence to influence future product development. * Partner with KOLs and healthcare institutions to support product evaluation and adoption. * Build compelling marketing campaigns, launch activities, and sales enablement programs. * Shape pricing strategy, commercial planning, and long-term growth opportunities. **The Successful Applicant** * Bachelor's degree in Engineering, Healthcare, Life Sciences, Business, or a related field. * 5-8 years of experience in Product Marketing, Product Management, Project Management, or Digital Solutions. * Proven experience managing cross-functional projects and product implementation activities. * Strong understanding of digital health, healthcare technology, medical devices, healthcare IT, or software solutions. * Experience working with cloud-based platforms, system integrations, or digital infrastructure projects is preferred. * Excellent project management, stakeholder management, and communication skills. * Commercially minded with the ability to translate customer needs into business opportunities. * Fluent in English and Mandarin with the ability to work in a global matrix environment. **What's on Offer** * Opportunity to shape the future of digital healthcare in Taiwan. * Exposure to regional and global leadership teams. * High-impact role driving strategic product launches and market expansion. **Quote job ref: JN-112026-7154509**",
+   "jd": "nan",
    "keywords": [
     "策略規劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4493804008",
-   "title": "PLM Leader",
-   "company": "Molex",
-   "location": "Xinyi District, Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4485811531",
+   "title": "Sr/ Brand Manager - Renal",
+   "company": "Novartis",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-11-26",
    "salary": "None-None",
-   "jd": "**Your Job** Molex is expanding its Optical Solutions Business Unit and seeking a Group Product Line Manager to lead and develop a team of Product Line Managers and Associate Product Line Managers. In this role, you will be responsible for setting product portfolio strategy, driving commercial excellence, and ensuring alignment between market needs, technology roadmaps, and business objectives. You will coach and develop product management talent while partnering closely with business development, engineering, manufacturing, and marketing leaders to accelerate growth, improve profitability, and deliver customer‑focused optical solutions. This role combines leading a team to drive a strategic portfolio and engagement with customers and internal stakeholders. Location: This is an onsite role Xindian, Taiwan **What You Will Do** * Lead, coach, and develop a team of Product Line Managers and Associate Product Line Managers, setting clear expectations, priorities, and performance goals. * Own the product portfolio strategy, ensuring alignment with business unit objectives, market trends, and customer requirements. * Guide roadmap development, lifecycle management, and portfolio optimization to drive profitable growth and long‑term competitiveness. * Partner with engineering and manufacturing leadership to prioritize investments, support new product development, and ensure successful product launches. * Collaborate with sales and marketing leaders to strengthen value propositions, pricing strategies, and commercialization plans across the portfolio. * Establish and track key performance indicators (KPIs) for product performance, margin, growth, and execution excellence. * Act as an escalation point for complex customer engagements, supporting strategic accounts, pricing decisions, and solution development. * Drive continuous improvement in product management processes, tools, and best practices across the team. * Interface with manufacturing plants to support cost reduction initiatives, capacity planning, and quality improvements at a portfolio level. * Sales & Marketing + Coach Product Managers on customer segmentation, value chain analysis, and identification of key decision makers and design opportunities. + Support strategic customer engagements to translate market and customer insights into product and portfolio direction. + Ensure the development of effective product training, technical content, and sales enablement materials for global sales teams and customers. + Partner with Molex worldwide sales engineers and channel partners to support design‑in activity and long‑term customer success. + Travel as needed to engage with customers, sales teams, and internal stakeholders. **Who You Are (Basic Qualifications)** * Bachelor’s degree in engineering, business, or a related discipline. * 10+ years of experience in Product Management * Experience leading, coaching, and developing teams * Strong experience with pricing strategy, cost analysis, and P&L or portfolio financial management. * Proven ability to influence across functions and levels of the organization. * Strong communication and presentation skills with both technical and non‑technical audiences. * Ability to travel approximately 30+% of the time. **What Will Put You Ahead** * Experience with fiber optic applications or optical connectivity products. * Experience with hyperscale Data Center infrastructure and experienced to deal with CSP customers * Experience leading product portfolios in B2B or technically complex markets. * Background working with or supporting global distribution and sales channels. * Experience using data and analytics tools (e.g., Power BI) to drive portfolio and performance decisions. *At Koch companies, we are entrepreneurs. This means we openly challenge the status quo, find new ways to create value and get rewarded for our individual contributions. Any compensation range provided for a role is an estimate determined by available market data. The actual amount may be higher or lower than the range provided considering each candidate's knowledge, skills, abilities, and geographic location. If you have questions, please speak to your recruiter about the flexibility and detail of our compensation philosophy.* **Who We Are** As a Koch company, Molex is a leading supplier of connectors and interconnect components, driving innovation in electronics and supporting industries from automotive to health care and consumer to data communications. The thousands of innovators who work for Molex have made us a global electronics leader. Our experienced people, groundbreaking products and leading-edge technologies help us deliver a wider array of solutions to more markets than ever before. At Koch, employees are empowered to do what they do best to make life better. Learn how our business philosophy helps employees unleash their potential while creating value for themselves and the company. **Our Benefits** Our goal is for each employee, and their families, to live fulfilling and healthy lives. We provide essential resources and support to build and maintain physical, financial, and emotional strength - focusing on overall wellbeing so you can focus on what matters most. Our benefits plan includes - medical, dental, vision, flexible spending and health savings accounts, life insurance, ADD, disability, retirement, paid vacation/time off, educational assistance, and may also include infertility assistance, paid parental leave and adoption assistance. Specific eligibility criteria is set by the applicable Summary Plan Description, policy or guideline and benefits may vary by geographic region. If you have questions on what benefits apply to you, please speak to your recruiter. Additionally, everyone has individual work and personal needs. We seek to enable the best work environment that helps you and the business work together to produce superior results.",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4494920952",
-   "title": "Product Marketing Manager, Staff (Data Center)",
-   "company": "Qualcomm",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-25",
-   "salary": "None-None",
-   "jd": "**Company** Qualcomm Communication Technologies Ltd. **Job Area** Sales, Business Development & Marketing Group, Sales, Business Development & Marketing Group > Marketing **General Summary** Qualcomm is seeking an experienced business and product marketing leader to accelerate the growth of its AI Data Center business in Taiwan. The ideal candidate combines strong AI and Data Center related technologies and market understanding, product strategy, customer engagement, ecosystem development, and commercial execution. This role will drive strategic product marketing and market development across Taiwan’s Cloud AI & server ODM/OEM, cloud service providers, system integrator, and ecosystem. By working closely with Qualcomm’s global product, engineering, sales, business development, and marketing teams, this role will also translate market and customer insights into actionable priorities, shape solutions and drive platform adoption, build strategic ecosystem partnerships, develop go-to-market strategies, and achieve sustainable business growth. Key Responsibilities * Drive business opportunities and design wins across Taiwan’s AI data center ecosystem, including server ODMs/OEMs, cloud and data center service providers, enterprises, system integrators, and AI infrastructure partners. * Develop customer engagement and product positioning strategies based on target AI workloads, performance, infrastructure requirements, and TCO; accelerate opportunities from early engagement and PoC through design win and commercialization. * Drive platform and software adoption, including AI model/workload onboarding, inference enablement, AI runtime and accelerator software, AI infrastructure management solutions, and other Qualcomm's technologies. * Lead technical product marketing and solution development, translating Qualcomm’s compute, AI acceleration, heterogeneous computing, software capabilities, distributed AI along with upcoming 6G’s native AI opportunities into differentiated customer value propositions and solutions. * Develop market and competitive intelligence across AI accelerator and agentic AI rack all the way to infrastructure, and data center software, customers, and competitors; translate insights and customer requirements into product, roadmap, and business recommendations. * Build strategic ecosystem partnerships with ODMs/OEMs, CSPs, ISVs, SIs, AI labs, and technology partners, including executive-level customer relationships and joint solution development. * Lead joint go-to-market initiatives with customers and partners, including solution positioning, launches, customer engagements, demos, industry activities, and opportunity-generation programs. * Orchestrate cross-functional execution across regional sales, engineering and marketing teams, Qualcomm’s Data Center business, and global product teams to drive platform adoption, design wins, strategic partnerships, and business growth. **Required Qualifications** * 12+ years of experience in product marketing, business development, product management, or strategy in data center, cloud, semiconductor, AI infrastructure, or related technology industries. * Strong understanding of the Taiwan data center and server ecosystem, with solid experience working with server ODMs/OEMs, cloud/service providers, enterprises, system integrators, or technology partners. * Demonstrated track record of taking complex technology opportunities from customer engagement and PoC through design win, commercialization, and business growth. * Strong knowledge of AI server/data center architectures, including CPU, GPU, NPU/ ASIC AI accelerators, server/rack platforms & Pod/cluster architecture, networking/storage considerations, and associated software stacks. * Ability to translate platform, AI capability, and software technologies into customer value propositions based on workloads, performance, power efficiency, TCO, and deployment requirements. * Proven ability to develop executive and technical relationships with customers and ecosystem partners and influence decisions across product, engineering, and business organizations. * Strong competence in market intelligence, competitive analysis, and strategic planning, with the ability to translate Taiwan customer and ecosystem insights into actionable recommendations for global teams. * Experience leading complex, cross-functional initiatives across regional and global product, engineering, sales, business development, and marketing teams. * Strong communication, presentation, negotiation, and stakeholder management skills. * Fluent Mandarin and English, with the ability to lead customer engagements in Taiwan and communicate effectively with global teams. **Preferred Qualifications** * 5+ years of direct exposure to data center, cloud, or CSP business, familiar with accelerated computing and data center supply chain. * 3+ years of experience with AI software and data center infrastructure, including AI inference, LLM/model deployment, AI runtimes, model optimization, accelerator software stacks, infrastructure management, or open-source AI frameworks. * Experience engaging hyperscalers, CSPs, AI companies, server ODMs/OEMs, and data center ecosystem partners, including understanding of their product qualification and development processes. * Established senior-level relationships within the Taiwan AI/data center ecosystem. * Experience with heterogeneous computing architectures and software ecosystems spanning CPU, GPU, NPU/ASIC AI accelerators, and related AI software stacks. * Experience with Qualcomm platforms and software ecosystems is a plus. * MBA or advanced degree in engineering, computer science, business, or a related field. **Minimum Qualifications** * Bachelor's degree and 6+ years of Communications, Marketing, Public Relations, or related work experience. OR Associate's degree or equivalent degree and 8+ years of Communications, Marketing, Public Relations, or related work experience. OR High school Diploma or equivalent and 10+ years of Communications, Marketing, Public Relations, or related work experience. * Completed advanced degrees in a relevant field may be substituted for up to two years (Master’s = one year, Doctorate = two years) of work experience. **Applicants** : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here. Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. **To all Staffing and Recruiting Agencies** : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like ",
+   "jd": "**Summary** Sr/Brand Manager - Renal Location : Taipei Want to bring a new medicine to market and see the difference it makes for patients? Join Novartis as a Brand Manager. Our purpose is to reimagine medicine to improve and extend people's lives. You'll get the scope to own a launch, real visibility with regional teams, and a culture that supports curiosity and growth. **About The Role** **Major Accountabilities:** * Lead brand strategy and launch planning as part of the Integrated Brand and Launch Teams. * Carry out, track and analyse tactical plans that drive brand growth and market share. * Develop promotional activities that follow internal SOPs and the Code of Conduct. * Manage brand budgets, forecasts and the marketing mix to make sure spending pays off. * Gather market and customer insights to find new opportunities. * Work with Medical colleagues to identify key centres, KOLs and patient needs in your territory. * Make sure all safety and regulatory communications to healthcare professionals are compliant. **Requirements** * At least 5 years of brand management experience in pharma industry * New product launch experience, with strong launch skills and demonstrated track record in launch * Renal, Specialty,or rare disease experience a plus * Proven leadership skills, with experience coaching and motivating a team * Proven exceptional external customer focus and building strong relationship with KOLs. * Ability to bring strategy to life through execution. * Proven ability to work cross-functionally. **Why Novartis:** Helping people with disease and their families takes more than innovative science. It takes a community of smart, passionate people like you. Collaborating, supporting and inspiring each other. Combining to achieve breakthroughs that change patients’ lives. Ready to create a brighter future together? https://www.novartis.com/about/strategy/people-and-culture **Benefits and Rewards:** Learn about all the ways we’ll help you thrive personally and professionally. Read our handbook (PDF 30 MB)",
    "keywords": [
     "策略規劃"
    ]
