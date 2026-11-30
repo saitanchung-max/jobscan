@@ -1,133 +1,236 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-11-29T07:55:57Z",
+ "scanned_at": "2026-11-30T08:56:26Z",
  "group_stats": {
   "linkedin:business operations": 0,
   "indeed:business operations": 0,
-  "linkedin:chief of staff": 10,
+  "linkedin:chief of staff": 25,
   "indeed:chief of staff": 0,
-  "linkedin:strategy and operations": 25,
+  "linkedin:strategy and operations": 10,
   "indeed:strategy and operations": 0,
-  "linkedin:digital transformation": 25,
-  "indeed:digital transformation": 4,
+  "linkedin:digital transformation": 10,
+  "indeed:digital transformation": 2,
   "linkedin:AI implementation": 25,
-  "indeed:AI implementation": 6,
-  "linkedin:經營企劃": 25,
-  "indeed:經營企劃": 1,
-  "linkedin:策略規劃": 25,
+  "indeed:AI implementation": 1,
+  "linkedin:經營企劃": 10,
+  "indeed:經營企劃": 2,
+  "linkedin:策略規劃": 0,
   "indeed:策略規劃": 3,
-  "linkedin:AI導入": 10,
+  "linkedin:AI導入": 20,
   "indeed:AI導入": 6
  },
- "total_listed": 89,
- "new_count": 8,
+ "total_listed": 69,
+ "new_count": 16,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4485544276",
-   "title": "Senior Manager-Digital and Technology-Hong Kong and Taiwan",
-   "company": "GSK",
-   "location": "Zhongzheng District, Taipei City, Taiwan",
-   "datePosted": "2026-11-28",
+   "url": "https://www.linkedin.com/jobs/view/4496304524",
+   "title": "Operations & Projects Manager",
+   "company": "AIFIAN",
+   "location": "Neihu District, Taipei City, Taiwan",
+   "datePosted": "2026-11-30",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4496302565",
+   "title": "Head of Artificial Intelligence",
+   "company": "Bora Pharmaceuticals",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-11-30",
+   "salary": "None-None",
+   "jd": "The Head of AI is the senior leader accountable for Bora's enterprise artificial intelligence strategy, governance and delivery. Reporting to the CIO, the role turns business demand for AI into a prioritized, well-governed portfolio of solutions that deliver measurable value across manufacturing, quality, laboratories, supply chain, commercial and corporate functions. Operating in a regulated pharmaceutical and CDMO environment, the Head of AI ensures that every AI use case is designed, validated and monitored in line with GxP, data-integrity, privacy and cybersecurity requirements. The role chairs or supports the AI Council, owns the AI intake and prioritization process, and works closely with IT functional leaders, site leads, Quality and business executives so that AI becomes a shared, reusable enterprise capability rather than a set of isolated pilots. The scope of the role may be expanded to include Business Intelligence, depending on the background and experience of the successful candidate. **Responsibilities** ***Key responsibilities include the following, but are not limited to:*** **AI Strategy and Roadmap** * Define and maintain Bora's enterprise AI vision, strategy and multi-year roadmap in alignment with the CIO, the IT strategy and business objectives. * Identify high-value opportunities for AI, including generative AI, agentic AI, machine learning and advanced analytics, across CDMO operations, Quality, laboratories, supply chain, commercial and corporate functions. * Develop business cases, value-realization models and investment plans for AI initiatives, and report benefits and outcomes to the CIO and executive leadership. * Monitor the external AI landscape, including vendors, platforms, industry practices and regulatory developments, and advise leadership on implications for Bora. **AI Governance, Risk and Compliance** * Lead the AI governance framework, including AI policy, acceptable-use standards, risk classification of use cases, and approval and review processes. * Chair or support the AI Council and the regular AI governance forum, and own the enterprise AI intake, triage and prioritization process. * Ensure AI solutions used in GxP-relevant processes meet regulatory expectations, including computerized systems validation, GAMP 5, 21 CFR Part 11, EU GMP Annex 11 and emerging AI-specific guidance from health authorities. * Embed responsible-AI principles covering transparency, explainability, human oversight, bias and fairness, model monitoring and data integrity (ALCOA+). * Partner with Cybersecurity, Legal, Privacy and GRC leaders to manage AI-related security, intellectual property, data-protection and third-party risk, and to support audit and inspection readiness. **AI Platforms, Architecture and Delivery** * Own the enterprise AI platform and architecture, including the selection and management of AI models, tools, copilots and agent platforms, in alignment with CIO Office architecture governance. * Establish reusable patterns, standards and guardrails for building, integrating, testing, deploying and monitoring AI solutions (MLOps and LLMOps). * Lead delivery of the AI portfolio from proof of concept through validated production use, with clear success criteria, stage gates and lifecycle management. * Work with Data and Analytics, Enterprise Applications and Infrastructure leaders to ensure data quality, data access and integration needed for AI at scale. **Business Partnership and Adoption** * Serve as the primary AI partner to business leaders and site leadership teams, translating business priorities into AI use cases and delivery plans. * Drive adoption and change management for AI tools, including Microsoft 365 Copilot and other enterprise AI capabilities, so that deployed solutions are used and deliver value. * Lead AI literacy and training programs for employees and leaders, and build an internal community of practice and AI champions across sites. **People, Vendor and Financial Leadership** * Build, lead and develop a high-performing AI team, combining internal talent, matrixed IT professionals and external partners, while fostering Bora's desired culture. * Manage strategic AI vendors, platform providers and implementation partners to ensure best value, contract compliance and responsible use. * Plan, manage and report the AI budget, including licensing, consumption-based platform costs and project investments. **Potential Scope: Business Intelligence** Depending on the experience of the successful candidate, the role may also take on leadership of Bora's Business Intelligence (BI) function. In that case, responsibilities would include: * Own the enterprise BI and reporting strategy, platforms and roadmap, including governed self-service analytics and executive dashboards. * Lead the BI team and align data models, data quality and reporting standards with the AI platform so that analytics and AI share one trusted data foundation. Key Success Measures * Business value delivered by AI initiatives (productivity, cost, quality and cycle-time improvements) * Number of AI use cases moved from pilot to governed production use * Compliance of AI solutions with GxP, validation, data-integrity and security requirements * Timeliness of AI intake review, prioritization and decision-making * Employee adoption and satisfaction with enterprise AI tools * AI budget, vendor and project delivery performance **Qualifications** **Experience and Skills** * 10+ years of progressive experience in information technology, data and analytics, or digital transformation, including 5+ years leading AI, machine learning or advanced analytics programs at enterprise scale. * Proven track record of moving AI solutions from proof of concept into production with measurable business outcomes. * Experience in pharmaceutical, biotechnology, CDMO, medical device or another regulated life-sciences environment is strongly preferred. * Strong working knowledge of GxP, computerized systems validation, GAMP 5, 21 CFR Part 11, EU GMP Annex 11 and data-integrity principles, and how they apply to AI and machine-learning systems. * Familiarity with AI governance and risk frameworks, such as the EU AI Act, NIST AI Risk Management Framework and ISO/IEC 42001. * Hands-on understanding of generative AI, large language models, agentic AI, machine learning and modern data platforms, including major cloud AI services and enterprise copilots. * Closely attuned to developments in AI and broader industry technology, with a demonstrated habit of tracking emerging tools, platforms and practices, especially in pharmaceutical and life sciences, and judging which are ready for practical use at Bora. * Experience leading business intelligence, reporting and analytics platforms (for example, Power BI) and data teams is a strong advantage. * Experience building AI governance bodies, policies and intake processes, and leading cross-functional councils. * Demonstrated ability to build and lead teams, manage vendors and budgets, and influence senior executives. * Excellent communication skills, with the ability to explain AI opportunities and risks to non-technical audiences. * Strong English proficiency, both written and spoken, is required. The role is global in nature and works frequently with the US and Canada management teams. * Working Languages: Mandarin Chinese and English * Ability to manage and work with remote and multinational teams across time zones. **Education** **Required:** * Bachelor's degree in computer science, data science, engineering, statistics or a related technical field. **Preferred:** * Master's degree or PhD in computer science, artificial intelligence, data science or a related field, or an MBA. * Certifications in cloud AI platforms, AI governance or enterprise architecture (for example, TOGAF). * Project Management Professional (PMP) or equivalent program-management certification. **Travel Requirements** Ability and desire to travel domestically",
+   "keywords": [
     "chief of staff",
     "digital transformation",
-    "策略規劃",
+    "AI implementation",
     "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495092273",
-   "title": "Head, National Account Management",
-   "company": "foodpanda",
-   "location": "Xinyi District, Taipei City, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495532480",
+   "url": "https://www.linkedin.com/jobs/view/4496088202",
    "title": "Medical Excellence Lead, Hong Kong and Taiwan",
    "company": "Sanofi",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-26",
+   "datePosted": "2026-11-29",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations"
+    "chief of staff"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495081212",
-   "title": "Director, Solution Architect",
-   "company": "dentsu",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495060676",
-   "title": "Associate Consultant, Launch Graduate Program 2027 - Taipei, Taiwan",
-   "company": "Mastercard",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-27",
-   "salary": "None-None",
-   "jd": "Services within Mastercard is responsible for acquiring, engaging, and retaining customers by managing fraud and risk, enhancing cybersecurity, and improving the digital payments experience. We provide value-added services and leverage expertise, data-driven insights, and execution. Make an Impact as an Associate Consultant As an Associate Consultant, you will collaborate within small teams to help some of the world's biggest brands answer and often implement solutions for their most challenging strategic questions. You will immediately create meaningful contributions through taking ownership of deliverables and building external relationships with clients. Focusing on technology and data, you will gain broad exposure to a range of industries, including financial services, retail, restaurants, hospitality and more. We are looking for passionate and talented professionals, who share our vision for helping our customers with their most urgent business needs, and we are recruiting for 3 career tracks that make up our team: 1. Business Experimentation Leverage Mastercard's industry-leading predictive analytics platform, Test & Learn®, and SQL to run data-backed business experiments for our clients. Consultants focus on data science-based solutions to provide insights on various business initiatives, including product launches, marketing campaigns, customer loyalty, and pricing across various industries that touch many Fortune 500 companies. Partner directly with clients to share findings and help determine which ideas are effective, as well as where, when, and how to implement them. Sampling of questions we help our customers answer: Where should a retailer open new stores to maximize profitability and minimize the cannibalization of nearby omnichannel sales? What bonus should be provided to someone opening a credit card account to entice them to use the card regularly? Team members will typically support 2-4 clients concurrently, and develop a deep understanding of client business challenges through longer term engagements (typically lasting 1-2 years). 2. Strategy & Transformation Guide clients through strategic, tactical, operational, and transformational challenges to enhance performance and operations. Our engagements cover diverse areas, including product development, marketing, customer loyalty, and innovation. Working with clients from various industries, many S&T engagements directly interface with numerous Fortune 500 companies. This role aligns with the practices of traditional management consulting firms. Sampling of questions we help our customers answer: How can a global financial services institution be successful at entering a hyper competitive new market? How can a customer improve its operating model to better achieve operational, financial and strategic goals? Team members typically support 1-3 projects concurrently, with each project lasting for approximately 8-16 weeks. 3. Marketing Services Develop strategies and lead implementation of marketing campaigns and engagements; evaluate results to drive performance on behalf of Mastercard’s clients. Provide deep direct marketing expertise across channels, leveraging customer, behavioral and transactional data and defining tangible results to both the client and Mastercard. Sampling of questions we help our clients answer: How does a fintech client optimize new customer acquisition and existing customers’ life cycle value through effective targeting and communications? How does a retail client drive foot traffic into store post-covid and/or optimize their ecommerce website to increase basket-size and average spend per customer? How can a large financial institution best execute on a portfolio conversion – for example, after purchasing another issuer’s portfolio – including components like internal and external communications, market launch, and more? Team members typically support 1-3 projects from any domain and build fundamental marketing and consulting toolkit. Bring your Passion and Expertise We recruit for and value the following core competencies: Passion: Actively seeks responsibility and takes pride in delivering the highest quality results and recommendations to our clients. Proven record of leadership in a work setting and/or through extracurricular activities. Analytic Excellence: Demonstrates a strong aptitude for structured problem solving, analytical and quantitative skills. Experience using data analysis or querying tools (e.g., SQL, SAS, Excel or Tableau) is an asset (particularly for Performance Analytics or Business Experimentation tracks). Business Interest: Clear interest in the world of business, and intuition for the way that companies make decisions. Rapid Growth: Eagerness to learn quickly, both through Mastercard's structured training curriculum and organic development opportunities. Teamwork: Willingness to work within small teams to produce outstanding deliverables, with a will to win attitude. Integrity: Outstanding record of academic achievement. Commitment to Mastercard's values of honesty and integrity with a willingness to embrace and learn from mistakes. Diverse Perspective: Brings a unique skillset or approach to the table in every client engagement or internal activity. Communication: Ability to communicate complex ideas effectively. Excellent written and verbal communication skills. AI-Native Mindset (important): Ability to leverage AI for analysis, research, and real-world problem solving, with curiosity to explore new tools and turn technology into tangible outcomes. Qualifications: • Undergraduate or master’s degree with an expected graduation date between Dec 2026-July 2027 • Able to start work on 19 July 2027. • You do not require any work visa sponsorships to work in Taiwan. • Ability to communicate complex ideas effectively – both verbally and in writing – in English and the local office language (viz. Mandarin Chinese). Application Instructions: You are highly encouraged to submit a cover letter, resume and transcript (unofficial/official). After the application deadline, candidates will receive a short survey to indicate their track preferences. This information will be leveraged to best match applicants with their desired track. Track placement will indicate the types of projects where you will spend most of your time; however, we encourage and enable working across tracks to allow team members to acquire diverse skills and experiences. Application deadline: Dec 7, 2026 (Mon), 23:59 \\* Important: The end date at the top of the page is displayed as Dec 8, 2026, 00:00. This corresponds to the deadline at the end of Dec 7, so please make sure to submit your application no later than 23:59 on Dec 7, 2026. To participate in our job simulation and experience what it’s like to work as a Consultant at Mastercard visit: https://www.theforage.com/simulations/mastercard/advisors-client-services-xvlw",
-   "keywords": [
-    "經營企劃",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495592768",
-   "title": "知名上市醫藥企業：(資深) 藥品產品經理",
+   "url": "https://www.linkedin.com/jobs/view/4495897896",
+   "title": "Plant Director-Display",
    "company": "Adecco",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-11-27",
+   "location": "Hsinchu Metropolitan Area",
+   "datePosted": "2026-11-28",
    "salary": "None-None",
-   "jd": "nan",
+   "jd": "上市櫃電子大廠 **Requirements** * Bachelor’s degree or above, with at least 15 years of marketing experience in the electronics industry. * Proven expertise in global integrated marketing and brand management. * Strong market intelligence, strategic planning, and business development capabilities. * Demonstrated team leadership and cross-functional project management skills.(Team size>5) * Fluent English; **Key Responsibilities** * Lead Corp integrated marketing, brand strategy, and multichannel campaigns. * Conduct market intelligence and competitive analysis to support strategic planning. * Drive product positioning, value propositions, and market expansion. * Explore emerging applications, business models, and strategic partnerships. * Oversee digital marketing platforms, industry initiatives, and international brand exposure. 新竹市 Hsinchu City",
    "keywords": [
-    "策略規劃"
+    "chief of staff"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495597510",
-   "title": "(Sr.) Product Manager, OHBU (Lung)",
-   "company": "Amgen",
+   "url": "https://www.linkedin.com/jobs/view/4495585938",
+   "title": "南港知名外商品牌廠:CPS Program Office Project Manager",
+   "company": "Adecco",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-11-27",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "策略規劃"
+    "chief of staff"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4485811531",
-   "title": "Sr/ Brand Manager - Renal",
-   "company": "Novartis",
+   "url": "https://www.linkedin.com/jobs/view/4486908803",
+   "title": "Payments Country Product Head- Senior Vice President",
+   "company": "Citi",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-11-26",
+   "datePosted": "2026-11-27",
    "salary": "None-None",
-   "jd": "**Summary** Sr/Brand Manager - Renal Location : Taipei Want to bring a new medicine to market and see the difference it makes for patients? Join Novartis as a Brand Manager. Our purpose is to reimagine medicine to improve and extend people's lives. You'll get the scope to own a launch, real visibility with regional teams, and a culture that supports curiosity and growth. **About The Role** **Major Accountabilities:** * Lead brand strategy and launch planning as part of the Integrated Brand and Launch Teams. * Carry out, track and analyse tactical plans that drive brand growth and market share. * Develop promotional activities that follow internal SOPs and the Code of Conduct. * Manage brand budgets, forecasts and the marketing mix to make sure spending pays off. * Gather market and customer insights to find new opportunities. * Work with Medical colleagues to identify key centres, KOLs and patient needs in your territory. * Make sure all safety and regulatory communications to healthcare professionals are compliant. **Requirements** * At least 5 years of brand management experience in pharma industry * New product launch experience, with strong launch skills and demonstrated track record in launch * Renal, Specialty,or rare disease experience a plus * Proven leadership skills, with experience coaching and motivating a team * Proven exceptional external customer focus and building strong relationship with KOLs. * Ability to bring strategy to life through execution. * Proven ability to work cross-functionally. **Why Novartis:** Helping people with disease and their families takes more than innovative science. It takes a community of smart, passionate people like you. Collaborating, supporting and inspiring each other. Combining to achieve breakthroughs that change patients’ lives. Ready to create a brighter future together? https://www.novartis.com/about/strategy/people-and-culture **Benefits and Rewards:** Learn about all the ways we’ll help you thrive personally and professionally. Read our handbook (PDF 30 MB)",
+   "jd": "nan",
    "keywords": [
-    "策略規劃"
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4486598655",
+   "title": "HR Business Parter",
+   "company": "Lam Research",
+   "location": "Hsinchu Metropolitan Area",
+   "datePosted": "2026-11-27",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4496090902",
+   "title": "Lead Software Engineer",
+   "company": "AIFIAN",
+   "location": "Neihu District, Taipei City, Taiwan",
+   "datePosted": "2026-11-30",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4480147320",
+   "title": "(Sr.) Applied AI Backend Engineer",
+   "company": "TrendAI",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-11-27",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4485893465",
+   "title": "Vision Algorithms Service Engineer",
+   "company": "Brooks Automation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-11-27",
+   "salary": null,
+   "jd": "Brooks is a leading provider of automation solutions with over 40 years of experience in the semiconductor industry, offering precision robotics, integrated automation systems, and contamination control solutions that empower chip manufacturers worldwide. Our product portfolio includes a range of automation solutions, including robots, vacuum systems, and atmospheric robots for semiconductor manufacturing (www.brooks.com). Are you looking for a place where you can be part of a transformation? Join us at Brooks Automation and be a part of a dynamic organization that is shaping the future of technology. Vision Algorithms Service Engineer **Job Description** **About the Role:** Join Brooks CCS/CCS-RS Software Service Team and play a key role in supporting advanced semiconductor inspection systems. You will work closely with customers and global engineering teams to troubleshoot complex software and vision inspection issues, improve system performance, and deliver technical solutions in high-tech manufacturing environments. This role is ideal for engineers with experience in machine vision, image processing, or semiconductor equipment who enjoy solving challenging technical problems. **Work Location:** Onsite – Zhubei City, Hsinchu County, Taiwan. **Key Responsibilities:** * Provide advanced technical support for semiconductor inspection systems and machine vision applications. * Diagnose and resolve complex software, image processing, and system performance issues. * Analyze inspection results, system logs, and diagnostic data to identify root causes and implement solutions. * Support equipment installation, software upgrades, and customer acceptance activities. * Collaborate with global Software Engineering, Technical Support, and Sustaining Engineering teams to drive issue resolution and product improvements. * Deliver technical training and guidance to customers and field service teams. **Qualifications:** * Bachelor's degree in Computer Science, Electrical Engineering, Automation Engineering, or related disciplines. * 3+ years of experience in semiconductor equipment, machine vision, industrial automation, or related industries. * Familiarity with HALCON image processing. * Strong troubleshooting and root cause analysis skills. * Ability to analyze system logs, inspection data, and diagnostic reports. * Intermediate English communication skills. * Experience with semiconductor inspection or vision systems. * Knowledge of machine vision, image processing, or defect inspection applications. * Experience supporting customer-facing technical environments. **Salary Ranges** NT$942,999.64 TWD to NT$1,275,823.04 TWD",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4495597915",
+   "title": "North Asia FDD Engineer",
+   "company": "JLL",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-11-27",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4477365300",
+   "title": "Software Engineer",
+   "company": "Brooks Automation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-11-27",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4495926209",
+   "title": "Cluster FP & A Manager-Can Remote - GC875976",
+   "company": "Morgan Philips Group",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-11-30",
+   "salary": "None-None",
+   "jd": "**Business partnering** • Deliver best class business partnering to Sales Team via financial modeling and KPIs to drive faster and better commercial deliverables • Support monthly S&OP, long-term strategic plans (10-year plan, etc.) and provide clear recommendations leading to robust decision making **Commercial performance monitoring** • Conduct in-depth analysis of key sales channels, including Le Cercle to understand the mix of customer, portfolio and growth levers • Identify R&O on a timely basis and tap into S&OP cycle to reflect the underlying business performance • Key responsibility to co-design the centralized view of Control Tower that provides timely visibility and analytics across key organization's operations and KPIs in order to make data-driven decisions and to optimize performance • Deep-dive analysis of E2E performance across key channels including sell-in, depletion, sell-out and trade inventory management **Cash Reporting & Management** • Ensure smooth cash reporting on monthly/quarterly basis to meet key reporting timelines such as quarterly rolling forecast, R&O and the guidelines provided by HQ Cash/Treasury team • CAPEX management including actual and forecast planning • Provide good visibility of cash movement according to changes on P&L and Balance sheet in order to prepare Cash Flow statement • Work closely with Accounting Team to review Balance sheet to understand and analyze variance on timely basis",
+   "keywords": [
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4496089966",
+   "title": "Growth Marketing Manager",
+   "company": "AIFIAN",
+   "location": "Neihu District, Taipei City, Taiwan",
+   "datePosted": "2026-11-30",
+   "salary": "None-None",
+   "jd": "**About AIFIAN** AIFIAN is an AI-powered retail platform that bridges the gap between wanting something and knowing exactly what to buy. Shopping for complex products shouldn't feel like a research project. We're building a buying agent that replaces the stress of guessing with the confidence of a trusted recommendation. It's the precision of a personal shopper with the speed of an algorithm. We are changing the game from 'Browse & Hope' to 'Describe & Decide.' You provide the context — who it's for, the occasion, your budget — and our AI does the work. It narrows the world down to two curated options and sources the product for you. We don't hand you a catalog and wish you luck. We act as the knowledgeable friend who says 'trust me, this one' — and get it delivered to your door. **About the Role** At AIFIAN, marketing is about driving growth and measurable business outcomes. We're looking for a **Growth Marketing Manager** who approaches marketing with an entrepreneurial mindset—commercially savvy, data-driven, and quick to identify and capitalize on new opportunities. This role owns the entire user growth funnel—from first click to lifelong customer. You’ll experiment boldly, rapidly test ideas, and scale initiatives that prove successful. If you're motivated by impact, energized by data, and have the practical \"street smarts\" to go beyond textbook frameworks, we'd love to have you on our team. **What You'll Do** * Build and lead integrated growth and marketing initiatives across paid, organic, referral, social, in-app, and offline channels, always tying creative execution back to clear business and growth impact. * Identify growth opportunities others might overlook and turn them into bold yet practical campaigns and experiments. * Own channel strategy and execution across core platforms (Meta, Google, LINE) while continuously testing new channels, iterating on creatives, audiences, and tactics to hit business targets. * Plan and execute go-to-market strategies for new products and features, ensuring close alignment between launches, campaigns, and user needs. * Work closely with Product, Design, and Customer Success to connect growth initiatives with feature launches and end-to-end user journeys. * Map and analyze the user journey to identify drop-offs, and improve onboarding, lifecycle communications, and in-app nudges to drive activation and engagement. * Build brand stories that resonate locally and can scale globally with key audiences. * Manage relationships with agencies, influencers, and media partners to amplify campaign reach and effectiveness. * Define success metrics, own dashboards for key growth indicators, and regularly share clear insights, learnings, and next bets with the leadership team. **What We Look For** * 5+ years in growth or performance marketing for consumer tech. * Proven track record in driving measurable growth outcomes, with a strong ability to directly impact business metrics. * Expert with GA4, Mixpanel, Ads Manager, and attribution tools. * Entrepreneurial and resourceful—comfortable experimenting, pivoting quickly, and making decisions based on practical insights. * Clear communicator who can turn data into stories for teammates and leadership. * Comfortable with ambiguity and rapid change, thriving in a dynamic, high-paced startup environment. * Genuine enthusiasm for digital products and collaboration with product teams. **Why Join Us** * **High Impact** : Own the entire growth funnel, directly influencing business success through your strategic decisions. * **Startup Autonomy** : Rapidly test, learn, and scale without heavy bureaucracy. * **Direct Visibility** : Collaborate with the CEO and leadership on strategy, presenting results and insights regularly.",
+   "keywords": [
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494997441",
+   "title": "Technical Sales Engineering Manager, Taiwan",
+   "company": "Overview AI",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-11-28",
+   "salary": "None-None",
+   "jd": "**About Overview.ai** Overview.ai is bringing the cutting edge of AI computer vision to manufacturing, solving inspection problems that were previously not solvable with traditional machine vision. We’re a full-stack company: we deploy GPU-powered cameras on production lines, run inference on the edge, and operate a platform that supports large fleets of devices deployed across the world. We’re growing extremely fast. Our customers love the product because it works: high accuracy, fast deployment, and an operator-friendly experience that makes real factory rollouts possible, not just pilots. **THE OPPORTUNITY** Our Technical Sales Engineering team is why customers trust Overview with the inspections incumbents could not solve. This seat owns some of our largest and fastest-growing accounts directly. You’ll be the expert on the line and the person customers call. Then you’ll build and lead the Technical Sales Engineers and Vision Lab Engineers who scale that work across the region. This is a player-coach role: field first, with the team you build as the multiplier. **WHY THIS ROLE IS EXCITING** * Own accounts that move the company: You carry some of Overview’s most important customer relationships yourself, and your work shows up directly in revenue and expansion. * Solve what incumbents can’t: Customers bring us the inspections that broke traditional machine vision. You’re the one who makes them work. * Build the team you wish you had: Hire, develop, and set the bar for TSEs and Vision Lab Engineers in a market where great vision talent is rare. * High autonomy, high trust: You lead technical strategy in the room and own outcomes end to end. **What You’ll Own** * Key accounts: Own a portfolio of high-value customers directly, from pre-sales discovery through deployment and expansion. * Vision strategy: Design lighting and optics solutions for the hardest inspections, and be the final technical call on difficult applications. * Deal support: Lead technical discovery, demos, and proofs of concept that position Overview against Cognex, Keyence, Hikrobot, and other incumbents. * Team building: Hire, onboard, and develop TSEs and Vision Lab Engineers, and set the technical bar they work to. * Field execution: Coach the team through deployments, review imaging setups, and step in on site when a project needs it. * Playbooks and standards: Turn one-off wins into golden configs, reference setups, and training that make every rollout faster. * Market intelligence: Feed customer and competitor insight back to product and go-to-market teams. **Required** **WHO YOU ARE** * Deep, hands-on machine vision experience with a heavy emphasis on lighting and optics, not just camera setup * Track record of personally owning major customer accounts and driving the technical wins that closed and expanded them * Experience leading, mentoring, or managing engineers in a field applications or sales engineering function * Track record of solving difficult inspections in production environments (reflective or transparent surfaces, tight geometry, high speed, variable presentation) * Ability to operate independently in factories and own outcomes end to end * Fluent Mandarin Chinese and professional working English * Strong communicator who can explain optical strategy clearly to customers, plant leadership, and teammates * Based in Taipei, Taiwan, and willing to travel across Taiwan **Strong Preferences** * Experience building or scaling a technical team from a small base * Vision solutions delivered across multiple industries (electronics, automotive, connectors, batteries, packaging) * Advanced optical methods: telecentric, polarization, structured light, multi-angle, spectral techniques * Hands-on experience with competing platforms such as Cognex, Keyence, MVTec HALCON, or Hikrobot **Why Overview.ai** * Extreme growth and real-world impact: We’re not building demos. We’re deploying AI systems on real production lines, at scale. * Talent density: You’ll work with world-class engineers and operators across AI, embedded systems, and enterprise deployment. * Front-row seat to the AI manufacturing wave: One of the biggest transformations happening in industry right now. * Ownership: Your work directly changes the trajectory of the company. * Global exposure: You’ll work with the most advanced customers and factories in the world.",
+   "keywords": [
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4478825063",
+   "title": "PCB Design EDA and AI Engineer - New College Graduate 2027",
+   "company": "NVIDIA",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-11-27",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI導入"
    ]
   }
  ]
