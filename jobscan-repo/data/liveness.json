@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-23T02:27:33.599Z",
+ "checked_at": "2026-11-30T03:17:17.377Z",
  "summary": {
   "closed": 16,
-  "unknown": 33,
-  "open": 6
+  "open": 7,
+  "unknown": 32
  },
  "results": [
   {
@@ -24,8 +24,8 @@
    "url": "https://www.linkedin.com/jobs/view/4430418530/",
    "company": "Winbond",
    "title": "AI Enablement & Adoption PM",
-   "status": "unknown",
-   "evidence": "linkedin authwall"
+   "status": "open",
+   "evidence": "HTTP 200, content ok"
   },
   {
    "url": "https://www.104.com.tw/job/8bdt1",
@@ -116,7 +116,7 @@
    "company": "NIQ",
    "title": "Strategic Analytics & Insights Analyst",
    "status": "closed",
-   "evidence": "HTTP 404"
+   "evidence": "matched: Page not found"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4379774988/",
@@ -242,7 +242,7 @@
    "company": "Shopee",
    "title": "AI Project Management/BI",
    "status": "closed",
-   "evidence": "HTTP 404"
+   "evidence": "matched: Page not found"
   },
   {
    "url": "https://www.cake.me/companies/cathayins/jobs/ba18b0",
@@ -277,7 +277,7 @@
    "company": "American Express",
    "title": "Digital Capability Specialist",
    "status": "closed",
-   "evidence": "matched: Page not found"
+   "evidence": "HTTP 404"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4233477917",
@@ -340,7 +340,7 @@
    "company": "Dell",
    "title": "Strategic BD Senior Consultant",
    "status": "closed",
-   "evidence": "HTTP 404"
+   "evidence": "matched: Page not found"
   },
   {
    "url": "https://www.104.com.tw/job/91f6i",
