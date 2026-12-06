@@ -1,185 +1,129 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-05T08:18:55Z",
+ "scanned_at": "2026-12-06T08:04:29Z",
  "group_stats": {
-  "linkedin:business operations": 0,
+  "linkedin:business operations": 25,
   "indeed:business operations": 0,
-  "linkedin:chief of staff": 0,
+  "linkedin:chief of staff": 20,
   "indeed:chief of staff": 0,
   "linkedin:strategy and operations": 10,
   "indeed:strategy and operations": 0,
-  "linkedin:digital transformation": 25,
-  "indeed:digital transformation": 9,
-  "linkedin:AI implementation": 25,
+  "linkedin:digital transformation": 10,
+  "indeed:digital transformation": 5,
+  "linkedin:AI implementation": 0,
   "indeed:AI implementation": 8,
   "linkedin:經營企劃": 10,
   "indeed:經營企劃": 0,
-  "linkedin:策略規劃": 0,
+  "linkedin:策略規劃": 20,
   "indeed:策略規劃": 2,
   "linkedin:AI導入": 25,
   "indeed:AI導入": 0
  },
- "total_listed": 66,
- "new_count": 12,
+ "total_listed": 83,
+ "new_count": 8,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498290831",
-   "title": "Head of Business Department",
-   "company": "Wistron Medical Technology",
-   "location": "Xizhi District, New Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
+   "url": "https://www.linkedin.com/jobs/view/4497773020",
+   "title": "Sr. Sales Ops Specialist",
+   "company": "Lenovo",
+   "location": "Zhongshan District, Taipei City, Taiwan",
+   "datePosted": "2026-12-05",
    "salary": "None-None",
-   "jd": "**Job Overview:** The Head of Business Department is a senior leadership role responsible for overseeing the full spectrum of commercial operations, strategic partnerships, market development, and business growth initiatives across Wistron Medical Technology’s OBM product lines and regions. This role leads the development and execution of growth strategies, aligns business functions, and works closely with the product, marketing, and regional teams to drive sustainable performance and long-term value creation. The ideal candidate is a commercially minded strategist and team builder who thrives in dynamic, cross-border healthcare markets and can align internal resources and external partnerships toward shared business outcomes. **Key Responsibilities:** **1.Strategic Business Planning & Growth Execution** • Develop and lead the commercial strategy across all business lines (e.g., exoskeleton, AI monitoring systems, smart care solutions). • Define and execute annual business goals, P&L targets, go-to-market roadmaps, and market expansion plans. • Identify new markets, channels, and strategic opportunities—including geographic expansion, partnership models, and new service lines (e.g., RaaS/OaaS). • Lead cross-functional alignment between product, R&D, marketing, sales, and customer success teams to ensure coherent execution. **2.Partnerships & Market Development** • Build and manage strategic partnerships, distributor networks, channel alliances, and key customer relationships. • Lead high-level negotiations with global distributors, hospitals, health systems, or rehabilitation networks. • Drive public-private collaborations and co-development opportunities aligned with healthcare trends and reimbursement pathways. • Oversee the identification, onboarding, and performance management of regional partners. **3.Business Operations & Cross-Functional Leadership** • Lead and coach direct reports across commercial functions, including regional business leads, sales managers, and business analysts. • Collaborate with corporate functions (finance, legal, regulatory, marketing, R&D) to ensure commercial readiness and compliance. • Ensure efficient business processes, reporting standards, and KPI dashboards are implemented and actively reviewed. • Establish mechanisms to align local execution with corporate business strategies and global priorities. **4.Financial Management & Performance Tracking** • Own revenue forecasting, market performance analysis, and commercial budgeting for assigned business units. • Monitor performance metrics such as revenue, gross margin, channel performance, and customer retention. • Present regular business reviews and strategic insights to executive leadership and board-level stakeholders. **5.Global & Regional Alignment** • Represent the business unit in global coordination meetings, partner summits, and international trade events. • Support regional go-to-market planning in priority markets (e.g., Taiwan, Japan & etc). • Align subsidiary business plans with HQ direction, ensuring cultural and operational adaptability across geographies. **Qualifications & Experience:** * Bachelor’s degree or above in Business, Healthcare Management, Marketing or a related field; MBA or equivalent is strongly preferred. * 10+ years of experience in commercial leadership, business development, or general management, with proven success in healthcare or medical device sectors. * Experience working in multinational, cross-cultural environments with distributed teams and partner networks. * Strong understanding of healthcare sales models, reimbursement systems, and regulatory frameworks across key markets. * Excellent communication, negotiation, and executive-level presentation skills. * Fluent in English and Mandarin; additional languages (e.g., Japanese) are a plus. * Willingness to travel internationally for business execution and partner engagement. **Key Attributes for Success:** * Visionary leadership with the ability to translate strategy into actionable business plans. * Strong commercial acumen with a data-informed, customer-centric mindset. * A collaborative leader who can build high-performing teams and coordinate across technical and commercial disciplines. * Agile, resilient, and driven to lead transformation and global business expansion. * High integrity, strategic mindset, and passion for advancing technology-enabled healthcare solutions.",
+   "jd": "nan",
    "keywords": [
+    "business operations",
     "strategy and operations",
     "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498560323",
-   "title": "Principal, Program Manager",
-   "company": "Entegris",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations",
-    "digital transformation",
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495753914",
-   "title": "Associate Director of Digital PM & Client Experience",
-   "company": "Standard Chartered",
-   "location": "Banqiao District, New Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "**Job Description** We are looking for an experienced professional to help shape and enhance the end-to-end digital client experience across our Retail and Wealth products. In this role, you will work closely with business, product, technology and country stakeholders to design and implement effective client journeys, policies and processes. You will also identify opportunities to simplify, standardise and automate processes while ensuring appropriate risk and regulatory requirements are embedded. **Key responsibilities:** * Design and enhance end-to-end digital client journeys * Apply process design principles across programmes and change initiatives * Collaborate with business and technology teams to develop practical and scalable solutions * Review and validate process designs and documentation * Identify opportunities for process standardisation, automation and streamlining * Track implementation progress, manage dependencies and resolve delivery blockers * Support change communication and transition activities **What we’re looking for:** * Bachelor’s degree in any discipline * At least 5 years of experience in financial services or a digital-related industry * Experience designing customer processes within a large organisation * Strong data analysis, visualisation and storytelling capabilities * Solid project and change management experience * Strong stakeholder management and problem-solving skills * Excellent communication skills in both Chinese and English If you are passionate about improving client journeys and using data and process design to create better digital experiences, we would be pleased to hear from you. **Profile Description** Standard Chartered Bank",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4336041216",
-   "title": "AI (SR.) Consultant－Deloitte Forensic & Financial Crime－Consulting Businesses",
-   "company": "Deloitte",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "Req Id: 822 Job Function: Risk, Regulatory & Forensic Job Location: Taipei **About The Business** 金融犯罪防制團隊為結合金融與非金融產業、風險管理、資訊科技、法律諮詢之跨背景顧問團隊，協助國內與國外多家中大型金融機構強化金融犯罪風險管理活動，包含防制洗錢、金融詐欺、公平待客、新興科技風險管理、誠信經營、金融犯罪管理系統導入等多元管理議題。 **Work You'll do** * 運用生成式AI及各類新興AI工具，協助企業評估AI應用需求，規劃並推動AI技術導入。 * 提供生成式AI、大型語言模型（LLM）及AI應用相關諮詢，協助企業發掘業務流程及營運管理之AI應用場景。 * 使用Python撰寫自動化腳本，進行資料處理、數據分析及流程自動化，提升工作效率與資料應用效益。 * 協助企業規劃AI應用策略、數位轉型方案及資料治理機制，推動AI技術與既有業務流程整合。 * 規劃及執行生成式AI、AI工具應用及自動化流程相關教育訓練，協助企業提升AI應用能力。 * 持續研究生成式AI、大型語言模型、AI Agent等新興技術，探索其於金融服務、風險管理及企業營運等領域之應用。 * 參與國內大型企業及金融機構之AI導入與AI治理專案，整合AI技術應用架構。 **Requirements** * 大學以上資訊管理或工程相關科系所畢業。 * 熟悉生成式AI、大型語言模型（LLM）、AI Agent相關技術及應用，具備Python程式設計、工作流程自動化或API串接整合經驗者尤佳。 * 具備至少3年以上資訊技術、AI應用、程式開發或企業數位轉型相關工作經驗，具備企業AI導入或顧問專案經驗者尤佳。 * 對生成式AI、新興科技及企業AI應用發展具有高度興趣，能持續研究新興技術並探索其實務應用場景。 * 邏輯思考能力佳，具創造力及解決問題之能力與企圖。 * 具良好之溝通及協調技巧，能夠簡化複雜的想法並有效地向高階管理層展示。 * 主動積極、具抗壓性、獨立思考、表達與報告撰寫能力。 * 具團隊合作精神及但亦能獨立作業且時間管理能力佳。 * 具金融產業相關經驗，或曾參與金融服務、洗錢防制、金融風險管理及企業AI應用專案者尤佳。 * 擅長工具：Python、LLM、AI Agent、SQL、PowerPoint、Word",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497385115",
-   "title": "Senior SAP Data & AI Consultant",
-   "company": "DXC Technology",
+   "url": "https://www.linkedin.com/jobs/view/4497392969",
+   "title": "Operations Associate,  COO Office",
+   "company": "UG Investment Advisers",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-04",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI implementation",
-    "AI導入"
+    "business operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497523945",
-   "title": "Physical AI System Architect",
-   "company": "Intel",
+   "url": "https://www.linkedin.com/jobs/view/4498202391",
+   "title": "Supply Chain Manager (Taiwan)",
+   "company": "Cambridge GaN Devices Ltd",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "**Job Details** Job Description: The Role and Impact As a Physical AI / Robotics Systems Architect, you will play a pivotal role in defining, designing, and optimizing artificial intelligence systems to meet performance, scalability, and reliability needs. You will collaborate with cross-functional engineering teams to develop innovative AI solutions that enhance system efficiency and drive advancements across the ecosystem. Your work will ensure Intel's leadership in delivering cutting-edge AI systems that align with client and market expectations. Business Group The Silicon and Platform Engineering Group (SPE) focuses on developing and delivering innovative hardware and software solutions that enable Intel's next-generation technologies. SPE drives advancements in system architecture, platform design, and engineering excellence to support Intel's broader goals of shaping the future of computing. Joining this team means contributing to Intel's mission of delivering world-class solutions and driving impactful change in the technology landscape. Key Responsibilities * Physical AI Hardware Architecture: Define and own end-to-end system hardware architectures and reference designs for Physical AI ,edge automation boxes, and robotic compute platforms-spanning SoC, real-time control subsystems, industrial I/O, power delivery, and thermal/mechanical design. * AI Compute and Real-Time Control Convergence: Architect deterministic, low-latency system topologies that consolidate traditional real-time motion/PLC control loops with high-performance Edge AI inference and vision workloads on Intel platforms. * Sensor, Vision and Actuation Ecosystem Enablement: Define platform interfaces for multi-axis servo drives, industrial fieldbuses (EtherCAT, CANopen, Modbus, PROFINET, TSN), and perception sensors (2D/3D machine vision cameras, LiDAR, IMUs). * Reference Design Execution: Lead platform solutions from architectural concept, schematic/PCB stack-up review, and industrial EMC/EMI robustness design through board bring-up, system validation, and customer deployment. * Ecosystem collaboration: Drive technical co-engineering with Taiwan IPC, ODM, and automation partners to accelerate Physical AI platform adoption **Qualifications** Minimum Qualifications - Bachelor's degree in a relevant field (such as computer science, electrical engineering, or related discipline) and 9+ years of experience in AI systems architecture OR Master's degree in a relevant field and 6+ years of experience in AI systems architecture OR PhD in a relevant field with 4+ years of experience in AI systems architecture. - Proven expertise in architecting and optimizing AI systems, including hardware, software, and data integration. - Proficiency in AI standards, system testing, debugging techniques, and analytical tools. - Experience collaborating across engineering domains to design innovative solutions for complex technical challenges. - Strong understanding of system scalability, reliability, and security requirements within AI architecture. Preferred Qualifications - Demonstrated ability to lead cross-functional initiatives and influence technical groups. - Exceptional problem-solving skills and ability to adapt to dynamic technical requirements. - Effective communication and collaboration skills for engaging with diverse teams and stakeholders. - Commitment to staying at the forefront of advancements in AI technologies and methodologies. We invite you to bring your expertise in Physical AI / Robotics systems architecture to Intel and contribute to shaping the future of computing. Join us to drive impactful innovation and make your mark on the next generation of technology solutions. **Shift** Shift 1 (China) Primary Location: PRC, Shanghai Additional Locations: Taiwan, Taipei **Posting Statement** All qualified applicants will receive consideration for employment without regard to race, color, religion, religious creed, sex, national origin, ancestry, age, physical or mental disability, medical condition, genetic information, military and veteran status, marital status, pregnancy, gender, gender expression, gender identity, sexual orientation, or any other characteristic protected by local law, regulation, or ordinance. Position of Trust N/A **Work Model for this Role** This role will require an on-site presence. \\* Job posting details (such as work model, location or time type) are subject to change. ADDITIONAL INFORMATION: Intel does not charge any fees during our hiring process. Candidates should never be required to pay recruitment fees, medical examination fees, or any other charges as a condition of employment. If you are asked to pay any fees during our hiring process, please report this immediately to your recruiter.",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497382395",
-   "title": "資料工程師 | AI研發處",
-   "company": "President Securities Corp.",
-   "location": "Taipei City, Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "**【角色定位與任務】** 你將建立安全、可追溯、可重複使用的AI-ready資料底座，支援RAG、模型訓練、分析與實際AI工作流程落地。這個角色適合願意面對真實業務複雜度，並希望讓AI能力真正進入營運場景的人。 我們重視資料工程基礎、快速學習、新挑戰意願，以及在安全與治理要求下打造可靠系統的能力。 **【** **主要負責工作** **】** • 資料流處理：建置批次與即時pipeline，整合結構化、非結構化與多模態資料，支援向量檢索、RAG與AI應用 • 資料治理與品管：管理metadata、可追溯性、版本與品質規則，建立監控、異常處理與重跑機制，提升資料可信度 • 跨團隊協作與標準制定：與AI/ML、架構與業務團隊合作，定義資料介面、效能、安全與部署標準 • 資安法遵與生態系整合：落實權限控管、去識別化與個資法遵，串接跨系統與集團資料，記錄用途、限制與責任歸屬 **【** **相關經驗(符合 3 項以上歡迎投件)** **】** • 實務資料工程經驗，能獨立設計及除錯可維運的ETL／ELT資料管線 • 具備至少一種資料處理、工作流編排或串流技術的實作經驗 • 理解資料模型、API、檔案／物件儲存、資料品質與效能最佳化 • 具處理文件、文字、影像、音訊或其他非結構化／多模態資料的經驗 • 能以清楚文件、測試及監控確保資料管線可被團隊長期維護 • 能與不同職能夥伴溝通資料限制、風險及取捨 **【** **技術能力** **】** • Python、SQL • ETL／ELT 資料管線的設計、除錯與效能調校 • 關聯式資料庫、檔案／物件儲存與資料建模 • 非結構化與多模態資料處理（文件、文字、影像或音訊） • Git 版本控制，以及測試、文件與監控的工作習慣 • Linux 環境基本操作 **【加分條件】** • 具向量資料庫、圖資料庫、搜尋引擎、embedding pipeline、RAG資料、多模態資料處理經驗。 • 熟悉metadata管理、資料血緣、資料目錄、資料契約或主資料管理。 • 具雲端或地端容器化環境、CI/CD及Infrastructure as Code經驗。 • 具批次或串流資料處理與工作流排程經驗（如 Airflow、Spark、Kafka 或同類工具）。 • 具金融、保險、電信、醫療或其他高監管產業經驗。 • 了解台灣個人資料保護法、資料去識別化及權限治理實務。 **【** **語言能力** **】** • 中文：聽(精通)、說(精通)、讀(精通)、寫(精通) • 英文：聽(中等)、說(中等)、讀(中上)、寫(中上) **【** **到職後的成功樣貌** **】** 你能建立具明確owner、品質指標與監控的資料產品，讓團隊更快取得可信資料、更穩定地推出新AI場景，並在創新速度、資料治理與營運風險之間取得良好平衡。你的成果將成為人工智慧研發處持續擴展企業級AI能力的重要基礎。 ※English Version **【** **Role Overview and Mission** **】** You will build a secure, traceable, and reusable AI-ready data foundation to support RAG, model training, analytics, and real-world AI workflow implementation. This role is ideal for someone who is motivated by real business complexity and wants to help bring AI capabilities into operational environments. We value strong data engineering fundamentals, fast learning, willingness to take on new challenges, and the ability to build reliable systems under security and governance requirements. **【** **Key Responsibilities** **】** • Data pipeline processing: Build batch and real-time pipelines that integrate structured, unstructured, and multimodal data to support vector search, RAG, and AI applications. • Data governance and quality control: Manage metadata, traceability, versioning, and quality rules; establish monitoring, exception handling, and rerun mechanisms to improve data reliability. • Cross-functional collaboration and standards: Work with AI/ML, architecture, and business teams to define data interfaces, performance, security, and deployment standards. • Security, compliance, and ecosystem integration: Implement access control, de-identification, and personal data compliance practices; connect data across systems and group entities while documenting usage, restrictions, and ownership. **【** **Relevant Experience (Candidates who meet three or more are encouraged to apply)** **】** • Hands-on data engineering experience, with the ability to independently design and debug maintainable ETL/ELT data pipelines. • Practical experience with at least one data processing, workflow orchestration, or streaming technology. • Understanding of data models, APIs, file/object storage, data quality, and performance optimization. • Experience processing documents, text, images, audio, or other unstructured/multimodal data. • Ability to ensure long-term maintainability of data pipelines through clear documentation, testing, and monitoring. • Ability to communicate data limitations, risks, and trade-offs with partners across different functions. **【** **Technical Skills** **】** • Python and SQL • Design, debugging, and performance tuning of ETL/ELT data pipelines • Relational databases, file/object storage, and data modeling • Unstructured and multimodal data processing, including documents, text, images, or audio • Git version control, with strong habits in testing, documentation, and monitoring • Basic Linux environment operations **【** **Preferred Qualifications** **】** • Experience with vector databases, graph databases, search engines, embedding pipelines, RAG data, or multimodal data processing. • Familiarity with metadata management, data lineage, data catalogs, data contracts, or master data management. • Experience with cloud or on-premises containerized environments, CI/CD, and Infrastructure as Code. • Experience with batch or streaming data processing and workflow scheduling, such as Airflow, Spark, Kafka, or similar tools. • Experience in finance, insurance, telecommunications, healthcare, or other highly regulated industries. • Understanding of Taiwan’s Personal Data Protection Act, data de-identification, and access governance practices. **【** **Language Requirements** **】** • Mandarin Chinese: Proficient in listening, speaking, reading, and writing • English: Intermediate listening and speaking; upper-intermediate reading and writing **【** **What Success Looks Like** **】** You will build data products with clear ownership, quality metrics, and monitoring, enabling the team to access trusted data faster and launch new AI use cases more reliably. You will help balance innovation speed, data governance, and operational risk. Your work will become a key foundation for the AI R&D division to continue scaling enterprise-grade AI capabilities.",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497533779",
-   "title": "Senior Analyst - Production and NPI Planning",
-   "company": "Qualcomm",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "**Company** Qualcomm Semiconductor Limited **Job Area** Operations Group, Operations Group > Production Planning **Qualcomm Overview** Qualcomm is a company of inventors that unlocked 5G ushering in an age of rapid acceleration in connectivity and new possibilities that will transform industries, create jobs, and enrich lives. But this is just the beginning. It takes inventive minds with diverse skills, backgrounds, and cultures to transform 5Gs potential into world-changing technologies and products. This is the Invention Age - and this is where you come in. **General Summary** We are seeking a highly motivated and analytical Senior Analyst, Production & NPI Planning to drive supply readiness, planning alignment, and execution across NPI and production programs within a fabless semiconductor environment. This role serves as a key liaison across Planning, Operations, Engineering, Procurement, Finance, and Product Management teams to ensure supply plans support business objectives and revenue commitments. The Sr. Analyst will review supply plans, monitor execution, identify risks and gaps, assess business impact, and drive issue resolution across internal stakeholders. The ideal candidate combines strong business acumen, supply chain knowledge, analytical capabilities, and communication skills. They must be comfortable leading discussions, influencing cross functional teams without direct authority, proactively identifying future risks, and driving actions to closure while maintaining alignment to business and revenue objectives. **Key Responsibilities** Business & Revenue Planning Support * Develop a strong understanding of business priorities, customer demand, and revenue commitments to ensure supply plans support financial objectives. * Analyze supply constraints and assess potential revenue exposure, identifying risks and recommending mitigation plans. * Monitor supply and demand trends across short and long term planning horizons, proactively identifying future gaps, capacity constraints, and execution risks. * Partner with Planning, Finance, Product Management, and Operations teams to understand revenue forecasts, shipment priorities, and key business drivers. * Support executive reviews by providing data driven insights into supply risks, revenue impact, and recovery scenarios. * Balance near term execution priorities with long term business objectives, ensuring critical risks are identified and addressed early. Production & NPI Planning Coordination * Partner with supply planners to review production and NPI supply plans and ensure alignment with business priorities and revenue commitments. * Monitor program milestones from tapeout through production ramp and identify risks that may impact schedules, supply readiness, or customer commitments. * Track execution against planning assumptions and key milestones, ensuring timely follow up on open issues. * Ensure cross functional alignment on production readiness, material availability, inventory positions, and supply commitments. * Provide visibility to leadership regarding program status, potential risks, and recovery plans. Supply Risk Management & Escalation * Proactively identify supply gaps, material shortages, capacity constraints, inventory risks, and execution challenges across the manufacturing lifecycle. * Assess operational and financial impacts of supply constraints and develop actionable recommendations. * Drive issue resolution across Planning, Operations, Engineering, Procurement, Manufacturing, and Business teams. * Escalate critical risks with clear business impact, recovery plans, and decision recommendations. * Monitor progress against recovery plans and ensure actions are completed on schedule. Cross Functional Leadership & Communication * Serve as a central coordination point across internal Planning, Operations, Engineering, Product Management, Finance, and Sourcing organizations. * Independently lead supply review meetings, facilitate discussions, document action items, and drive accountability to closure. * Communicate supply status, risks, priorities, and mitigation plans to stakeholders at multiple levels of the organization. * Build strong relationships across teams to facilitate alignment and accelerate issue resolution. * Influence business decisions through effective stakeholder management, collaboration, and data-driven recommendations. Data Analytics & Business Insights * Analyze supply, inventory, demand, capacity, and manufacturing data to identify risks, trends, and opportunities. * Develop reports, dashboards, and executive level summaries to support decision making. * Perform scenario analysis and modeling to evaluate supply risks, revenue impact, and prioritization options. * Translate complex operational data into actionable business insights and recommendations. * Monitor key performance indicators and provide regular reporting on supply health and execution progress. **Required** Qualifications & Skills * Bachelor's degree in Engineering, Supply Chain, Business, Operations, or a related field. * 5+ years of experience in semiconductor supply chain, operations, production planning, NPI planning, business operations, or related functions. * Strong understanding of semiconductor manufacturing flows, including foundry, assembly, test, and material planning processes. * Proven ability to identify supply risks, assess business impact, and drive cross functional issue resolution. * Strong business acumen with the ability to understand the relationship between supply execution, customer commitments, revenue performance, and operational objectives. * Experience evaluating supply scenarios and quantifying potential business and revenue impacts. * Strong analytical skills with the ability to interpret data and translate findings into actionable recommendations. * Experience analyzing forecasts, demand signals, inventory positions, capacity outlooks, and supply constraints. * Demonstrated ability to influence stakeholders and drive results without direct authority. * Ability to think strategically and proactively identify risks several quarters ahead. **Preferred** * Experience supporting NPI programs and production ramps in a fabless semiconductor environment. * Experience working with foundries, OSATs, substrate suppliers, and semiconductor manufacturing partners. * Experience with Oracle, SAP, Kinaxis, or similar planning systems. * Experience developing operational dashboards, KPIs, and executive level reporting. * Knowledge of capacity planning, allocation management, inventory control, and supply demand balancing. **Applicants** : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail myhr.support@qualcomm.com or call Qualcomm's toll-free number found **here** . Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. **To all Staffing and Recruiting Agencies:** Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qua",
-   "keywords": [
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497536512",
-   "title": "營運總監",
-   "company": "isoTech Products Incorporated",
-   "location": "Hsinchu Metropolitan Area",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497310976",
-   "title": "VP of Engineering",
-   "company": "Overview AI",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "**About Overview.ai** Overview.ai is bringing the cutting edge of AI computer vision to manufacturing, solving inspection problems that were previously not solvable with traditional machine vision. We're a full-stack company: we deploy GPU-powered cameras on production lines, run inference on the edge, and operate a platform that supports large fleets of devices deployed across the world. We're growing extremely fast. Our customers love the product because it works: high accuracy, fast deployment, and an operator-friendly experience that makes real factory rollouts possible, not just pilots. **THE OPPORTUNITY** Our engineering organization in Taipei builds the full stack behind the product: embedded systems, AI/ML, and the platform customers use every day on their production lines. As we grow across the US, China and new regions, each market brings different requirements, and the volume of product and customer demand keeps rising. We're looking for a VP of Engineering to set the technical direction, build the management layer that scales the team, and make sure the highest-value work always gets done first. **WHY THIS ROLE IS EXCITING** * Build on top of a strong foundation: You'll design the engineering structure, hire new team, and set how the team plans and prioritizes as it scales. * Physical AI at the frontier: Your team's output is a real-time decision about a real part on a real line, running on edge hardware in factories worldwide. * Direct partnership with leadership: You'll work closely with the CEO and founding team to shape the technical roadmap and where the product goes next. * Global scope from day one: You'll align engineering with sales, product and regional teams across the US, China and beyond. * Innovation and execution: we have leading products, but need to keep them improving and continuing to stay the leaders. * Interesting technology: our products run on the edge which forces discipline and creates a lot of complexity that requires expert leadership. **What You'll Own** * Technical strategy: Turn product, market and sales needs into a technical roadmap, and keep the organization on it as priorities shift. * Prioritization: Run a constant flow of product, customer and engineering demand so the highest-impact work gets done first. * Cross-functional and regional alignment: Partner with product, sales and regional teams whose requirements differ, and reconcile them into one engineering plan. * Engineering management: Lead, coach and develop the engineering managers who run domain and product teams. * Organization design: Evolve the team structure as we scale, from technical domains toward product-focused squads where it makes sense. * Capacity and headcount planning: Plan resources six months ahead of the roadmap, spot overload early, and rebalance before it slows delivery. * Hiring: Set the bar for engineering and management hiring, and build the team ahead of demand. * Operational health: Own the practices that keep releases trustworthy and incidents well run in a 24/7 manufacturing environment. **Required** **WHO YOU ARE** * You have led a multi-team engineering organization through engineering managers, and you have scaled one through rapid growth. * You have set technical strategy and turned product and market needs into a roadmap your organization delivered, and you track where frontier technology is going. * You have partnered closely with product and sales, including across regions or customer segments with competing requirements. * You have a track record of prioritizing ruthlessly under constant demand and protecting your team's focus. * You plan capacity ahead of the roadmap and have hired engineers and managers ahead of need. * You were a strong hands-on engineer earlier in your career, and you can engage deeply with complex technical detail. * You communicate clearly in English with executives, customers and engineers. * You also communicate clearly in Mandarin to work with international team members across the APAC region. * In addition to the languages, you communicate clearly within your team and cross-functionally. You bold consensus and bring people along while providing direct leadership. *Strong Preferences* * Product management experience or direct product ownership. * Experience with edge, embedded, computer vision or industrial automation systems. * You've built operational processes such as release structure, incident response or on-call in a scaling organization. * Experience leading distributed teams across time zones (APAC, US, LATAM). **Why Overview.ai** * High growth and real-world impact: We're not building demos. We're deploying AI systems on real production lines, at scale. * Talent density: You'll work with world-class engineers and operators across AI, embedded systems, and enterprise deployment. * Front-row seat to the AI manufacturing wave: One of the biggest transformations happening in industry right now. * Ownership: Your work directly changes the trajectory of the company. * Global exposure: You'll work with the most advanced customers and factories in the world.",
-   "keywords": [
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497124348",
-   "title": "Artificial Intelligence Engineer",
-   "company": "Industrial Technology Research Institute (ITRI)(工業技術研究院, 工研院)",
-   "location": "Hsinchu City, Taiwan, Taiwan",
    "datePosted": "2026-12-03",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI導入"
+    "business operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498264807",
-   "title": "AI Security Engineer – Taiwan",
-   "company": "Obsidian Security",
+   "url": "https://www.linkedin.com/jobs/view/4498148504",
+   "title": "T00230 專案運籌管理",
+   "company": "WNC Corporation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-12-03",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497130512",
+   "title": "Commercial Officer - Gas Service",
+   "company": "Omterra",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-03",
    "salary": "None-None",
-   "jd": "Obsidian Security is a global leader in cyber security protecting the SaaS and non-human identity layer modern enterprises run on — from Salesforce and Snowflake to the AI agents now deployed inside them. The Obsidian Security platform gives unified visibility into every human and machine identity, app, and integration across their SaaS estate, detects identity-based and supply chain attacks in real time, and enforces least-privilege access before it's exploited. Trusted by major Fortune 500 companies T-Mobile, Workday, Snowflake, and S&P Global, Obsidian ranked No. 95 on the 2025 Deloitte Technology Fast 500™, growing nearly 1000% from 2021–2024 — helping CISOs turn an unmonitored attack surface into one they can govern with confidence. Obsidian has also been recognized by Forbes as America's Best Startup Employers in 2026. In August 2026, Obsidian raised $85 million in Series D financing led by Crescent Cove Advisors, with participation from existing investors including Greylock Partners, Menlo Ventures, Norwest Venture Partners, IVP, Wing Ventures, and GV — pushing Obsidian's valuation to $1.1 billion, crossing into unicorn status. Obsidian is using the funding to deepen its R&D in agentic AI security and extend its platform as the standard for governing what AI agents can access and do inside third-party applications. With global momentum, a growing partner ecosystem including SentinelOne, Databricks, and Google Cloud, and fresh capital from its Series D behind it, Obsidian is scaling rapidly toward long-term growth and IPO readiness. **About The Role** AI is becoming the fastest-moving attack surface in the enterprise. Copilot, ChatGPT Enterprise, Gemini, Claude, and a growing wave of agentic tools are being connected to corporate SaaS applications faster than many security teams can evaluate them. These systems introduce broad OAuth scopes, opaque data flows, sensitive data exposure, and non-human identities that can act on behalf of employees. Obsidian Security sits directly in the path of this shift. As an AI Security Engineer, you will help define how Obsidian discovers, understands, and mitigates risks across AI and agentic platforms. You will research emerging threats, develop AI security solutions, and build highly available products that protect enterprise customers. This is a software engineering role at the intersection of AI security research and product development. Your main responsibility is to design and build AI security features and solutions. You will work directly with security telemetry and production systems because, in this rapidly evolving space, security judgment, data analysis, and engineering execution are inseparable. You will collaborate closely with Security Research, Detection Engineering, Product Management, Data Platform, and Site Reliability Engineering teams across Taiwan, the US, the UK, and Australia. **What You’ll Do** * Build backend services and APIs for AI asset discovery, security analysis, risk assessment, detection, investigation, and remediation. * Build scalable pipelines that ingest, normalize, enrich, correlate, and analyze high-volume security telemetry. * Write queries and analysis logic that transform raw activity and configuration data into actionable security findings. * Develop detection rules and behavioral models for suspicious AI and agentic activity. * Develop deep expertise in how ChatGPT Enterprise, Microsoft Copilot, Gemini, Claude, Glean, and agentic frameworks authenticate, access data, request permissions, and interact with corporate SaaS applications, and evaluate their APIs, audit logs, and OAuth permissions. * Investigate emerging AI threats (prompt injection, tool and agent misuse, RAG poisoning, excessive agency, data leakage, over-permissioned integrations, and compromised non-human identities), build threat models, and turn the results into product capabilities. * Work with Detection Engineering, Security Research, Product Management, and customers to validate threat hypotheses and turn ambiguous security problems into practical features. * Contribute to technical designs, code reviews, testing strategies, and operational readiness, and share knowledge to help shape Obsidian's long-term AI security strategy. **What We’re Looking For** * Strong software engineering experience building production-quality backend services, cloud-native applications, data platforms, or security products, with a track record of writing and delivering production code. * Hands-on programming experience in Python and Go. * Experience designing and building scalable APIs, distributed systems, or data-processing pipelines. * Strong data analysis skills and the ability to investigate complex behavior using SQL or other query languages. * Familiarity with cloud infrastructure, SaaS platforms, identity systems, authentication, authorization, and OAuth. * Understanding of security fundamentals, including identities, permissions, access controls, vulnerabilities, attack techniques, and risk assessment. * Ability to translate ambiguous security risks into clear threat models, data requirements, and production capabilities. * Curiosity and a willingness to rapidly learn unfamiliar AI platforms, APIs, security models, and attack techniques. * Ability to work independently while collaborating effectively with security researchers, product managers, and engineers. * Strong English communication skills and the ability to collaborate across regions and time zones. **Nice to Have** * Experience building cybersecurity, identity security, SaaS security, threat detection, SIEM, EDR, XDR, or security analytics products. * Familiarity with AI security risks such as prompt injection, RAG poisoning, insecure tool use, model abuse, excessive agency, and sensitive-data disclosure. * Experience with LLM application frameworks, agent protocols, tool integrations, vector databases, or retrieval-augmented generation systems. * Experience working with SaaS audit logs, identity telemetry, OAuth grants, application configurations, or security events. * Experience developing detection rules, behavioral analytics, risk models, or attack-path analysis. **Employee Benefits** Our competitive benefits packages are designed to support our employees' well-being, both at work and at home. Our US based employees enjoy: * Competitive compensation with equity and 401k * Comprehensive healthcare with dental and vision coverage * Flexible paid time off and paid holiday time off * 12 weeks of new parent or family leave * Personal and professional development resources For more details on our US benefits, or for information on our international benefits, please see here.",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498908800",
+   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
+   "company": "Sanofi",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-05",
+   "salary": "None-None",
+   "jd": "**About The Job** We are an innovative global healthcare company with a focus on immunology that extends to innovation in diabetes and transplant medicine. Across different countries, our talented teams are determined to deliver a best-in-class customer experience using the best of digital, artificial intelligence and personal know-how. With a focus on immunology that extends to innovation in diabetes and transplant medicines, we pursue Progress to make a real impact on millions of patients around the world The Medical Excellence Lead for Hong Kong Taiwan is a strategic leadership role responsible for driving medical operation excellence, enhancing patient solutions, and establishing best-in-class medical practices across TWHK markets. This position serves as the operational backbone of medical affairs, ensuring seamless execution of medical strategies while fostering innovation and continuous improvement in patient-centered healthcare delivery. **Main Responsibilities** **Medical Operations Excellence** * Establish operational frameworks for medical activities including medical information, scientific communications, advisory boards, and investigator-initiated studies to drive consistent excellence across therapeutic areas * Lead cross-functional medical project management, implementing governance structures that ensure strategic prioritization, resource optimization, and timely delivery of medical initiatives * Drive standardization of medical processes and procedures across Taiwan and Hong Kong, establishing best practices that enhance efficiency, compliance, and quality outcomes * Oversee medical budget planning and resource allocation, ensuring optimal utilization of resources to maximize medical impact **Medical Excellence & Scientific Leadership** * Champion medical excellence initiatives that elevate scientific rigor, evidence generation, and thought leadership positioning across the TWHK medical organization * Establish frameworks for local evidence generation including real-world evidence studies, investigator-sponsored research, and publication strategies that support medical objectives Lead medical capability building programs to enhance team competencies in scientific communication, medical writing, data analysis, and stakeholder engagement * Drive medical innovation and digital transformation initiatives that modernize medical operations, enhance HCP engagement, and improve patient outcomes * Implement quality assurance systems for medical activities, ensuring compliance with regulatory requirements, industry codes, and internal standards **Patient Solutions & Access** * Manage, monitor and track the quality of patient support and assistance programs * Support the establishment of medical education frameworks that enhance healthcare provider knowledge and improve patient care standards * Develop and oversee comprehensive patient support program (PSP) strategy addressing patient access barriers, affordability concerns, and treatment adherence across therapeutic areas * Support patient assistance program (PAP) operations, ensuring eligible patients receive financial or co-payment support to access Sanofi therapies * Establish patient support frameworks including patient education programs, treatment support services, and patient advocacy initiatives * Collaborate with market access and commercial teams to develop integrated patient support strategies that enhance patient outcomes * Ensure regulatory compliance of all patient support programs in accordance with Taiwan and Hong Kong regulations, industry codes, and Sanofi policies * Drive patient insights generation to inform program design, identify unmet support needs, and optimize patient journey experiences * Build partnerships with patient organizations, NGOs, and healthcare providers to enhance patient support program reach and effectiveness **Stakeholder Engagement & Leadership** * Serve as medical liaison with Global Medical Operations, Regional Medical Hub, and cross-functional teams to ensure strategic alignment and knowledge sharing * Lead medical compliance governance ensuring all medical activities adhere to ethical standards, regulatory requirements, and industry best practices **Team Leadership & Development** * Establish team performance expectations and accountability frameworks aligned with regional medical objectives * Foster a culture of excellence, innovation, and patient-centricity within the medical team * Lead team development initiatives including training programs, capability building, and cross-functional collaboration **Performance Management & Measurement** Establish KPIs and measurement frameworks for medical operations, tracking performance against strategic objectives and driving accountability * Implement continuous improvement processes based on performance data, stakeholder feedback, and industry benchmarks * Monitor team productivity and deliverable quality, ensuring consistent excellence across all medical functions **Ethics and Compliance** * At all times ensure consistency with voluntary and compulsory codes of conduct, appropriate legislation and compliance with internal SOPs. * Promote awareness, understanding and alignment of activities to our compliance standards. * Coordinate the development and review of medical affairs SOPs and guidelines as appropriate * Ensure the Sanofi business is conducted fully meeting ethics and compliance requirements. * Perform other duties as assigned by the Supervisor. * Sanofi employee must understand of own roles and responsibilities in avoiding health risk (Health), preventing accidents (Safety) and environment protection (Environment). Involved in any such activities must comply with HSE policy. **About You** **Education** * Medical, Pharmacy, or PhD Degree **Experience & Knowledge** * At least 5 years professional experience in the pharmaceutical or biotech industry, demonstrated experience in medical operations, project management, medical excellence or patient programs management. * 1-3 years in leadership roles with demonstrated experience in medical operations, project management, or medical excellence * Strong project management skills with experience in cross-functional team leadership * Deep understanding of regulatory environments in Taiwan and Hong Kong, particularly regarding patient support programs * People leadership and team development capabilities * Fluent Mandarin is required **Core Competencies/Skills** * Excellent stakeholder management and relationship-building capabilities with diverse audiences * Data-driven decision making with strong analytical and problem-solving skills * Change management expertise with ability to drive transformation initiatives * Strong written communication for reports, strategies, and documentation * Patient support program management and operations Budget management and financial planning capabilities * Regulatory and compliance expertise in Taiwan and Hong Kong markets, including patient support program regulations * Performance management and talent development systems *Why choose us?* * Bring the miracles of science to life alongside a supportive, future-focused team. * Discover endless opportunities to grow your talent and drive your career, whether it’s through a promotion or lateral move, at home or internationally. * Enjoy a thoughtful, well-crafted rewards package that recognizes your contribution and amplifies your impact. * Take good care of yourself and your family, with a wide range of health and wellbeing benefits including health insurance, out-patient benefits along with a range of family friendly policies such as maternity, paternity, and solo parent leaves to name a few. **Pursue** *Progress* . **Discover** *Extraordinary* . Progress doesn’t happen without people – people from different backgrounds, in different locations, doing different roles, all united by one thing: a desire to make miracles happen. You can be one of those people. Chasing chan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497519131",
+   "title": "Product Manager",
+   "company": "Cenra Inc. 中化控股",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-04",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498912051",
+   "title": "【TW Life】 AI Project Manager, Transformation Dept.",
+   "company": "Chubb",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-05",
+   "salary": "None-None",
+   "jd": "nan",
    "keywords": [
     "AI導入"
    ]
