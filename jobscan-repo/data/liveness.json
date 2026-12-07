@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-30T03:17:17.377Z",
+ "checked_at": "2026-12-07T03:10:13.788Z",
  "summary": {
   "closed": 16,
-  "open": 7,
-  "unknown": 32
+  "unknown": 38,
+  "open": 1
  },
  "results": [
   {
@@ -24,22 +24,22 @@
    "url": "https://www.linkedin.com/jobs/view/4430418530/",
    "company": "Winbond",
    "title": "AI Enablement & Adoption PM",
-   "status": "open",
-   "evidence": "HTTP 200, content ok"
+   "status": "closed",
+   "evidence": "HTTP 404"
   },
   {
    "url": "https://www.104.com.tw/job/8bdt1",
    "company": "全家便利商店",
    "title": "數位轉型企劃專員",
    "status": "unknown",
-   "evidence": "HTTP 200, thin content"
+   "evidence": "HTTP 403, thin content"
   },
   {
    "url": "https://www.104.com.tw/job/91lbm",
    "company": "廣穎電通",
    "title": "AI數位轉型主管",
    "status": "unknown",
-   "evidence": "HTTP 403, thin content"
+   "evidence": "HTTP 200, thin content"
   },
   {
    "url": "https://www.104.com.tw/job/92cqg",
@@ -116,14 +116,14 @@
    "company": "NIQ",
    "title": "Strategic Analytics & Insights Analyst",
    "status": "closed",
-   "evidence": "matched: Page not found"
+   "evidence": "HTTP 404"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4379774988/",
    "company": "Chubb Life",
    "title": "Strategic Project Delivery Lead",
    "status": "closed",
-   "evidence": "HTTP 404"
+   "evidence": "matched: Page not found"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4430899990/",
@@ -150,8 +150,8 @@
    "url": "https://www.cake.me/companies/cmoney/jobs/e3ad55",
    "company": "CMoney",
    "title": "AI產品經理/Builder",
-   "status": "open",
-   "evidence": "HTTP 200, content ok"
+   "status": "unknown",
+   "evidence": "HTTP 403, thin content"
   },
   {
    "url": "https://www.104.com.tw/job/8wjan",
@@ -164,8 +164,8 @@
    "url": "https://www.cake.me/companies/BTSE/jobs/d89ffc20-1795-4a5c-8fd9-7203860b2482-business-strategy-manager-db7f6fbab0873145fed6dcd6242213",
    "company": "彼特思方舟(BTSE)",
    "title": "Business Strategy Manager",
-   "status": "open",
-   "evidence": "HTTP 200, content ok"
+   "status": "unknown",
+   "evidence": "HTTP 403, thin content"
   },
   {
    "url": "https://www.104.com.tw/job/8y4pn",
@@ -248,15 +248,15 @@
    "url": "https://www.cake.me/companies/cathayins/jobs/ba18b0",
    "company": "國泰世紀產險",
    "title": "商業策略規劃師(DDT)",
-   "status": "open",
-   "evidence": "HTTP 200, content ok"
+   "status": "unknown",
+   "evidence": "HTTP 403, thin content"
   },
   {
    "url": "https://www.cake.me/companies/_Pegatron/jobs/f7f21b5e-96a5-426d-bc06-50b7537338b3-ai-product-operations-project-ma-009aa004d13b4f8620e54c46214378",
    "company": "和碩",
    "title": "AI產品營運專案經理",
-   "status": "open",
-   "evidence": "HTTP 200, content ok"
+   "status": "unknown",
+   "evidence": "HTTP 403, thin content"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4439960346/",
@@ -340,7 +340,7 @@
    "company": "Dell",
    "title": "Strategic BD Senior Consultant",
    "status": "closed",
-   "evidence": "matched: Page not found"
+   "evidence": "HTTP 404"
   },
   {
    "url": "https://www.104.com.tw/job/91f6i",
@@ -360,8 +360,8 @@
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Taipei/C----_589266WD",
    "company": "PwC Consulting",
    "title": "AI數位轉型顧問",
-   "status": "open",
-   "evidence": "HTTP 200, content ok"
+   "status": "unknown",
+   "evidence": "HTTP 200, thin content"
   },
   {
    "url": "https://www.104.com.tw/job/877ha",
@@ -381,8 +381,8 @@
    "url": "https://www.cake.me/companies/cathayins/jobs/health-and-injury-insurance-planner",
    "company": "國泰世紀產險",
    "title": "策略企劃人員",
-   "status": "closed",
-   "evidence": "HTTP 404"
+   "status": "unknown",
+   "evidence": "HTTP 403, thin content"
   },
   {
    "url": "https://www.104.com.tw/job/8nlax",
