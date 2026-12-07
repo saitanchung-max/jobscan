@@ -1,8 +1,8 @@
 {
- "merged_at": "2026-12-06T08:04:30Z",
+ "merged_at": "2026-12-07T08:51:12Z",
  "per_source": {
   "cake_new.json": {
-   "scanned_at": "2026-12-06T08:01:00.806Z",
+   "scanned_at": "2026-12-07T08:48:15.381Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
@@ -89,40 +89,40 @@
    }
   },
   "104_new.json": {
-   "scanned_at": "2026-12-06T08:02:39Z",
+   "scanned_at": "2026-12-07T08:49:55Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
-    "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
     "經營企劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "營運管理": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "數位轉型": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
-    "AI導入": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "AI導入": "BLOCKED: HTTP 200, content-type=text/html",
     "幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "策略幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "business operations": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8"
    }
   },
   "jobspy_new.json": {
-   "scanned_at": "2026-12-06T08:04:29Z",
-   "total_listed": 83,
-   "new_count": 8,
+   "scanned_at": "2026-12-07T08:51:12Z",
+   "total_listed": 47,
+   "new_count": 5,
    "group_stats": {
-    "linkedin:business operations": 25,
+    "linkedin:business operations": 10,
     "indeed:business operations": 0,
-    "linkedin:chief of staff": 20,
+    "linkedin:chief of staff": 0,
     "indeed:chief of staff": 0,
-    "linkedin:strategy and operations": 10,
+    "linkedin:strategy and operations": 20,
     "indeed:strategy and operations": 0,
-    "linkedin:digital transformation": 10,
-    "indeed:digital transformation": 5,
-    "linkedin:AI implementation": 0,
-    "indeed:AI implementation": 8,
-    "linkedin:經營企劃": 10,
-    "indeed:經營企劃": 0,
-    "linkedin:策略規劃": 20,
-    "indeed:策略規劃": 2,
-    "linkedin:AI導入": 25,
+    "linkedin:digital transformation": 0,
+    "indeed:digital transformation": 3,
+    "linkedin:AI implementation": 20,
+    "indeed:AI implementation": 2,
+    "linkedin:經營企劃": 0,
+    "indeed:經營企劃": 1,
+    "linkedin:策略規劃": 10,
+    "indeed:策略規劃": 1,
+    "linkedin:AI導入": 10,
     "indeed:AI導入": 0
    }
   }
@@ -132,112 +132,75 @@
   "cake_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺",
   "104_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺"
  ],
- "new_count": 8,
+ "new_count": 5,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497773020",
-   "title": "Sr. Sales Ops Specialist",
-   "company": "Lenovo",
-   "location": "Zhongshan District, Taipei City, Taiwan",
-   "datePosted": "2026-12-05",
+   "url": "https://www.linkedin.com/jobs/view/4499225397",
+   "title": "CS - Customer Supply Chain Management Business Planner - Hsinchu",
+   "company": "ASML",
+   "location": "Hsinchu Metropolitan Area",
+   "datePosted": "2026-12-07",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
     "business operations",
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498098305",
+   "title": "Site Leader, Logistics Operations(Taichung)",
+   "company": "Coupang",
+   "location": "Taoyuan City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "**Company Introduction** Coupang is reimagining the shopping experience with the goal of wowing each customer from the instant they open the Coupang app to the moment an order is delivered to their door. Our services in Taiwan include “Rocket Delivery” which offers next-day delivery for a wide selection of items at affordable prices, “Rocket Oversea” which offers free international delivery on millions of best-selling products from Korea, the U.S., and beyond. We are looking for talents to help us lead Coupang’s expansion in Taiwan. This is an exceptional opportunity to become a part of Coupang’s growth in Taiwan and create a world where our customers wonder, “How did I ever live without Coupang?” **Role Overview** We are looking for an experienced operations leader to oversee one of our key logistics sites in Taiwan. This role is responsible for the overall performance of the Shengang operation, covering both Fulfillment Center (FC) and Sortation Center (SC) functions. You will lead a large-scale organization of hundreds employees and drive operational excellence across productivity, safety, quality, workforce management, and cost performance. This is an opportunity to make a significant impact, lead a growing operation, and develop high-performing teams in a fast-paced environment. **What You Will Do** * Lead Site Operations * Own the overall operational performance of the Shengang site. * Drive productivity, quality, safety, and cost targets. * Ensure operational readiness during peak and growth periods. * Build scalable processes to support future business expansion. * Lead execution and continuous improvement across site operations. * Lead and Develop Teams * Manage and develop frontline leaders and managers. * Build a strong leadership pipeline and succession plans. * Foster a high-performance, people-centric culture. * Drive employee engagement and organizational capability development. * Drive Operational Excellence * Identify and implement process improvement initiatives. * Lead Lean, Kaizen, and 5S programs. * Improve operational efficiency, throughput, and resource utilization. * Optimize workforce and capacity planning. * Partner Across Functions * Collaborate with HR, Finance, Engineering, Safety, and other key stakeholders. * Support strategic business initiatives and operational projects. * Ensure compliance with company policies, labor regulations, and safety standards. **Basic Qualifications** * *(Drafter: MUST refer to the latest ‘Standard Job Post Template’ for samples/guides)* **Preferred Qualifications** * 8+ years of leadership experience in logistics, supply chain, manufacturing, e-commerce, transportation, or related industries. * Proven experience leading large-scale frontline operations. * Experience managing organizations of 100+ employees through multiple management layers.Strong analytical, problem-solving, and decision-making capabilities. * Demonstrated success in driving operational performance and business results **Recruitment Process and Others** **Recruitment Process** * Application Review - Job Fit Interview - Focus Interview – Offer * The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances. * Interview schedules and the results will be informed to the applicant via the e-mail address submitted at the application stage. **Details to Consider** * This job posting may be closed prior to the stated end date for application if all openings are filled. * Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process. * Those eligible for employment protection (recipients of veteran’s benefits, the disabled, etc.) may receive preferential treatment for employment in accordance with applicable laws. **Privacy Notice** * Your personal information will be collected and managed by Coupang as stated in the Application Privacy Notice located below: https://www.coupang.jobs/privacy-policy/",
+   "keywords": [
+    "business operations",
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4496420691",
+   "title": "80/20 & Business Transformation Manager, APAC",
+   "company": "Gates Corporation",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations",
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498037140",
+   "title": "Senior Director, Brand Management",
+   "company": "Coupang",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "**Company Introduction** Coupang is reimagining the shopping experience with the goal of wowing each customer from the instant they open the Coupang app to the moment an order is delivered to their door. Our services in Taiwan include “Rocket Delivery,” which offers next-day delivery for a wide selection of items at affordable prices, and “Rocket Oversea,” which offers free international delivery on millions of best-selling products from Korea, the U.S., and beyond. We are looking for talents to help us lead Coupang’s expansion in Taiwan. This is an exceptional opportunity to become a part of Coupang’s growth in Taiwan and create a world where our customers wonder, “How did we ever live without Coupang?” **Role Overview** As **Senior Director, Brand Management** , you will serve as the senior commercial architect and General Manager for brand partnerships and multi-vertical retail growth in Taiwan, holding end-to-end P&L ownership across a large-scale portfolio. Because Coupang Taiwan is scaling rapidly, you have an expansive runway to shape our commercial strategy, establish market-leading brand ecosystems, and deliver transformative business impact. Operating in a high-velocity, builder-led environment, we lead through core Leadership Principles rather than rigid boundaries—empowering senior leaders to challenge conventions and scale businesses from the ground up. You will architect and execute long-term commercial growth strategies, oversee multi-million-dollar budgets, design scalable organizational structures, allocate resources, and lead a multi-tiered organization of Directors, Brand Managers, and commercial specialists. You will thrive in an ambiguous, fast-moving environment, championing analytical rigor and customer-obsessed innovation. Leveraging Coupang’s proprietary technology and data science at scale, you will continuously raise the bar on selection, pricing, and customer experience. Join us to build the future of commerce in Taiwan. **Roles and Responsibilities** * **Enterprise Commercial & Brand Strategy:** Define and execute the multi-year brand management and retail growth vision for Taiwan—identifying high-impact market opportunities, white-space expansion, and scalable commercial playbooks to accelerate market share and long-term profitability. * **Full P&L & Portfolio Ownership:** Own end-to-end top-line GMV, gross margin, vendor funding, and bottom-line profitability across your portfolio, making high-judgment trade-offs between growth velocity, competitive pricing, and unit economics. * **Executive-Level Brand & Partner Acquisition:** Cultivate C-level and regional executive relationships with premier domestic and global brands, leading high-stakes joint business planning (JBP), exclusive launches, and strategic commercial negotiations to secure best-in-class selection and terms. * **Pricing, Selection & Assortment Architecture:** Oversee data-backed assortment expansion and dynamic pricing architectures across your organization, ensuring Coupang delivers unmatched value, breadth, and availability to Taiwan customers. * **Cross-Functional Executive Alignment:** Partner closely with Taiwan and Global/Regional leadership across Marketing, Supply Chain, In-Stock Management, Finance, Legal, and Product/Tech to remove structural bottlenecks, optimize end-to-end fulfillment speed, and unlock platform capabilities. * **Organizational Leadership & Talent Bar-Raising:** Build, coach, and lead a high-performing multi-layered organization (including Directors, Senior Managers, and Analysts). Set a high bar for talent density, operational excellence, and data-driven decision-making while developing future leaders. * **Innovation & Operational Scalability:** Foster a culture of “thinking big” and rapid experimentation—re-engineering complex commercial workflows, automating manual processes, and driving continuous process improvement at scale. **Qualifications** * **Education:** Bachelor’s degree in Business Administration, Economics, Marketing, or a related quantitative/commercial field; MBA or advanced degree strongly preferred. * **Executive Experience:** 15+ years of progressive leadership experience in e-commerce, omnichannel retail, including 5+ years at the Director/Senior Director or VP/GM level managing large, multi-layered commercial teams and complex P&Ls. * **Proven Builder & Scale Track Record:** Demonstrated success scaling high-growth commercial businesses end-to-end in fast-paced environments—combining strategic vision with the willingness to dive deep into operational mechanics when needed. * **C-Level Negotiation & JBP Mastery:** Extensive track record leading executive-level vendor negotiations, structuring multi-year Joint Business Plans (JBPs), securing exclusive brand partnerships, and unlocking sustainable commercial terms. * **Analytical Rigor & Commercial Judgment:** Exceptional quantitative and financial acumen—able to synthesize complex datasets, diagnose root causes of P&L variance, and translate insights into decisive action. * **Organizational Design & People Leadership:** Proven ability to recruit, mentor, and scale high-caliber commercial leaders (Directors and Managers), fostering a culture of ownership, accountability, and speed. * **Cross-Cultural & Cross-Functional Influence:** Agile, decisive communicator capable of influencing C-suite stakeholders, and cross-functional tech/operations teams. **Recruitment Process** * Application Review – Executive Screen – Virtual / Onsite Panel Interviews – Offer * The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances. * Interview schedules and results will be communicated to the applicant via the e-mail address submitted at the application stage. **Things to Consider** * This job posting may be closed prior to the stated end date for application if all openings are filled. * Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process. * Coupang does not discriminate against disabled applicants or those with veteran status. We are proud to offer equal opportunities for all applicants.",
+   "keywords": [
     "strategy and operations",
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497392969",
-   "title": "Operations Associate,  COO Office",
-   "company": "UG Investment Advisers",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498202391",
-   "title": "Supply Chain Manager (Taiwan)",
-   "company": "Cambridge GaN Devices Ltd",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-03",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498148504",
-   "title": "T00230 專案運籌管理",
-   "company": "WNC Corporation",
-   "location": "Hsinchu County, Taiwan, Taiwan",
-   "datePosted": "2026-12-03",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497130512",
-   "title": "Commercial Officer - Gas Service",
-   "company": "Omterra",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-03",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498908800",
-   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
-   "company": "Sanofi",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-05",
-   "salary": "None-None",
-   "jd": "**About The Job** We are an innovative global healthcare company with a focus on immunology that extends to innovation in diabetes and transplant medicine. Across different countries, our talented teams are determined to deliver a best-in-class customer experience using the best of digital, artificial intelligence and personal know-how. With a focus on immunology that extends to innovation in diabetes and transplant medicines, we pursue Progress to make a real impact on millions of patients around the world The Medical Excellence Lead for Hong Kong Taiwan is a strategic leadership role responsible for driving medical operation excellence, enhancing patient solutions, and establishing best-in-class medical practices across TWHK markets. This position serves as the operational backbone of medical affairs, ensuring seamless execution of medical strategies while fostering innovation and continuous improvement in patient-centered healthcare delivery. **Main Responsibilities** **Medical Operations Excellence** * Establish operational frameworks for medical activities including medical information, scientific communications, advisory boards, and investigator-initiated studies to drive consistent excellence across therapeutic areas * Lead cross-functional medical project management, implementing governance structures that ensure strategic prioritization, resource optimization, and timely delivery of medical initiatives * Drive standardization of medical processes and procedures across Taiwan and Hong Kong, establishing best practices that enhance efficiency, compliance, and quality outcomes * Oversee medical budget planning and resource allocation, ensuring optimal utilization of resources to maximize medical impact **Medical Excellence & Scientific Leadership** * Champion medical excellence initiatives that elevate scientific rigor, evidence generation, and thought leadership positioning across the TWHK medical organization * Establish frameworks for local evidence generation including real-world evidence studies, investigator-sponsored research, and publication strategies that support medical objectives Lead medical capability building programs to enhance team competencies in scientific communication, medical writing, data analysis, and stakeholder engagement * Drive medical innovation and digital transformation initiatives that modernize medical operations, enhance HCP engagement, and improve patient outcomes * Implement quality assurance systems for medical activities, ensuring compliance with regulatory requirements, industry codes, and internal standards **Patient Solutions & Access** * Manage, monitor and track the quality of patient support and assistance programs * Support the establishment of medical education frameworks that enhance healthcare provider knowledge and improve patient care standards * Develop and oversee comprehensive patient support program (PSP) strategy addressing patient access barriers, affordability concerns, and treatment adherence across therapeutic areas * Support patient assistance program (PAP) operations, ensuring eligible patients receive financial or co-payment support to access Sanofi therapies * Establish patient support frameworks including patient education programs, treatment support services, and patient advocacy initiatives * Collaborate with market access and commercial teams to develop integrated patient support strategies that enhance patient outcomes * Ensure regulatory compliance of all patient support programs in accordance with Taiwan and Hong Kong regulations, industry codes, and Sanofi policies * Drive patient insights generation to inform program design, identify unmet support needs, and optimize patient journey experiences * Build partnerships with patient organizations, NGOs, and healthcare providers to enhance patient support program reach and effectiveness **Stakeholder Engagement & Leadership** * Serve as medical liaison with Global Medical Operations, Regional Medical Hub, and cross-functional teams to ensure strategic alignment and knowledge sharing * Lead medical compliance governance ensuring all medical activities adhere to ethical standards, regulatory requirements, and industry best practices **Team Leadership & Development** * Establish team performance expectations and accountability frameworks aligned with regional medical objectives * Foster a culture of excellence, innovation, and patient-centricity within the medical team * Lead team development initiatives including training programs, capability building, and cross-functional collaboration **Performance Management & Measurement** Establish KPIs and measurement frameworks for medical operations, tracking performance against strategic objectives and driving accountability * Implement continuous improvement processes based on performance data, stakeholder feedback, and industry benchmarks * Monitor team productivity and deliverable quality, ensuring consistent excellence across all medical functions **Ethics and Compliance** * At all times ensure consistency with voluntary and compulsory codes of conduct, appropriate legislation and compliance with internal SOPs. * Promote awareness, understanding and alignment of activities to our compliance standards. * Coordinate the development and review of medical affairs SOPs and guidelines as appropriate * Ensure the Sanofi business is conducted fully meeting ethics and compliance requirements. * Perform other duties as assigned by the Supervisor. * Sanofi employee must understand of own roles and responsibilities in avoiding health risk (Health), preventing accidents (Safety) and environment protection (Environment). Involved in any such activities must comply with HSE policy. **About You** **Education** * Medical, Pharmacy, or PhD Degree **Experience & Knowledge** * At least 5 years professional experience in the pharmaceutical or biotech industry, demonstrated experience in medical operations, project management, medical excellence or patient programs management. * 1-3 years in leadership roles with demonstrated experience in medical operations, project management, or medical excellence * Strong project management skills with experience in cross-functional team leadership * Deep understanding of regulatory environments in Taiwan and Hong Kong, particularly regarding patient support programs * People leadership and team development capabilities * Fluent Mandarin is required **Core Competencies/Skills** * Excellent stakeholder management and relationship-building capabilities with diverse audiences * Data-driven decision making with strong analytical and problem-solving skills * Change management expertise with ability to drive transformation initiatives * Strong written communication for reports, strategies, and documentation * Patient support program management and operations Budget management and financial planning capabilities * Regulatory and compliance expertise in Taiwan and Hong Kong markets, including patient support program regulations * Performance management and talent development systems *Why choose us?* * Bring the miracles of science to life alongside a supportive, future-focused team. * Discover endless opportunities to grow your talent and drive your career, whether it’s through a promotion or lateral move, at home or internationally. * Enjoy a thoughtful, well-crafted rewards package that recognizes your contribution and amplifies your impact. * Take good care of yourself and your family, with a wide range of health and wellbeing benefits including health insurance, out-patient benefits along with a range of family friendly policies such as maternity, paternity, and solo parent leaves to name a few. **Pursue** *Progress* . **Discover** *Extraordinary* . Progress doesn’t happen without people – people from different backgrounds, in different locations, doing different roles, all united by one thing: a desire to make miracles happen. You can be one of those people. Chasing chan",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497519131",
-   "title": "Product Manager",
-   "company": "Cenra Inc. 中化控股",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-04",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
     "策略規劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498912051",
-   "title": "【TW Life】 AI Project Manager, Transformation Dept.",
-   "company": "Chubb",
+   "url": "https://www.linkedin.com/jobs/view/4498984354",
+   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
+   "company": "Sanofi",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-05",
+   "datePosted": "2026-12-06",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI導入"
+    "strategy and operations"
    ]
   }
  ]

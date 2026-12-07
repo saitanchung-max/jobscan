@@ -1,12 +1,12 @@
 {
  "source": "104",
- "scanned_at": "2026-12-06T08:02:39Z",
+ "scanned_at": "2026-12-07T08:49:55Z",
  "group_stats": {
-  "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+  "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
   "經營企劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
   "營運管理": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
   "數位轉型": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
-  "AI導入": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+  "AI導入": "BLOCKED: HTTP 200, content-type=text/html",
   "幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
   "策略幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
   "business operations": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8"
