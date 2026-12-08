@@ -1,94 +1,448 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-07T08:51:12Z",
+ "scanned_at": "2026-12-08T11:13:53Z",
  "group_stats": {
-  "linkedin:business operations": 10,
+  "linkedin:business operations": 25,
   "indeed:business operations": 0,
-  "linkedin:chief of staff": 0,
+  "linkedin:chief of staff": 20,
   "indeed:chief of staff": 0,
-  "linkedin:strategy and operations": 20,
+  "linkedin:strategy and operations": 0,
   "indeed:strategy and operations": 0,
-  "linkedin:digital transformation": 0,
+  "linkedin:digital transformation": 25,
   "indeed:digital transformation": 3,
   "linkedin:AI implementation": 20,
-  "indeed:AI implementation": 2,
-  "linkedin:經營企劃": 0,
+  "indeed:AI implementation": 7,
+  "linkedin:經營企劃": 25,
   "indeed:經營企劃": 1,
-  "linkedin:策略規劃": 10,
-  "indeed:策略規劃": 1,
-  "linkedin:AI導入": 10,
+  "linkedin:策略規劃": 0,
+  "indeed:策略規劃": 3,
+  "linkedin:AI導入": 20,
   "indeed:AI導入": 0
  },
- "total_listed": 47,
- "new_count": 5,
+ "total_listed": 84,
+ "new_count": 31,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499225397",
-   "title": "CS - Customer Supply Chain Management Business Planner - Hsinchu",
-   "company": "ASML",
+   "url": "https://www.linkedin.com/jobs/view/4499859052",
+   "title": "Mgr, Business Operations Mgmt",
+   "company": "Lam Research",
    "location": "Hsinchu Metropolitan Area",
-   "datePosted": "2026-12-07",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "**The group you’ll be a part of** The Customer Support Business Group focuses on enabling our customers with premier customer support throughout their lifecycle with Lam. We drive performance, productivity, safety, and quality of customers installed base performance and deliver service and lifecycle solutions for their most critical equipment and processes. **The impact you’ll make** Leads process improvement initiatives through the disciplined use of measurements, accountability, analysis and discussion of process alternatives in order to arrive at best practices. Plans, manages, and controls the activities of a team that provides operational support for a business segment, group or team. Brings expertise or identifies subject matter experts in support of multi-functional efforts in process improvement, data capture and analysis, infrastructure support, tool ownership and compliance with procedures, etc. Advises business groups by providing strategic direction to initiative prioritization, integration and resource application. Ensures that policies and procedures align with corporate vision. Selects, develops, and evaluates personnel ensuring efficient operation of the function. **What You’ll Do** **Who we’re looking for** * Bachelor's degree or equivalent with 4-6 years of supervisory experience. **Preferred Qualifications** **Our commitment** We believe it is important for every person to feel valued, included, and empowered to achieve their full potential. By bringing unique individuals and viewpoints together, we achieve extraordinary results. Lam Research (\"Lam\" or the \"Company\") is an equal opportunity employer. Lam is committed to and reaffirms support of equal opportunity in employment and non-discrimination in employment policies, practices and procedures on the basis of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex (including pregnancy, childbirth and related medical conditions), gender, gender identity, gender expression, age, sexual orientation, or military and veteran status or any other category protected by applicable federal, state, or local laws. It is the Company's intention to comply with all applicable laws and regulations. Company policy prohibits unlawful discrimination against applicants or employees. *Lam offers a variety of work location models based on the needs of each role. Our hybrid roles combine the benefits of on-site collaboration with colleagues and the flexibility to work remotely and fall into two categories – On-site Flex and Virtual Flex. ‘On-site Flex’ you’ll work 3+ days per week on-site at a Lam or customer/supplier location, with the opportunity to work remotely for the balance of the week. ‘Virtual Flex’ you’ll work 1-2 days per week on-site at a Lam or customer/supplier location, and remotely the rest of the time.*",
+   "keywords": [
+    "business operations",
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494598898",
+   "title": "[車用電子]經營管理專員(大溪)",
+   "company": "Inventec",
+   "location": "Daxi District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
     "business operations",
-    "strategy and operations"
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498098305",
-   "title": "Site Leader, Logistics Operations(Taichung)",
-   "company": "Coupang",
-   "location": "Taoyuan City, Taiwan",
-   "datePosted": "2026-12-07",
+   "url": "https://www.linkedin.com/jobs/view/4493883011",
+   "title": "[NB]營運管理專員(士林)",
+   "company": "Inventec",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
    "salary": "None-None",
-   "jd": "**Company Introduction** Coupang is reimagining the shopping experience with the goal of wowing each customer from the instant they open the Coupang app to the moment an order is delivered to their door. Our services in Taiwan include “Rocket Delivery” which offers next-day delivery for a wide selection of items at affordable prices, “Rocket Oversea” which offers free international delivery on millions of best-selling products from Korea, the U.S., and beyond. We are looking for talents to help us lead Coupang’s expansion in Taiwan. This is an exceptional opportunity to become a part of Coupang’s growth in Taiwan and create a world where our customers wonder, “How did I ever live without Coupang?” **Role Overview** We are looking for an experienced operations leader to oversee one of our key logistics sites in Taiwan. This role is responsible for the overall performance of the Shengang operation, covering both Fulfillment Center (FC) and Sortation Center (SC) functions. You will lead a large-scale organization of hundreds employees and drive operational excellence across productivity, safety, quality, workforce management, and cost performance. This is an opportunity to make a significant impact, lead a growing operation, and develop high-performing teams in a fast-paced environment. **What You Will Do** * Lead Site Operations * Own the overall operational performance of the Shengang site. * Drive productivity, quality, safety, and cost targets. * Ensure operational readiness during peak and growth periods. * Build scalable processes to support future business expansion. * Lead execution and continuous improvement across site operations. * Lead and Develop Teams * Manage and develop frontline leaders and managers. * Build a strong leadership pipeline and succession plans. * Foster a high-performance, people-centric culture. * Drive employee engagement and organizational capability development. * Drive Operational Excellence * Identify and implement process improvement initiatives. * Lead Lean, Kaizen, and 5S programs. * Improve operational efficiency, throughput, and resource utilization. * Optimize workforce and capacity planning. * Partner Across Functions * Collaborate with HR, Finance, Engineering, Safety, and other key stakeholders. * Support strategic business initiatives and operational projects. * Ensure compliance with company policies, labor regulations, and safety standards. **Basic Qualifications** * *(Drafter: MUST refer to the latest ‘Standard Job Post Template’ for samples/guides)* **Preferred Qualifications** * 8+ years of leadership experience in logistics, supply chain, manufacturing, e-commerce, transportation, or related industries. * Proven experience leading large-scale frontline operations. * Experience managing organizations of 100+ employees through multiple management layers.Strong analytical, problem-solving, and decision-making capabilities. * Demonstrated success in driving operational performance and business results **Recruitment Process and Others** **Recruitment Process** * Application Review - Job Fit Interview - Focus Interview – Offer * The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances. * Interview schedules and the results will be informed to the applicant via the e-mail address submitted at the application stage. **Details to Consider** * This job posting may be closed prior to the stated end date for application if all openings are filled. * Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process. * Those eligible for employment protection (recipients of veteran’s benefits, the disabled, etc.) may receive preferential treatment for employment in accordance with applicable laws. **Privacy Notice** * Your personal information will be collected and managed by Coupang as stated in the Application Privacy Notice located below: https://www.coupang.jobs/privacy-policy/",
+   "jd": "nan",
    "keywords": [
     "business operations",
-    "strategy and operations"
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4496420691",
-   "title": "80/20 & Business Transformation Manager, APAC",
-   "company": "Gates Corporation",
+   "url": "https://www.linkedin.com/jobs/view/4499849218",
+   "title": "UBER: Operations Specialist - Premium Product Growth 約聘",
+   "company": "Adecco",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "【Client Description】 We are looking for a highly motivated Operations Specialist to join the Uber Mobility team. This role is central to driving rider growth, improving marketplace health for premium products (including UberBlack, Business Comfort, Electric, UberPet and Carseat, etc). You will own business metrics, partner closely with cross-functional stakeholders, and build scalable processes that directly impact active rider and trip growth. 【Candidate Profile】 * 1-3+ years of experience in operations growth or business analytics; tech or mobility background preferred * Proven track record of owning and improving business metrics (e.g. active users, retention, trip volume) * Proficiency in SQL is a must; experience with building dashboards with google sheet/ excel is a strong plus * Highly structured and detail-oriented with strong project management capabilities * Stakeholder management and communication skills * Comfortable operating with ambiguity and building processes in fast-paced environments 【Responsibilities】 * Business Metrics & Growth: * Own projects to drive growth metrics including Active Riders (AR), Trips Per Rider (TPR), total trip volume and reliability. * Analyze rider acquisition funnels (First-Time Riders, Resurrected, and Existing) and identify levers to grow each cohort. * Monitor marketplace health indicators (supply-demand balance, average fares, TPH) and surface actionable insights. * Design and execute rider retention and reactivation campaigns using data-driven targeting. * Stakeholder Communication: * Be the PoC across internal teams including Marketing, Legal, and CRM. * Drive alignment across cross-functional stakeholders on timelines, priorities, and deliverables. * Translate data and operational challenges into clear narratives for both operational and non-operational audiences. * Business Process Execution: * Build and document scalable operational processes from the ground up for growth initiatives. * Lead end-to-end execution of campaigns — from planning and stakeholder alignment to launch, tracking, and optimization. * Conduct market research including competitive benchmarking, incentive analysis, and rider/driver sentiment reviews. * Manage multiple concurrent initiatives under tight deadlines with a high standard for quality and accuracy.",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499850202",
+   "title": "UberEats: Operations Specialist (Retail)",
+   "company": "Adecco",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "【Client Description】 ﻿Retail is a fast-growing business within Uber Eats that enables consumers to get just about anything delivered through the Uber Eats app. And Retail Taiwan is a strategically important and successful market for Uber Eats globally. This role focuses on driving operational excellence through data. You'll own the team's dashboards and reporting, build automated monitoring, and optimize key workflows across cost analysis and reconciliation. Working closely with Product, Engineering, Finance and Commercial teams, you'll turn data into action to enhance platform quality and reliability at scale. 【Candidate Profile】 ﻿ * Strong analytical skills with hands-on experience using SQL and spreadsheet tools (e.g. Google Sheets). * Automation mindset, with experience using Python, Apps Script or AI tools to remove manual work. * Excellent project management and communication skills, with a track record of working across functions and timelines. * Detail-oriented mindset with a passion for improving processes, data integrity, and user experience. * Bilingual proficiency in Mandarin and English. * Globally-minded and comfortable working with people from different cultural backgrounds and in different time zones. 【Responsibilities】 ﻿ * Own and maintain key operational dashboards and reporting, providing data insights to support business decisions and performance tracking. * Conduct ad hoc analysis using SQL and Google Sheets to identify trends, monitor key metrics, and support business needs. * Improve operational efficiency through workflow automation using Python, Apps Script, and AI tools. * Monitor operational performance, identify potential issues, and collaborate with cross-functional teams to drive improvements. * Support cost analysis, budgeting, and reconciliation processes to improve data accuracy and operational visibility. * Partner with Product, Engineering, Finance, and Commercial teams on operational initiatives, product rollouts, and process improvements. * Translate business questions into actionable insights and data-driven recommendations to support operational excellence. * Wet market billing.",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499800129",
+   "title": "Principal, Program Management (Logistics Operation Center)",
+   "company": "Coupang",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "**Company Introduction** Coupang is reimagining the shopping experience with the goal of wowing each customer from the instant they open the Coupang app to the moment an order is delivered to their door. Our services in Taiwan include “Rocket Delivery” which offers next-day delivery for a wide selection of items at affordable prices, “Rocket Oversea” which offers free international delivery on millions of best-selling products from Korea, the U.S., and beyond. We are looking for talents to help us lead Coupang’s expansion in Taiwan. This is an exceptional opportunity to become a part of Coupang’s growth in Taiwan and create a world where our customers wonder, “How did I ever live without Coupang?” **What You Will Do** * Lead end-to-end logistics programs across first-, middle-, and last-mile; define scope, OKRs, and drive execution. * Manage KR→TW report transition and build unified end-to-end visibility. * Improve PDD and operational performance by removing defects and bottlenecks with LOC, hubs, linehaul, and sortation teams. * Build dashboards (Tableau/Power BI) and turn insights into actions, owners, and SOP changes. * Partner with Product, Engineering, Finance, and hubs to solve problems and deliver structured recommendations. * Run simulations for network, volume, and cut-off changes to guide data-based decisions. * Identify risks, execute mitigation, and manage communication and change adoption. * Communicate clearly to all levels with concise narratives on options, risks, and ROI. **Basic Qualifications** * 8+ years in program/project management or analytics-driven operations in logistics, e-commerce, or supply chain. * Strong data validation; proficient with Tableau/Power BI. Big data tools and Python are pluses. * Strong structured thinking and root-cause ability; convert ambiguity into action. * Executive-level writing/speaking; able to influence without authority. * Bachelor’s/Master’s in Statistics, Industrial Engineering, Operations Research, Supply Chain, or related fields. **Preferred Qualifications** * Understanding of first/middle/last mile, hubs, linehaul, routing, and PDD. * Hands-on Python/statistical tools; strong with Sheets, Excel, SQL, Tableau, Power BI. * Strong English; Mandarin/Korean a plus. **Recruitment Process and Others** **Recruitment Process** * Application Review - Job Fit Interview - Focus (or Virtual Onsite) Interview – Offer * The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances. * Interview schedules and the results will be informed to the applicant via the e-mail address submitted at the application stage. **Details to Consider** * This job posting may be closed prior to the stated end date for application if all openings are filled. * Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process. * Those eligible for employment protection (recipients of veteran’s benefits, the disabled, etc.) may receive preferential treatment for employment in accordance with applicable laws. **Privacy Notice** * Your personal information will be collected and managed by Coupang as stated in the Application Privacy Notice located below: https://www.coupang.jobs/privacy-policy/",
+   "keywords": [
+    "business operations",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499826182",
+   "title": "顧問類-經理/資深顧問(企業金融業務與經營管理顧問)",
+   "company": "PwC",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "**Job Description & Summary** 你是否渴望運用深厚的企金實務底蘊，引領金融機構跨入智慧化與流程革新的新時代？ 在這個職位上，你將擔任金融機構轉型升級的關鍵策略推手。透過深入洞察企業金融的痛點，整合徵授信、營運流程與前瞻 AI 科技場景，協助頂尖銀行重塑業務模式與營運效能，在多變的金融環境中為客戶創造持久的實質價值。 你將負責的工作: 1. 主導企業金融諮詢專案，從業務現況診斷、痛點盤點到擬定全方位營運改善策略，為金融客戶量身打造轉型藍圖。 2. 規劃並推動企金業務流程再造與 AI 創新場景設計，深化徵授信、貸後管理與供應鏈金融之數位應用效率。 3. 帶領團隊深入研究國內外企金市場趨勢與新興金融商品，淬鍊出具策略高度與實踐價值的顧問建言與高階簡報。 4. 與客戶高階主管及跨領域專案團隊緊密協作，確保顧問方案精準落地並帶來可衡量的業務價值。 背景／能力要求: 1. 具備 3 年以上銀行企業金融（如企業授信、供應鏈金融、現金管理）或相關領域管理顧問服務實務經驗。 2. 熟悉企金業務運作與流程改善方法，具備業務需求分析、經營績效優化或規劃 AI 應用場景之專案執行能力。 3. 擁有優異的邏輯思維與問題拆解能力，熟練運用 PowerPoint、Excel 等工具產出具說服力的高品質專案簡報與流程分析。 4. 具備出色的跨團隊溝通協調能力與專案推動力，面對複雜挑戰能展現高度當責與主動積極的精神。 你將具備的特質: 1. 追求卓越與實質影響：不滿足於標準答案，熱衷於從複雜問題中抽絲剝繭，渴望為金融產業帶來具體且長遠的正面改變。 2. 敏捷學習與前瞻創新：對生成式 AI 與數位金融趨勢保持高度好奇，能迅速吸收跨領域新知並轉化為實用的業務解方。 3. 開放共融與團隊協作：樂於分享知識與經驗，能跨越不同專業背景傾聽多元觀點，並在開放的文化中激發夥伴潛能。 4. 堅韌適應與當責領導：面對高標準的顧問挑戰能保持彈性與專注，以沉穩且積極的態度引領專案邁向成功。 為什麼選擇 PwC？ 在 PwC，我們致力於協助你持續成長、走得更遠。我們的人才價值主張代表你將能： 參與具影響力的專案，為企業與社會創造改變 持續投入學習、導師制度與職涯發展 在鼓勵創新與重視想法的文化中發揮所長 在重視多元與共融的環境中工作，讓每個人都能被看見與被尊重 下一步 如果你準備好在PwC展開職涯並創造實質影響，我們期待你的加入。 立即申請，踏出在 PwC 發展的第一步。 Grow here. Grow further.",
+   "keywords": [
+    "business operations",
+    "digital transformation",
+    "經營企劃",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499288504",
+   "title": "Department Head, COO Office-Business Mgt & Support, Strategic Business Planning, T&O COO",
+   "company": "DBS Bank",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "**Key Responsibilities** * Strategic Leadership & Business Transformation * Drive strategic planning, business management support, people transformation, and communications by harnessing the potential of the workforce and elevating engagement . * Champion neobank transformation and regional operational strategy, ensuring alignment with Group Operations’ overarching goals . * Lead cross-functional programs and operational efficiency initiatives to future-proof core operational workflows. * Operational Risk Management (ORM) * Drive effective operational risk management in the digital/AI age by maintaining a consistent operational risk control framework . * Oversee risk governance forums, control self-assessments (RCSA), key risk indicators (KRIs), and operational risk improvement programmes across all functional levels . * Manage oversight of critical risk processes, including the reconciliation of the bank’s Nostro accounts , User Developed/Managed Applications (UDMA) standards , and Operations Handbooks/Risk Approval Processes . * Group Procurement & Services (GPS) * Oversee Group Procurement & Services to deliver integrated operational excellence . * Foster an innovative, efficient, and sustainable supply chain that generates value and mitigates risk, reflecting DBS’s commitment to sustainable business practices . * Business Continuity Management (GBCM) * Uplift the bank’s operational robustness through embedding resilience in an agile and responsive Business Continuity Management framework . * Ensure all operational units maintain high readiness standards to respond effectively to disruptions and crises. * Data Governance & Excellence * Direct data management initiatives, data excellence programs, and AI governance frameworks (such as PURE/AI-ML governance) within Group Operations . * Oversee data chapters and data quality standards to ensure reliable analytics supporting operational efficiency. **Requirements & Qualifications** * Experience: Extensive leadership experience (Executive Director level) within Banking Operations, Transformation, or Middle Office/COO functions. * Domain Expertise: Deep understanding of operational risk management, procurement frameworks, business continuity, and transformation strategies within financial services. * Leadership & Influence: Proven track record of managing large, diverse teams across multiple geographies, with exceptional stakeholder management and communication skills. * Mindset: Strong strategic foresight, high adaptability to navigate ambiguity, and a strong drive for innovation and digital execution. **Location:** Taipei Hub -11F **Job:** COO Office/Business Mgt & Support **Schedule:** Regular **Employee Status:** Full time",
+   "keywords": [
+    "business operations",
+    "chief of staff",
+    "digital transformation",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499246841",
+   "title": "SVP IWPB Operations",
+   "company": "HSBC",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4488817993",
+   "title": "Fund Service Manager",
+   "company": "State Street",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "Job Description **Who we are looking for** At this level you will be required to demonstrate a comprehensive knowledge of the Funds Industry and take a lead role in the management of the department. You will be expected to direct and plan the department’s activities with a major focus on department strategy, change management, resource planning and development, client relationship management and risk reduction. **What you will be responsible for** **LEADERSHIP** * Responsible for the setting and achievement of specific department performance targets and objectives * As a member of the senior management team lead, direct and manage the department * Exercise operational oversight within the department and make sound operational decisions * Contribute to the development of the organization in terms of financial planning, business strategy, service offerings and HR policies **CLIENT RELATIONSHIP** * Ownership, management and development of strong client relationships * Handle and resolve complex or unusual operational and managerial problems that are referred from above and below * Ensure that procedures, policies and processes are adhered to so that a high-quality service is delivered to the customer. Drive procedural changes to improve performance of the department or of related business areas * Continually develop expertise in all areas of the business * Responsible for the ownership and management of vendor, audit and regulatory body relationships, as required **RESOURCE MANAGEMENT** * Identify and secure resources required by the department and ensure effective utilization * Ensure that Transfer Agency is properly resourced both in terms of people and technology whilst complying with agreed budgetary guidelines * Actively support the overall organization and Transfer Agency Training Plan * Assist more senior colleagues and deputies in their absence * Utilize management information to assist in managing both clients and resources * Focus on development opportunities for your direct reports and ensure a focus on non-operational management within the department * Using corporate management tools, actively participate in the performance appraisal process and monitor overall timeliness of completion for the entire team with your direct reports **RISK & REGULATORY** * Ensure compliance with regulatory requirements and with the relevant short, medium and long-term goals, objectives and values of the organization * Promote risk awareness, assessment and control within the department * Drive the development and implementation of appropriate procedures to meet internal control and external compliance/regulatory requirements * Understand the risk environment within the department and work in partnership with Risk, Compliance and Audit representatives to ensure compliance with regulatory requirements and manage it appropriately * Review client contracts / agreements, fund documentation e.g. Prospectus, Trust Deed, Instrument of Incorporation etc. **COMMUNICATION** * Provide regular feedback to managers and more senior colleagues with regard to Transfer Agency operations * Lead and contribute to operational, client, risk, audit and regulatory meetings as required * Lead and contribute to your chosen Focus Group **CHANGE MANAGEMENT** * Create an environment that is flexible and adaptable and be a champion of change * Initiate and oversee tasks within a continuous improvement drive to ensure that the Department is efficient and seen as customer and quality driven * Provide support during the implementation of change * Ensure participation in the completion and implementation of department wide projects as required and lead local team initiatives **What we value** **Knowledge, Skills & Experience Required** * Excellent administrative, organizational and business support skills, with the ability to multi-task and to work calmly under pressure. * Excellent working knowledge of MS Office suite including Word, Excel and PowerPoint * Strong written & verbal communication skills * Possess excellent organizational, planning and co-ordination skills. * Ability to work accurately to tight deadlines * Proactive and able to work independently and as part of a team * Comprehensive procedural, technical and product knowledge of the Transfer Agency business is required. This should be complemented with a strong understanding of Fund Accounting, Custody and Regulatory background to Funds Industry. * Typically, candidate will have 8-10 years' experience in a similar environment including at least 3-4 years in a management capacity **.** Candidate will lesser experience may also be considered. **Core Competencies** * Accurate and Precise * Team Oriented * Organized * Personable * Flexible * Self-reliant * Enthusiastic * Excellent communications skills",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498036846",
+   "title": "業務經理",
+   "company": "欣東阜有限公司",
+   "location": "North District, Taiwan, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499218457",
+   "title": "Finance & Business Operations Director (Finance Manager)",
+   "company": "Roche",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters. The Position The Roche Pharma Taiwan Affiliate is on a mission to deliver better outcomes for more patients faster. By fostering an agile environment built on trust, transparency, and customer-centricity, the Finance and Business Operations team provides holistic enterprise guidance through expertise in Finance, Supply Chain, Procurement, Commercial Excellence, and Strategic Account Management (Customer Facing). As integral partners across the entire value chain, they embrace the roles of Visionary, Architect, Coach, and Catalyst (VACC) to inspire employees and steer key decisions. Ultimately, this joint accountability for new operational methods ensures the long-term sustainability and success of the affiliate. This role is for a Finance & Business Operations Director (Finance Manager), based in Taipei, Taiwan. Reporting directly to the General Manager you will serve as a visionary co-pilot and a strategic architect of the affiliate’s success while still working as part of the Finance Community within the region. You will lead a multidisciplinary team to ensure financial sustainability, operational excellence, and a culture of integrity. The Opportunity * Oversee the financial results of the affiliate, ensuring adherence to Roche Group Accounting (FGA), local accounting standards, tax, and customs * Proactively identify key challenges and opportunities and assess their impact, while stimulating an environment that encourages smart experimentation and rapid iterations * Act as a key member of the Affiliate Leadership/Enabling Team, leveraging financial data and market trends to guide executive decisions, investment planning, and resource allocation * Drive a fit-for-purpose business planning process that captures key strategic directions and formulates a local finance strategy balancing global/regional requirements with local imperatives * In collaboration with business leaders, define the strategic direction of the organization and contribute to long-term portfolio planning and resourcing strategy * Risk & Value Management: Navigate volatile macroeconomic environments to maintain P&L sustainability, mitigate financial risks, and identify emerging growth opportunities * Connects affiliate priorities with the regional and global ambition to ensure alignment with enterprise-wide priorities * Engage with business partners and lead Commercial Excellence in crafting and executing value-enhancing decisions through business performance analysis (actuals vs. forecast), launch excellence, and generating meaningful market insights * Oversee the affiliate supply chain, facilities and procurement process, focusing on value delivery for Roche while balancing costs, service quality, compliance, and strategic partnerships * Actively contributing beyond the affiliate and within the regional/global Finance Network. This includes Leading or contributing to regional and global work packages. * Oversee the Strategic Account function and engage with external partners (hospital C-suite, key decision makers (KDMs) and vendors) – including hospital pricing strategy – to enable meaningful customer experience and build sustainable partnerships in the market * Embody VACC (Visionary, Architect, Coach, and Catalyst) leadership principles, shaping and implementing the new ways of working for the team and championing a culture that is inclusive and embraces diversity Who You Are * You have a minimum of 10+ years of progressive finance experience and (preferably) holds a professional Accounting qualification (CPA, CA, ACA, CIMA) or a University Degree/MBA * An experienced and highly creative leader of demonstrated ability to lead cross-functional and networked teams, with a proven track record of sound fiscal planning and management and ensuring financial governance * You possess outstanding business acumen and strategic agility, with a global strategic approach and the ability to contribute to the global Finance Community * You are an effective leader and coach with a strong entrepreneurial mindset, highly adept at identifying solutions and skilled at influencing and enabling decisions without formal authority. You would have a true interest in people development and bring in the VACC Leadership concept. * You demonstrate the Roche Values of Integrity, Courage & Passion and have a proven ability to effectively lead and enable change and build strong, sustainable relationships with internal and external partners Ready for the next step? We look forward to hearing from you. Apply now to discover this exciting opportunity! Who we are A healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact. Let’s build a healthier future, together. **Roche is an Equal Opportunity Employer.**",
+   "keywords": [
+    "business operations",
+    "chief of staff",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498034359",
+   "title": "SCM Manager",
+   "company": "KT&G Taiwan",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-07",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
     "business operations",
-    "strategy and operations"
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498037140",
-   "title": "Senior Director, Brand Management",
-   "company": "Coupang",
+   "url": "https://www.linkedin.com/jobs/view/4499497339",
+   "title": "Principal, Program Management",
+   "company": "Entegris",
+   "location": "Hsinchu City, Taiwan, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "**Job Title:** Principal, Program Management **Job Description:** **The Role** Entegris is currently seeking a **Principal, Program Management** to join our team. This position can be based in our **Korea, Japan, Singapore, or Taiwan** facility. The Principal Program Manager is responsible for leading large-scale strategic initiatives affecting the broad market. This role provides cross-functional integration and execution leadership across complex programs that span product development, customer qualification, manufacturing readiness, operational scale-up, supply chain, quality, and commercial execution. In addition, the role supports the development of Business Unit operating mechanisms, performance visibility, and governance processes that enable effective execution and leadership decision-making. The successful candidate will serve as the primary integrator across multiple functions, ensuring alignment of business objectives, technical execution, customer requirements, and operational readiness. This role requires the ability to influence senior leaders, drive decision-making in ambiguous environments, and successfully execute high-impact initiatives that support long-term business growth. **What You’ll Do** * Lead complex cross-functional initiatives from planning through implementation, aligning technical, operational, commercial, and customer requirements. * Develop integrated execution plans, establish clear governance, and drive resolution of risks, dependencies, resource conflicts, and organizational barriers. * Coordinate product, customer qualification, manufacturing, supply chain, and commercial readiness for broad market launches and other strategic transitions. * Determine where alternative materials or technologies should intercept product qualifications and lead execution of the approach * Provide clear visibility to progress, risks, decisions, and resource needs, and drive accountability across functions without direct authority; Determine how to apply lessons learned to improve execution of future strategic initiatives. * Partner with business leaders to translate strategic priorities into actionable plans, ensuring alignment across functions and timely execution of key business objectives. * Develop and improve business operating mechanisms, performance metrics, and governance processes that support leadership decision-making, organizational effectiveness, and execution against business objectives. **What We Seek** * Bachelor's degree in Engineering, Science, or related discipline. * 12+ years of experience leading complex cross-functional initiatives in a manufacturing, technology, engineering, operations, or product development environment. * Demonstrated success leading strategic initiatives requiring coordination across multiple global functions. * Experience driving commercialization, manufacturing readiness, product launches, operational scale-up, or technology implementation programs. * Strong executive presence with the ability to communicate effectively at all levels of the organization. * Proven ability to influence decision-making without direct organizational authority. * Experience managing multiple priorities in highly dynamic environments. **Preferred Qualifications** * Advanced degree (MBA, MS, PhD, or equivalent). * PMP, PgMP, or similar program management certification. * Experience supporting major product launches and customer qualification programs. * Experience working within CMP, semiconductor, advanced materials, specialty chemicals, or related industries.",
+   "keywords": [
+    "chief of staff",
+    "digital transformation",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494816168",
+   "title": "[Server]Business Program Manager(大溪)",
+   "company": "Inventec",
+   "location": "Daxi District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499843437",
+   "title": "知名外商飲料公司：Commercial Leadership Assistant Manager / Manager",
+   "company": "Adecco",
    "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "chief of staff",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494809538",
+   "title": "[Server]Program Manager(桃園)",
+   "company": "Inventec",
+   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497415651",
+   "title": "Business Head - Heat Recovery Solutions",
+   "company": "Michael Page",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "* Lead a high-impact new business aligned with AI and energy transition. * Own full P&L, strategy, product roadmap, and business growth. **About Our Client** Our client is a global technology leader recognized for its strength in power electronics, thermal management, and infrastructure solutions. As part of a strategic growth initiative, the company is investing in innovative heat recovery and energy efficiency technologies to capitalize on opportunities driven by AI data centers, energy transition, and sustainability trends. **Job Description** * Develop and execute long-term business strategies, commercial models, and growth plans for the Heat Recovery Solutions business. * Take full ownership of business performance, including revenue, profitability, and overall P&L management. * Drive new market development, strategic customer acquisition, and ecosystem partnerships. * Define product strategy and roadmap while leading new product development from concept through commercialization. * Integrate cross-functional resources across R&D, sales, manufacturing, and supply chain to accelerate business growth and organizational capability. **The Successful Applicant** * Bachelor's degree or above in Engineering, Energy, Business, or a related field; MBA is an advantage. * More than 10 years of experience in thermal management, heat recovery, HVAC, industrial energy, or related industries. * Proven leadership experience in business management, product business ownership, or departmental leadership. * Strong track record of P&L ownership, business strategy development, market expansion, and commercial execution. * Experience building new businesses, products, or markets from the ground up with strong stakeholder management and communication skills. **What's on Offer** * A rare opportunity to establish and lead a strategic growth business with significant executive-level influence and decision-making authority. * Exposure to high-growth sectors including energy transition, AI data centers, heat recovery technologies, and sustainability solutions. **Quote job ref: JN-122026-7160248**",
+   "keywords": [
+    "chief of staff",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499211738",
+   "title": "Senior Principal, Financial Planning & Analysis",
+   "company": "Entegris",
+   "location": "Hsinchu City, Taiwan, Taiwan",
    "datePosted": "2026-12-07",
    "salary": "None-None",
-   "jd": "**Company Introduction** Coupang is reimagining the shopping experience with the goal of wowing each customer from the instant they open the Coupang app to the moment an order is delivered to their door. Our services in Taiwan include “Rocket Delivery,” which offers next-day delivery for a wide selection of items at affordable prices, and “Rocket Oversea,” which offers free international delivery on millions of best-selling products from Korea, the U.S., and beyond. We are looking for talents to help us lead Coupang’s expansion in Taiwan. This is an exceptional opportunity to become a part of Coupang’s growth in Taiwan and create a world where our customers wonder, “How did we ever live without Coupang?” **Role Overview** As **Senior Director, Brand Management** , you will serve as the senior commercial architect and General Manager for brand partnerships and multi-vertical retail growth in Taiwan, holding end-to-end P&L ownership across a large-scale portfolio. Because Coupang Taiwan is scaling rapidly, you have an expansive runway to shape our commercial strategy, establish market-leading brand ecosystems, and deliver transformative business impact. Operating in a high-velocity, builder-led environment, we lead through core Leadership Principles rather than rigid boundaries—empowering senior leaders to challenge conventions and scale businesses from the ground up. You will architect and execute long-term commercial growth strategies, oversee multi-million-dollar budgets, design scalable organizational structures, allocate resources, and lead a multi-tiered organization of Directors, Brand Managers, and commercial specialists. You will thrive in an ambiguous, fast-moving environment, championing analytical rigor and customer-obsessed innovation. Leveraging Coupang’s proprietary technology and data science at scale, you will continuously raise the bar on selection, pricing, and customer experience. Join us to build the future of commerce in Taiwan. **Roles and Responsibilities** * **Enterprise Commercial & Brand Strategy:** Define and execute the multi-year brand management and retail growth vision for Taiwan—identifying high-impact market opportunities, white-space expansion, and scalable commercial playbooks to accelerate market share and long-term profitability. * **Full P&L & Portfolio Ownership:** Own end-to-end top-line GMV, gross margin, vendor funding, and bottom-line profitability across your portfolio, making high-judgment trade-offs between growth velocity, competitive pricing, and unit economics. * **Executive-Level Brand & Partner Acquisition:** Cultivate C-level and regional executive relationships with premier domestic and global brands, leading high-stakes joint business planning (JBP), exclusive launches, and strategic commercial negotiations to secure best-in-class selection and terms. * **Pricing, Selection & Assortment Architecture:** Oversee data-backed assortment expansion and dynamic pricing architectures across your organization, ensuring Coupang delivers unmatched value, breadth, and availability to Taiwan customers. * **Cross-Functional Executive Alignment:** Partner closely with Taiwan and Global/Regional leadership across Marketing, Supply Chain, In-Stock Management, Finance, Legal, and Product/Tech to remove structural bottlenecks, optimize end-to-end fulfillment speed, and unlock platform capabilities. * **Organizational Leadership & Talent Bar-Raising:** Build, coach, and lead a high-performing multi-layered organization (including Directors, Senior Managers, and Analysts). Set a high bar for talent density, operational excellence, and data-driven decision-making while developing future leaders. * **Innovation & Operational Scalability:** Foster a culture of “thinking big” and rapid experimentation—re-engineering complex commercial workflows, automating manual processes, and driving continuous process improvement at scale. **Qualifications** * **Education:** Bachelor’s degree in Business Administration, Economics, Marketing, or a related quantitative/commercial field; MBA or advanced degree strongly preferred. * **Executive Experience:** 15+ years of progressive leadership experience in e-commerce, omnichannel retail, including 5+ years at the Director/Senior Director or VP/GM level managing large, multi-layered commercial teams and complex P&Ls. * **Proven Builder & Scale Track Record:** Demonstrated success scaling high-growth commercial businesses end-to-end in fast-paced environments—combining strategic vision with the willingness to dive deep into operational mechanics when needed. * **C-Level Negotiation & JBP Mastery:** Extensive track record leading executive-level vendor negotiations, structuring multi-year Joint Business Plans (JBPs), securing exclusive brand partnerships, and unlocking sustainable commercial terms. * **Analytical Rigor & Commercial Judgment:** Exceptional quantitative and financial acumen—able to synthesize complex datasets, diagnose root causes of P&L variance, and translate insights into decisive action. * **Organizational Design & People Leadership:** Proven ability to recruit, mentor, and scale high-caliber commercial leaders (Directors and Managers), fostering a culture of ownership, accountability, and speed. * **Cross-Cultural & Cross-Functional Influence:** Agile, decisive communicator capable of influencing C-suite stakeholders, and cross-functional tech/operations teams. **Recruitment Process** * Application Review – Executive Screen – Virtual / Onsite Panel Interviews – Offer * The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances. * Interview schedules and results will be communicated to the applicant via the e-mail address submitted at the application stage. **Things to Consider** * This job posting may be closed prior to the stated end date for application if all openings are filled. * Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process. * Coupang does not discriminate against disabled applicants or those with veteran status. We are proud to offer equal opportunities for all applicants.",
+   "jd": "**Job Title:** Senior Principal, Financial Planning & Analysis **Job Description:** **The Role** We are seeking a Finance Director to support our Taiwan Commercial Organization, a team of approximately 130 employees responsible for generating more than $1 billion of annual revenue and delivering sustained double-digit growth. This individual will be instrumental in influencing and driving the commercial strategy of Entegris’ largest and highest growing region. This highly visible role serves as primary finance partner to Taiwan commercial leadership, helping drive profitable growth, support strategic decision-making, enhance commercial effectiveness and improve forecasting accuracy. This individual will work closely with Sales, Product Management, Customer Service, Operations, Supply Chain, and Corporate FP&A teams to provide financial insights that accelerate revenue growth while improving profitability and operational execution. This position will be a key member of both the Taiwan commercial leadership team and the global finance organization and will report to Vice President Finance, Corporate Planning and Analysis. **What You'll Do** **Commercial Business Partnership** * Serve as the primary finance business partner to Taiwan commercial leadership -provide actionable financial insights to influence and drive commercial strategy to achieve growth and profit goals. * Challenge assumptions, identify risks and opportunities, and support fact-based decision-making. * Participate in regular business reviews and strategic planning discussions. **Business Planning, Forecasting & Analytics** * Lead monthly, quarterly, and annual revenue forecasting processes for the Taiwan commercial organization. * Analyze bookings, backlog, book-to-bill trends, and key business indicators to identify risks and opportunities. * Improve forecasting accuracy through analytics, customer demand visibility and sales pipeline reviews * Monitor financial performance against plan and provide clear variance analysis, identifying underlying drivers and corrective actions. * Manage commercial operating expense budgets, headcount plans, and investment spending. * In conjunction with global sales analytics team develop and maintain KPI dashboards to increase visibility into commercial performance and improve accountability. **Pricing & Profitability Management** * Partner with commercial and pricing teams to improve visibility into pricing performance. * Analyze price realization, margin expansion opportunities, and customer profitability. * Support pricing decisions through data-driven financial analysis. * Identify opportunities to improve gross margin through commercial actions and strategic pricing initiatives. **Process Improvement & Transformation** * Drive continuous improvement in commercial finance processes, reporting, and analytics. * Leverage business intelligence tools and automation solutions to increase efficiency and insight generation. **What We Seek** **Required Qualifications** * Bachelor's degree in Finance, Accounting, Economics, Business, or a related field. * 12-15 years of progressive experience in FP&A, Commercial Finance, Sales Finance, Business Unit Finance, or Corporate Finance. * Experience supporting large commercial organizations and revenue growth initiatives. * Advanced PowerPoint and excel skills including financial modeling, forecasting, and analytical capabilities. * Fluency in English required; Mandarin highly preferred. **Preferred Qualifications** * Experience supporting high-growth technology, semiconductor, advanced manufacturing, or industrial businesses. * Experience working in global, matrixed organizations. * Knowledge of pricing, profitability, and sales analytics. * Experience with Power BI, SAP, OneStream, SAC, or similar planning and analytics platforms. **Outstanding Candidates Will Have** * Strong executive presence and the ability to influence business leaders. * A proven track record of partnering with commercial teams to drive growth and profitability. * The ability to translate complex financial analysis into actionable business insights. * A strategic mindset combined with strong execution capabilities. * Excellent communication and presentation skills. * Strong business acumen and understanding of commercial drivers. * The ability to thrive in a fast-paced, high-growth environment. * A collaborative leadership style and strong cross-functional partnering skills.",
    "keywords": [
-    "strategy and operations",
-    "策略規劃"
+    "chief of staff",
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498984354",
-   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
-   "company": "Sanofi",
+   "url": "https://www.linkedin.com/jobs/view/4497790159",
+   "title": "Senior Principal Product Development Manager",
+   "company": "Dell Technologies",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-06",
    "salary": "None-None",
+   "jd": "**Senior Principal Product Development Manager** Product Development Management is a fast-paced environment where innovative thinking is prized. Our team focuses on the delivery of products or computer-based systems for external customers. We lead and deliver the entire lifecycle from product definition and planning through to production and release. We also oversee modifications, upgrades and maintenance of the product or product line. And to make the whole process run smoothly and seamlessly, we're experts in project management, from initiation through to delivery, and liaise with other departments on technical matters. Join us as a **Senior Principal Product Development Manager** on our **Product Development Management** team in **Taiwan Design Center** to do the best work of your career and make a profound social impact. **Responsibilities** **What you'll achieve** As a Senior Principal Product Development Manager, you will get opportunities to manage high-complexity products through the entire lifecycle. You will drive solution and release readiness and gather best practices from across portfolios and business units. Moreover, you will collaborate with and mentor your team members in designing program management practices. **You will:** * Define product/solution development lifecycle process to be implemented throughout the organization * Ensure dependency and deliverable tracking across products/solutions/functions * Define the program risk management plan and drive mitigation and resolutions * Drive consistent and accurate cross functional program metrics and plan corporate initiatives * Exercise considerable latitude in shaping technical goals **Qualifications** **Take the first step towards your dream career** Every Dell Technologies team member brings something unique to the table. Here's what we are looking for with this role: **Essential Requirements** * 12 to 15 years of related experience in a professional role. 8+ years of leadership experience. * Excellent knowledge and application of engineering concepts along with effective problem-solving ability * Solid understanding of business environment and competition * Ability to manage, motivate and direct a cross functional workgroup; and drive successful negotiations * Solid interpersonal and presentation skills **Desirable Requirements** * Bachelor's degree / Master's degree **About Us** **Who We Are** We believe that each of us has the power to make an impact. That's why we put our team members at the center of everything we do. If you're looking for an opportunity to grow your career with some of the best minds and most advanced tech in the industry, we're looking for you. Dell Technologies is a unique family of businesses that helps individuals and organizations transform how they work, live and play. Join us to build a future that works for everyone because Progress Takes All of Us. Dell Technologies is committed to the principle of equal employment opportunity for all employees and to providing employees with a work environment free of discrimination and harassment. **Read the full Equal Employment Opportunity Policy** . Visit our **Culture Code** page to learn more about how we work and lead.",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4496899871",
+   "title": "Data & AI Governance Lead",
+   "company": "We+ Asia",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations"
+    "digital transformation",
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494812276",
+   "title": "[AI Server]自動化開發專案管理師(桃園)",
+   "company": "Inventec",
+   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "工作描述: 本自動化部門主要負責導入彈性化、柔性化、標準化生產自動化設備, 因應我司工業4.0方針。 自動化專案管理人員的工作描述涵蓋了從專案啟動到結束的整體過程，目的是確保專案能夠按時、按質、按預算達成目標。 工作職掌: * 專案規劃與啟動、資源管理、時間管理、風險管理、預算與成本管理、專案品質管控。定期向各方報告專案進度、問題、風險等，保持信息流通。處理專案中的衝突，解決問題，確保專案順利推進。 * 確保專案進度、能有效掌握專案現況，即時反應與解決問題。 * 與專案相關單位及外部廠商溝通協調，確保專案進度。 * 完成專案相關文件作業與產出。 * 主管交辦事項",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494817113",
+   "title": "[Server]營運管理系統/財務分析專員(桃園/台北)",
+   "company": "Inventec",
+   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499214703",
+   "title": "SAP Business Analysis Manager SAP 商業分析技術經理",
+   "company": "Moxa",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-07",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494800836",
+   "title": "[AI Server] 伺服器先進製程系統(自動化)佈署應用高級工程師（桃園）",
+   "company": "Inventec",
+   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "* 大學理工相關科系畢業。 * 自動化系統、設備開發實務、FAE端經驗3年以上。使用PLC、Python、C#任一經驗者尤佳。 * 進行系統測試、分析、驗收、佈署、教育訓練有興趣者。 * 英文成績多益600分以上。 * 有紀律、邏輯清晰、善於團隊溝通。 * 能配合國外出差，時間三個月內。",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494815205",
+   "title": "AI軟體工程師 (大溪)",
+   "company": "Inventec",
+   "location": "Daxi District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499485592",
+   "title": "Back End Developer",
+   "company": "Gamania Digital Entertainment",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499848285",
+   "title": "IE Director",
+   "company": "Adecco",
+   "location": "Hsinchu Metropolitan Area",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "上市櫃光電顯示大廠 **Candidate Profile** * 具 15年以上電子業 IE、營運管理或經營管理相關經驗。 * 熟悉產能規劃、生產力提升、成本管理、數據分析及跨部門專案管理。 * 熟練 Excel、AutoCAD；具 Power BI、SQL、Python、Visio 等分析工具經驗者佳。 * 英文溝通能力佳 * 大學以上學歷 **Responsibilities** * 制定並執行全球產能、設備、人力及廠房資源規劃策略 * 推動生產力提升、流程優化及精實改善專案 * 建立數據分析與智慧製造機制，導入數位化及 AI 應用，強化決策品質。 * 負責成本分析、CAPEX 評估、ROI 模擬及經營績效管理，支援高階管理決策。 新竹市 Hsinchu City",
+   "keywords": [
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494816163",
+   "title": "AI Platform Engineer(士林/大溪)",
+   "company": "Inventec",
+   "location": "Daxi District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4493859950",
+   "title": "資深AI軟體工程師/Senior AI Software Engineer",
+   "company": "Inventec",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "* Work closely with AI engineers and guide junior engineers to deliver solid solutions for cross business unit teams. * Design, code, test, debug, and document for projects and programs associated with machine learning domain, including upgrades and deployments. * Collaborate with other engineers on code reviews, internal infrastructure improvements and process enhancement. * Define project scope and enable new technical development directions.",
+   "keywords": [
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497409967",
+   "title": "B2B Marketing Manager",
+   "company": "Speak",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-08",
+   "salary": "None-None",
+   "jd": "**About Us** **Our mission is to reinvent the way people learn, starting with language.** Learning a language can change a life by opening doors to new cultures, careers, and communities. Two billion people around the world are actively trying to learn a language, but the best way to learn (one-on-one tutoring) is hard to access at scale and hasn’t been meaningfully improved in decades. Speak is building a human-level, AI-powered tutor in your pocket: a conversation-first experience that lets learners actually speak, get instant feedback, and progress through carefully designed lessons. The result is a complete path from beginner to confident speaker across multiple languages. Speak first launched in South Korea in 2019, where Speak has now become the number one language learning app, and we now serve learners across many markets and 15+ languages. Speak is one of the world’s leading AI companies, with over $150m raised in venture investment from OpenAI, Accel, Founders Fund, Khosla Ventures, and more, with a distributed team across San Francisco, Seoul, Tokyo, Taipei, and Ljubljana. **About This Role** We're looking for a **B2B Marketing Manager** to own Speak for Business in Taiwan. Our pipeline targets are growing, and so is marketing's share of them. You'll be the in-market marketing lead who owns field marketing, builds our first enterprise ABM motion, and works as a true peer to our Taiwan Sales and SDR teams. The work is hands-on and measurable. You'll run events end-to-end, grow our partner and channel network, and own MQL and SQL targets across a mix of digital and field programs. Day to day, you'll work closely with SDRs and AEs on lead handoff and active deals, partner with content and digital teams on localized campaigns and case studies, and report to our Global B2B Marketing Lead who is based in Seoul. **What You’ll Be Doing** * Own MQL and SQL targets for Taiwan through a mix of digital and field marketing, improving MQL-to-SQL conversion while bringing down CPL * Build and run ABM programs for named enterprise accounts in partnership with Sales, tracking ABM engagement and pipeline separately from broader demand gen * Own events end-to-end, from venue and vendors to budget and ROI reporting * Grow a partner and channel network beyond our current partnerships and paid social * Partner daily with SDRs and Sales on lead handoff, campaign alignment, and supporting active opportunities through to close * Work with content and digital teams to brief and localize campaign content, CRM nurture programs, and customer case studies **What We’re Looking For** * 5+ years of marketing experience, including hands-on B2B field marketing and event execution * A track record of owning pipeline metrics such as MQL volume, SQL volume, and MQL-to-SQL conversion * Experience working directly with Sales and SDR teams on lead handoff and campaign alignment * Strong ownership of budget, KPIs, and ROI, backed by sharp attention to detail and rigorous QA habits * A collaborative, culturally adaptable working style that builds trust across Sales, SDR, CS, and regional marketing teams * Fluency in Mandarin * Fluency in business English; communicating with the global team at Speak on a daily level should not be a blocker to get things done **While it's not required, it's an added plus if you also have:** * Experience running ABM or enterprise account targeting programs * Experience building a marketing function from scratch, or working at a growth-stage company * Fluency with HubSpot or a similar CRM * A habit of researching competitors and industry best practice, and applying what you learn **Why work at Speak** * Join a fantastic, tight-knit team at the right time: we're growing very quickly, we've most recently raised our Series C from some of the top investors in the valley, and we've achieved product-market fit in our initial markets. You'd join at a magical time when a single person could significantly change the course of the company. * Do your life's work with people you’ll love working with: we care strongly about our craft and want every person at Speak to feel like they're growing every day. We believe in the idea that working with people you both enjoy and have respect for makes everything better. We hire thoughtfully and only work with people we admire deeply. * Global in nature: We're live in over 40 countries and launching in a number of new markets soon. We have dedicated offices in San Francisco, Ljubljana, Seoul, Tokyo, and Taipei, and you’ll have the opportunity to talk to users in each of these regions on a regular basis as well as travel. * Impact people's lives in a major way: Learning a language is one of the single most life-changing skills one can learn, and right now 99% of people never achieve their goal because the process is broken. We’re helping millions of people achieve their goals and improve their lives. Speak does not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.",
+   "keywords": [
+    "AI導入"
    ]
   }
  ]
