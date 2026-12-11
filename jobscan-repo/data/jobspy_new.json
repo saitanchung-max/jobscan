@@ -1,169 +1,194 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-10T14:49:08Z",
+ "scanned_at": "2026-12-11T15:38:47Z",
  "group_stats": {
   "linkedin:business operations": 0,
   "indeed:business operations": 1,
-  "linkedin:chief of staff": 20,
+  "linkedin:chief of staff": 0,
   "indeed:chief of staff": 0,
-  "linkedin:strategy and operations": 0,
+  "linkedin:strategy and operations": 25,
   "indeed:strategy and operations": 2,
-  "linkedin:digital transformation": 10,
-  "indeed:digital transformation": 11,
-  "linkedin:AI implementation": 10,
-  "indeed:AI implementation": 13,
+  "linkedin:digital transformation": 0,
+  "indeed:digital transformation": 10,
+  "linkedin:AI implementation": 20,
+  "indeed:AI implementation": 12,
   "linkedin:經營企劃": 10,
   "indeed:經營企劃": 5,
-  "linkedin:策略規劃": 20,
-  "indeed:策略規劃": 6,
-  "linkedin:AI導入": 20,
+  "linkedin:策略規劃": 10,
+  "indeed:策略規劃": 4,
+  "linkedin:AI導入": 10,
   "indeed:AI導入": 0
  },
- "total_listed": 66,
- "new_count": 11,
+ "total_listed": 55,
+ "new_count": 13,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498716239",
-   "title": "Project Manager, Advanced Packaging",
-   "company": "Merck Electronics",
-   "location": "Hsinchu County, Taiwan, Taiwan",
-   "datePosted": "2026-12-10",
-   "salary": "None-None",
-   "jd": "與我們攜手施展你的超能力！ 準備好接受挑戰，探索更多可能性嗎? 我們跟你一樣希望精益求精，持續突破! 我們全球的夥伴熱衷於科技創新，透過我們醫藥保健、生命科學和電子科技業務的解決方案豐富人們的生活。讓我們一起環抱著熱情和夢想關懷我們的員工、客戶、病患和這個世界。這就是我們不斷尋找具備好奇心的新血加入的原因，與我們一起大膽想像各種可能。 我們在電子科技領域裡所做的一切，都是為了能成為眾多企業身後推動數位化生活的推手。我們致力於成為值得信賴的供應商，為電子、汽車和化妝品行業提供高科技材料、服務和特種化學品。我們培養了一個全球協作的組織，每位員工都擁有取勝的熱情、秉持客戶至上的態度、充滿好奇心且行事果決。我們齊心努力突破科學的極限，為客戶創造更多的可能性。 **PMO Lead Advanced Packaging** **Your Role** The PMO Lead translates the Advanced Packaging strategy into clear measures like commercial actions, R&D priorities, investments and executable cross-functional initiatives. The role combines PMO responsibilities with commercial and business development activities and specific marketing activities. As a close partner to the Technology Integration Head and the Business Development Manager this role creates transparency, structure and execution speed across the business. The role is to drive high value solutions and to develop a commercial attractive portfolio. The focus is on developing an offering as a holistic workflow solution for the customer, addressing their key objectives (i.e. I/O and bandwidth, thermal, warpage control, etc). This includes a prioritization of the R&D activities towards these differentiated solutions beyond individual BU solutions. This shall ensure the **Organization and location** * Reports directly to the Business Development Manager, Advanced Packaging * Global scope with close collaboration across regions, functions and customer organizations * Flexible location within the Merck organization, subject to internal requirements * Regular international travel * Leads cross-functional initiatives through influence and structured project governance **Key Responsibilities** * Work with BD Manager to develop and steer the initiatives in Advanced packaging across the matrix organization. * Support BD manager in customer engagement, liaise with the account managers and R&D teams as well as the Technology Integration team to ensure the right preparation for the customer meetings. * Track and drive commercial activities and align with the related BUs * Develop and coordinate go-to-market and product launch plans * Establish and run a focused PMO for strategic business initiatives * Translate strategy into initiatives, milestones, owners, actions and measurable outcomes * Prepare and coordinate regular Business Reviews and management decision forums * Maintain a KPI dashboard covering strategic, commercial and execution priorities * Track actions, risks, dependencies, decisions and escalations to closure **Success in the first 12–24 months** * Visible progress in the execution of the Advanced Packaging strategy * Effective PMO with clear governance, reporting and action tracking * Reliable KPI transparency and decision-ready Business Reviews * Coordinated Customer Interaction Plan for key customers and opportunities **Who You Are** * Several years of experience in strategic marketing, product management, business operations, PMO, strategy or a comparable role * Experience in semiconductors, Advanced Packaging or related materials and technology markets preferred * Strong understanding of Advanced Packaging processes and customer requirements * Proven experience coordinating complex, cross-functional initiatives * Experience with market analysis, portfolio positioning, go-to-market or launch management * Strong skills in KPI management, Business Reviews, project governance and executive reporting * Ability to translate technical content into clear customer and business messages * Highly structured, proactive and execution-oriented working style * Excellent communication skills and confidence with international stakeholders * University degree in marketing, business, engineering, natural sciences or a related discipline * Fluent English; additional languages are an advantage **Role proposition** **Make strategy happen by connecting market and customer insight with a compelling portfolio story, disciplined execution and decision-ready business transparency.** **Shared interfaces** **Both Roles Work Closely With** * Within the advanced packaging team * Key account managers * CTO team * Sales, marketing and R&D of the BUs * Case by case: ISC organization 我們來自不同背景、視角與生活經歷，因對世界的好奇心而聚集在一起。我們深信，多元能夠催生卓越與創新，並持續強化我們在科學與技術領域的領導地位。我們致力於為每一個人創造機會，讓大家能依自己的節奏發展與成長。加入我們，一同打造一個充滿包容與歸屬感的文化，影響數百萬人的生活，攜手推動人類的進步！ 立即申請，成為這個致力於激發探索精神、提升人類未來的團隊一員！",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500230255",
-   "title": "Patient Journey Partner (CIT - Central)",
-   "company": "Roche",
+   "url": "https://www.linkedin.com/jobs/view/4500118583",
+   "title": "Head of Global Procure-to-Pay",
+   "company": "TrendAI",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-09",
-   "salary": "None-None",
-   "jd": "At Roche you can show up as yourself, embraced for the unique qualities you bring. Our culture encourages personal expression, open dialogue, and genuine connections, where you are valued, accepted and respected for who you are, allowing you to thrive both personally and professionally. This is how we aim to prevent, stop and cure diseases and ensure everyone has access to healthcare today and for generations to come. Join Roche, where every voice matters. The Position * The PJP Mission * Health care is changing: Radical innovation, increased openness to change, increasing patient empowerment, multiple sources of medical information, and pressure on public spending. As a result of all this, the needs of our stakeholders continue to evolve * The Patient Journey Partner (PJP) is at the center of the new Roche organization, turning upside down the role we play in society - from mostly offering world-class medicines towards much more partnering, innovating and leading generative disruption. By doing so the PJP will be directly accountable to deliver better outcomes for patients, their community, the ecosystem and the organisation, faster * The PJP is an empowered leader and the local face of Roche. She or he partners closely with all stakeholders directly touching the patient journey (in a given therapeutic or disease area), gaining a deep understanding of their needs in order to connect Roche’s capabilities to co-create meaningful solutions * This role is locally embedded in the ecosystem, it is an integrated role, functionally agnostic, (i.e. it does not fit into the traditional concepts of Commercial/Sales or Medical Affairs) * It has no profitability, sales objectives or incentives * Responsibilities The PJP is a senior level role within the affiliate, who has decision making authority to request resources of Roche (both within the affiliate and broader network) in order to have improved impact on the patient journey * The PJP focuses on the importance of bringing the outside in, working with partners to uncover all potential opportunities to transform outcomes for patients, faster. They also bring the inside out, to bring Roche expertise, science and knowledge to the ecosystem * Acts as trusted partner and is the primary (but non-exclusive) point of contact between stakeholders and Roche; the PJP shares the patient and stakeholder community needs internally, prioritizes and secures resources, and drives solutions that deliver outcomes faster * Partners with patient journey stakeholders to remove roadblocks and unlock possibilities to deliver value for patients and the community * Stewards Roche’s products through their lifecycle and supports their appropriate use, which includes sharing their merits with HCPs in a truthful and balanced manner * By overseeing the patient journey in its entirety, the PJP acts as a system thinker with the ability to identify shared purpose among stakeholders and leverages this to co-create solutions with stakeholders in the ecosystem * The role is empowered to pull in expertise and resources locally and from the network as needed, including in collaboration with other PJPs * Ensuring great experiences whenever stakeholders in the ecosystem engage with Roche employees, products and services * Mindset & Behaviors/ VACC The PJP demonstrates personal purpose around improving the patient journey, as well as strong passion to create value and impact on the ecosystem. They think from an Enterprise level, beyond boundaries and borders, in order to bring best possible outcomes to both the local health environment, and more broadly, across Roche globally. * Visionary: defining and embedding the strategy around creating improved patient journeys * Mindset: + Strong entrepreneurial mindset with outstanding partnering capabilities (coaching, consulting, ability to deeply listen, question and understand) + Growth mindset, able to learn and unlearn quickly, take risks and experiment, and contribute to the learning cycle by sharing knowledge with others inside and outside Roche + Self managed and self directed - altruistic in supporting the global network + Display of integrity in everything (i.e. open, honest, ethical and genuine) * Enabler mindset leveraging the internal and external networks to create value, sharing back and scaling * Boldly acts on key decisions and opportunities and boldly stops any activity that is not adding value. Ability to say “No” to stakeholders when the value is not predictable/foreseen * Experiences, Knowledge and Qualifications Skills and Experience: * System thinker and deep listener * Excellent stakeholder engagement skills including partnering with TAE's and organizations is required. Experience partnering with PAGs is highly desired * Experience leading Cross-functional team is required. Experience in both formulating cross-functional strategies and orchestrating cross-functional teams is highly desired * Strong business acumen with desired expertise in commercialization, medical and customer experience excellence * Able to understand and leverage digital means and tools is desired * Deep experience in agile ways of working is desired Knowledge: * Deep understanding of patient journey(s) and related treatments in defined disease area(s), enabling engagement at the specialist level * Broad understanding of Roche’s present portfolio and future pipeline, such that they can work on future-based solutions * Robust understanding of medical affairs strategies and tactics including clinical research Other relevant capabilities: * Fluent in local language. Proficient in English to collaborate internally * across the broader Roche enterprise is highly desired Preferred Qualifications: * University degree (scientific, economic, or business degree). An advanced degree in Life science and/or MBA is a plus * Practical understanding of digital innovation methodologies * CCXA Academy (desired) Who we are A healthier future drives us to innovate. Together, more than 100’000 employees across the globe are dedicated to advance science, ensuring everyone has access to healthcare today and for generations to come. Our efforts result in more than 26 million people treated with our medicines and over 30 billion tests conducted using our Diagnostics products. We empower each other to explore new possibilities, foster creativity, and keep our ambitions high, so we can deliver life-changing healthcare solutions that make a global impact. Let’s build a healthier future, together. **Roche is an Equal Opportunity Employer.**",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499351293",
-   "title": "Associate Director / Director, WRB Business Finance",
-   "company": "Standard Chartered",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-09",
-   "salary": "None-None",
-   "jd": "**Job Summary** * The role exists to provide clear, timely and forward-looking financial insight that enables Wealth and Retail Banking leaders to understand performance, evaluate choices and take informed action. The role connects financial results, business drivers and portfolio developments, translating complex revenue, impairment, balance sheet and profitability information into decision-useful analysis. * The role is accountable for supporting strategic planning, forecasting and performance management across relevant businesses and products. This includes explaining performance against plan, identifying material trends and variances, assessing the financial progress of business initiatives, and providing management information that supports disciplined execution of country and regional priorities. * Working across Business, Finance, Risk, Group Special Asset Management and regional teams, the role influences business decisions through constructive challenge and credible financial advice. The role does not own commercial strategy, credit-risk decisions, regulatory reporting processes or the underlying business activities. It supports accountable owners by providing reliable financial information, maintaining appropriate finance controls and ensuring that business-finance outputs comply with Group accounting policies, applicable financial reporting standards and local regulatory requirements. **Key Responsibilities** **Strategic Planning & Forecasting** * Support the development of country strategic plans, budgets and forecasts that translate WRB priorities into credible financial targets and performance expectations. * Develop financial scenarios and forward-looking analysis that clarify the implications of business plans, portfolio changes and emerging performance trends. * Challenge planning assumptions, financial dependencies and target trajectories to improve the quality and credibility of forecasts. * Connect country and regional planning requirements to promote consistent assumptions, transparent performance expectations and aligned financial outcomes. **Business Performance & Financial Insight** * Analyse revenue, loan impairment, balance sheet and other financial and non-financial measures to identify underlying performance drivers, risks and opportunities. * Explain performance against budget, forecast and prior periods through concise variance analysis and commercially relevant commentary. * Deliver management information and performance reporting that enables senior stakeholders to understand business performance and determine appropriate actions. * Monitor the financial progress of strategic initiatives and pipeline developments to provide early visibility of performance gaps or changing outlooks. **Product & Portfolio Profitability** * Assess product, portfolio and segment profitability to strengthen understanding of returns, financial contribution and performance sustainability. * Evaluate the financial effects of revenue movements, funding costs, impairments, allocations and balance sheet utilisation on reported business performance. * Provide business and regional Finance stakeholders with consistent analysis of WRB product performance. * Identify material profitability trends and performance outliers that require management attention, further investigation or corrective action. **Financial Reporting & Accounting Integrity** * Coordinate accurate and timely business-finance reporting to ensure revenue, impairment, balance sheet and allocation information is appropriately reflected in management and Group reporting. * Apply Group accounting policies, International Financial Reporting Standards and approved local accounting requirements to relevant business-finance outputs. * Review financial data, account balances, reallocations and reconciliations to identify inconsistencies and support timely resolution with accountable Finance teams. * Provide reliable WRB financial information and analysis for statutory reporting, Board materials and other authorised management reporting requirements. **Impairment, Allocations & Balance Sheet Oversight** * Provide financial analysis and reporting inputs that support the timely recognition and monitoring of loan impairments for downgraded clients. * Monitor accrued interest income and interest-in-suspense information, escalating material differences to Group Special Asset Management and relevant accountable teams. * Coordinate the booking and settlement of intercompany financial allocations in accordance with approved Group transfer-pricing requirements. * Track specified balance sheet exposures, guarantee and account substantiations to identify threshold breaches, unresolved differences or control concerns. **Risk, Control & Regulatory Compliance** * Maintain effective business-finance controls that support the completeness, accuracy and integrity of performance reporting, financial adjustments and balance sheet information. * Assess operational and financial risks arising within business-finance processes and coordinate proportionate control actions with the relevant risk owners. * Execute periodic control monitoring, control sample testing and key-risk-indicator reviews to identify exceptions and support timely remediation. * Provide independent challenge through cross-functional control testing while preserving the accountability of Regulatory Reporting, Balance Sheet Management, Islamic Banking and other submitting units for their respective returns. **Motivations** * Motivated by protecting customer and organisational data through practical, proportionate and sustainable privacy solutions. * Energised by solving complex risk and control challenges with stakeholders from different business, legal, compliance and technology disciplines. * Thrives in environments that value sound judgement, continuous improvement, collaboration and personal accountability. **Qualifications** * Qualified accountant, MBA or equivalent. * Extensive knowledge and experience of Retail Banking and Wealth Management products, in particular of the TAIWAN market, gained in Business Finance roles in complex international organisations (10+ years of relevant experience). * Must be a strong business partner, team player with a strategic mindset and a track record of securing the confidence and respect of the peers and stakeholders. * Remain a high degree of integrity and ability to influence and challenge the views and actions of others in a constructive manner, including C-suite stakeholders. * Commercial acumen, with a sense of materiality and decision-making capability * Behaviourize as a role model of Bank’s values and purposefully develops long term talent within the function. * Able to multi-task, operate effectively under ambiguities, uncertainties and changing priorities in a fast-paced environment. * Strong networking and interpersonal skills, forming positive working relationship in the multicultural environment. * High level of English and Chinese proficiency required. Other language proficiency will be an added advantage. **About Standard Chartered** We're a global bank connecting clients to our differentiated network, offering growth opportunities in the world's most dynamic markets. Our strategy, which combines cross-border capabilities and leading wealth management expertise, helps us deliver our purpose - to drive commerce and prosperity through our unique diversity. Over our 170-year history, and across a unique geographical footprint connecting Asia, Africa and the Middle East to each other and the world, we've built a bank like no other, with diverse capabilities and partnerships that set us apart. **What We Offer** * Being part of an inclusive and values driven organisation, one that embraces and celebrates our unique diversity, across our teams, business functions, and geographies. * In line with our Fair Pay Charter, we offer a competitive salary and benefits to support your mental, physical, fina",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500443085",
-   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
-   "company": "Sanofi",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-09",
-   "salary": "None-None",
-   "jd": "**About The Job** We are an innovative global healthcare company with a focus on immunology that extends to innovation in diabetes and transplant medicine. Across different countries, our talented teams are determined to deliver a best-in-class customer experience using the best of digital, artificial intelligence and personal know-how. With a focus on immunology that extends to innovation in diabetes and transplant medicines, we pursue Progress to make a real impact on millions of patients around the world The Medical Excellence Lead for Hong Kong Taiwan is a strategic leadership role responsible for driving medical operation excellence, enhancing patient solutions, and establishing best-in-class medical practices across TWHK markets. This position serves as the operational backbone of medical affairs, ensuring seamless execution of medical strategies while fostering innovation and continuous improvement in patient-centered healthcare delivery. **Main Responsibilities** **Medical Operations Excellence** * Establish operational frameworks for medical activities including medical information, scientific communications, advisory boards, and investigator-initiated studies to drive consistent excellence across therapeutic areas * Lead cross-functional medical project management, implementing governance structures that ensure strategic prioritization, resource optimization, and timely delivery of medical initiatives * Drive standardization of medical processes and procedures across Taiwan and Hong Kong, establishing best practices that enhance efficiency, compliance, and quality outcomes * Oversee medical budget planning and resource allocation, ensuring optimal utilization of resources to maximize medical impact **Medical Excellence & Scientific Leadership** * Champion medical excellence initiatives that elevate scientific rigor, evidence generation, and thought leadership positioning across the TWHK medical organization * Establish frameworks for local evidence generation including real-world evidence studies, investigator-sponsored research, and publication strategies that support medical objectives Lead medical capability building programs to enhance team competencies in scientific communication, medical writing, data analysis, and stakeholder engagement * Drive medical innovation and digital transformation initiatives that modernize medical operations, enhance HCP engagement, and improve patient outcomes * Implement quality assurance systems for medical activities, ensuring compliance with regulatory requirements, industry codes, and internal standards **Patient Solutions & Access** * Manage, monitor and track the quality of patient support and assistance programs * Support the establishment of medical education frameworks that enhance healthcare provider knowledge and improve patient care standards * Develop and oversee comprehensive patient support program (PSP) strategy addressing patient access barriers, affordability concerns, and treatment adherence across therapeutic areas * Support patient assistance program (PAP) operations, ensuring eligible patients receive financial or co-payment support to access Sanofi therapies * Establish patient support frameworks including patient education programs, treatment support services, and patient advocacy initiatives * Collaborate with market access and commercial teams to develop integrated patient support strategies that enhance patient outcomes * Ensure regulatory compliance of all patient support programs in accordance with Taiwan and Hong Kong regulations, industry codes, and Sanofi policies * Drive patient insights generation to inform program design, identify unmet support needs, and optimize patient journey experiences * Build partnerships with patient organizations, NGOs, and healthcare providers to enhance patient support program reach and effectiveness **Stakeholder Engagement & Leadership** * Serve as medical liaison with Global Medical Operations, Regional Medical Hub, and cross-functional teams to ensure strategic alignment and knowledge sharing * Lead medical compliance governance ensuring all medical activities adhere to ethical standards, regulatory requirements, and industry best practices **Team Leadership & Development** * Establish team performance expectations and accountability frameworks aligned with regional medical objectives * Foster a culture of excellence, innovation, and patient-centricity within the medical team * Lead team development initiatives including training programs, capability building, and cross-functional collaboration **Performance Management & Measurement** Establish KPIs and measurement frameworks for medical operations, tracking performance against strategic objectives and driving accountability * Implement continuous improvement processes based on performance data, stakeholder feedback, and industry benchmarks * Monitor team productivity and deliverable quality, ensuring consistent excellence across all medical functions **Ethics and Compliance** * At all times ensure consistency with voluntary and compulsory codes of conduct, appropriate legislation and compliance with internal SOPs. * Promote awareness, understanding and alignment of activities to our compliance standards. * Coordinate the development and review of medical affairs SOPs and guidelines as appropriate * Ensure the Sanofi business is conducted fully meeting ethics and compliance requirements. * Perform other duties as assigned by the Supervisor. * Sanofi employee must understand of own roles and responsibilities in avoiding health risk (Health), preventing accidents (Safety) and environment protection (Environment). Involved in any such activities must comply with HSE policy. **About You** **Education** * Medical, Pharmacy, or PhD Degree **Experience & Knowledge** * At least 5 years professional experience in the pharmaceutical or biotech industry, demonstrated experience in medical operations, project management, medical excellence or patient programs management. * 1-3 years in leadership roles with demonstrated experience in medical operations, project management, or medical excellence * Strong project management skills with experience in cross-functional team leadership * Deep understanding of regulatory environments in Taiwan and Hong Kong, particularly regarding patient support programs * People leadership and team development capabilities * Fluent Mandarin is required **Core Competencies/Skills** * Excellent stakeholder management and relationship-building capabilities with diverse audiences * Data-driven decision making with strong analytical and problem-solving skills * Change management expertise with ability to drive transformation initiatives * Strong written communication for reports, strategies, and documentation * Patient support program management and operations Budget management and financial planning capabilities * Regulatory and compliance expertise in Taiwan and Hong Kong markets, including patient support program regulations * Performance management and talent development systems *Why choose us?* * Bring the miracles of science to life alongside a supportive, future-focused team. * Discover endless opportunities to grow your talent and drive your career, whether it’s through a promotion or lateral move, at home or internationally. * Enjoy a thoughtful, well-crafted rewards package that recognizes your contribution and amplifies your impact. * Take good care of yourself and your family, with a wide range of health and wellbeing benefits including health insurance, out-patient benefits along with a range of family friendly policies such as maternity, paternity, and solo parent leaves to name a few. **Pursue** *Progress* . **Discover** *Extraordinary* . Progress doesn’t happen without people – people from different backgrounds, in different locations, doing different roles, all united by one thing: a desire to make miracles happen. You can be one of those people. Chasing chan",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4497401810",
-   "title": "Value & Access, Corporate Affairs & Patient Advocacy Lead, THM",
-   "company": "Biogen",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-08",
+   "datePosted": "2026-12-11",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "chief of staff"
+    "strategy and operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498712857",
-   "title": "SAP ERP Transformation Partner (Taiwan)",
+   "url": "https://www.linkedin.com/jobs/view/4501309390",
+   "title": "General Manager - Building Automation",
    "company": "Michael Page",
    "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "* Lead and shape the Smart Building business in Taiwan. * Gain exposure to advanced digital and sustainable building solutions. **About Our Client** A leading multinational technology company specializing in integrated building technologies, smart infrastructure solutions. With an established presence in Taiwan and strong global resources, the company helps customers improve building efficiency, sustainability, connectivity, and operational performance through advanced digital technologies. **Job Description** Lead the overall Smart Building business in Taiwan, with full responsibility for business strategy, commercial performance, and operational excellence. Develop and execute business strategies to achieve sustainable revenue growth, profitability, and market share expansion. Lead, develop, and motivate a cross-functional organization covering sales, business development, technical solutions, project execution, and services. Identify and develop new business opportunities across commercial buildings, industrial facilities, healthcare, data centers, and other infrastructure-related segments. Build and maintain strategic relationships with key customers, property developers, consultants, system integrators, channel partners, and other ecosystem stakeholders. Drive the market adoption of innovative building technologies, digital solutions, energy management systems, and sustainability initiatives. Collaborate closely with regional and global stakeholders to align the Taiwan business strategy with broader corporate objectives. Foster a high-performance culture focused on customer satisfaction, employee development, operational quality, and business results. **The Successful Applicant** Previous P&L ownership or business unit management experience. Experience in digital transformation, enterprise IT solutions, IoT, AI, cloud-based platforms, or software-driven business models. Knowledge of energy management, HVAC controls, smart infrastructure, and sustainability solutions. Experience driving digitalization or transitioning a traditional hardware-focused business toward integrated solutions, software, or service-based business models. Experience working within a multinational organization and navigating a regional or global matrix structure. Bachelor's degree in Engineering, Business Administration, or a related discipline; an MBA would be an advantage. **What's On Offer** A senior business leadership position with significant ownership and influence over the Taiwan market. The opportunity to define the growth strategy and future direction of an established Smart Building business. Broad leadership exposure across strategy, P&L, sales, business development, technical solutions, project execution, and services. The chance to lead the transformation from traditional building automation products toward integrated, digital, and service-driven solutions. Exposure to advanced building technologies, IoT, digital transformation, energy management, and sustainable infrastructure. An international working environment with access to strong regional and global resources. High visibility and close collaboration with regional and global leadership stakeholders. **Quote job ref: JN-122026-7163456**",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500658612",
+   "title": "Director, NPI Materials Program Management",
+   "company": "Lenovo",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-10",
+   "salary": "None-None",
+   "jd": "We are Lenovo. We do what we say. We own what we do. We WOW our customers. Lenovo is a US$83 billion revenue global technology powerhouse, ranked #153 in the Fortune Global 500, and serving millions of customers every day in 180 markets. Focused on a bold vision to deliver Smarter Technology for All, Lenovo has built on its success as the world’s largest PC company with a full-stack portfolio of AI-enabled, AI-ready, and AI-optimized devices (PCs, workstations, smartphones, tablets), infrastructure (server, storage, edge, high performance computing and software defined infrastructure), software, solutions, and services. Lenovo’s continued investment in world-changing innovation is building a more equitable, trustworthy, and smarter future for everyone, everywhere. Lenovo is listed on the Hong Kong stock exchange under Lenovo Group Limited (HKSE: 992) (ADR: LNVGY). This transformation together with Lenovo’s world-changing innovation is building a more inclusive, trustworthy, and smarter future for everyone, everywhere. To find out more visit www.lenovo.com, and read about the latest news via our StoryHub. The Role As the Director, you will directly lead the New Product Introduction (NPI) Materials Program Managers and be accountable for materials readiness across a portfolio of cloud service provider platforms. You will set portfolio priorities, allocate team capacity, and oversee the materials Plan of Record from request for proposal through launch. You will partner with Development, Procurement, Supply Chain, NPI, and the CSP business unit to reduce supply risk, shorten readiness cycle time, and keep customer commitments on track. Key Responsibilities * Lead and develop the team. Set goals, assign platform ownership, balance workloads, and coach NPI Materials Program Managers. Hire and onboard team members, provide performance feedback, and support career development. * Set portfolio supply strategy. Review material assumptions and supplier maps during the request-for-proposal phase. Align Procurement and Development on long-lead and constrained components, early purchase recommendations, and second-source strategies that meet customer requirements for sourcing locations. * Govern materials readiness. Run regular portfolio reviews covering build demand, complete-set commitments, critical shortages, test infrastructure, and all-parts-in (API) dates. Reallocate resources when programs compete for supply, and work with Procurement and Supply Chain to resolve trade-offs and route risk buys through the appropriate approvals. * Lead senior escalations and customer reviews. Set standards for materials readiness reports and customer presentations. Support program managers as the day-to-day customer contacts, and lead escalations that require cross-program decisions, executive support, or changes to customer commitments. * Improve portfolio performance. Track API date attainment, materials readiness cycle time, and closure of critical shortages. Assign owners and due dates for corrective actions and use recurring issues to improve planning and launch readiness. **Required Qualifications** * 10+ years of experience in supply chain, materials planning, procurement, or hardware program management, including responsibility for materials readiness across multiple NPI programs. * Experience directly managing and developing program managers or supply chain professionals, including setting goals, allocating work, and managing performance. * Experience managing long-lead components, critical shortages, and material purchase risks, with a working knowledge of printed circuit board assembly (PCBA). * Experience leading cross-functional decisions and communicating supply risks, options, and recovery plans to customers and senior leaders. * Bachelor’s degree in supply chain, engineering, or a related field. **Preferred Qualifications** * Experience with cloud infrastructure or server hardware launches and with original design manufacturers (ODMs). * Project Management Professional (PMP) certification. *We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, religion, sexual orientation, gender identity, national origin, status as a veteran, and basis of disability or any federal, state, or local protected class.*",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498356116",
+   "title": "Global Sourcing and Supply Manager",
+   "company": "Apple",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-10",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "digital transformation",
-    "AI implementation"
+    "strategy and operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499373473",
-   "title": "Software Engineer",
-   "company": "Qualcomm",
-   "location": "Hsinchu City, Taiwan, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4499376952",
+   "title": "Sales Operation Manager",
+   "company": "Astera Labs",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-09",
    "salary": "None-None",
-   "jd": "****Company:**** Qualcomm Semiconductor Limited ****Job Area:**** Engineering Group, Engineering Group > Software Engineering ****General Summary:**** Qualcomm's CHS Program Management and Enablement team is building a next-generation multi-agent AI platform that transforms how chipset hardware programs are managed. The platform deploys autonomous AI agents that ingest large-scale structured engineering data, reason over cross-domain artifact relationships, detect conflicts and risks in real time, and take action through integrated enterprise tooling all without human prompting. This platform combines agentic AI orchestration, retrieval-augmented generation, real-time knowledge graph construction, and model context protocol (MCP) tooling into a production system that operates continuously across active engineering programs. We are looking for a Software Engineer to continue building the full-stack design and implementation of this platform from ingestion pipelines and multi-agent orchestration through RAG infrastructure and real-time frontend surfaces. ****Responsibilities**** * Design and build autonomous AI agents using the internal LLM API with structured tool use: define tool schemas, manage multi-turn agent reasoning loops, implement prompt caching for large knowledge bases, and handle the failure modes unique to LLM-based systems operating on real engineering data * Architect and implement multi-agent communication protocols: inter-agent request-response, event broadcast, and orchestrator-mediated coordination between specialist agents operating on different data domains * Design and build RAG pipelines for large-scale structured engineering datasets: artifact ingestion, entity and relationship extraction and retrieval-augmented synthesis across multi-source knowledge bases of structured and unstructured data * Build and maintain a typed knowledge graph layer: define node and edge schemas representing entities and their relationships, implement traversal-based conflict and anomaly detection, and maintain temporal metadata so graph state is queryable at any point in time * Develop the MCP (Model Context Protocol) integration layer: connect agents to enterprise tools (SharePoint, Outlook, Jira, GitHub, Teams) via MCP servers; design tool manifests, manage authentication boundaries, and ensure robust error handling within agent tool call chains * Build and maintain production-grade TypeScript services: Express APIs, SQLite schema management, MongoDB aggregation pipelines, background scheduler jobs for continuous ingestion, and Docker-based multi-service environments * Apply software engineering best practices across the platform: write maintainable, well-tested code (unit, integration and end-to-end tests), use Git-based version control and CI/CD pipelines for automated build, test and deployment to Linux environments and maintain clear technical documentation and runbooks for related tools * Implement the React + TypeScript frontend: real-time WebSocket-driven dashboards, interactive force-directed knowledge graph canvas with temporal replay, and event-push UI surfaces where agent-detected findings appear automatically without user configuration * Evaluate and benchmark agentic AI solutions using quantitative metrics; monitor production agent behavior and implement reliability improvements as real-world data reveals edge cases * Collaborate with cross-functional engineering teams to define artifact schemas, validate agent reasoning quality, and ensure findings are high-signal and low-noise * Stay current with advances in LLM APIs, agent frameworks, MCP tooling, and vector search infrastructure; drive adoption of improvements that increase platform capability or production reliability ****Minimum Qualifications**** * Bachelor's degree in Computer Science, Software Engineering, Electrical Engineering, or related field, and 2+ years of industry software engineering experience; or a Master's degree - Demonstrated experience building and operating production agentic AI systems: LLM API tool use, multi-turn orchestration, structured output extraction, and real-world failure mode handling * Hands-on experience with RAG pipeline design: chunking, embedding models, vector store integration, and retrieval evaluation * Experience designing multi-agent architectures where agents communicate and coordinate at runtime — beyond single-agent wrappers * Experience with graph data modeling: typed schemas, traversal-based queries, and relationship-driven anomaly detection * Experience with secure handling of sensitive data, access control and enterprise authentication ****Preferred Qualifications**** * Hands-on experience with the Anthropic Claude API: tool use schema design, prompt caching architecture, streaming responses, and multi-model version migration * Production experience with MCP (Model Context Protocol): building or consuming MCP servers, defining tool manifests, and integrating third-party MCP endpoints within an agentic system * Experience with Microsoft Graph API: SharePoint Online, Teams, Outlook, and MSAL authentication flows * Experience with SQLite and MongoDB aggregation pipelines in a Node.js service context * Experience building real-time event-driven frontends: WebSocket state management and high-frequency push data rendering in React * Familiarity with semiconductor engineering workflows, EDA toolchains, or chipset program management processes * Experience with background scheduler pipelines Node.js/TypeScript backend services, relational and document databases, scheduled ingestion jobs * Experience with Docker and multi-service development environments * Strong software engineering fundamentals: clean code and design principles, automated testing, code review, Git workflows and CI/CD pipelines in a team environment ****Minimum Qualifications:**** * Bachelor's degree in Engineering, Information Systems, Computer Science, or related field. **Applicants** : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here. Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. **To all Staffing and Recruiting Agencies** : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers.",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499093481",
+   "title": "[知名企業] Strategic Procurement & Commodity Management (管理職)",
+   "company": "Adecco",
+   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-09",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4484452680",
+   "title": "Senior Global Supply Manager",
+   "company": "Amazon Web Services (AWS)",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-09",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500110471",
+   "title": "CIM & AI application Sr Manager 【Hsinchu, Taichung, Changhua, Chiayi, Tainan or oversea】",
+   "company": "Siliconware Precision Industries Co., Ltd.",
+   "location": "Hsinchu Metropolitan Area",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
    "keywords": [
     "AI implementation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499315746",
-   "title": "Production Planning Director",
-   "company": "Vanguard International Semiconductor Corporation (VIS)",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-12-09",
+   "url": "https://www.linkedin.com/jobs/view/4500106859",
+   "title": "Senior AI Engineer",
+   "company": "MoBagel",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
    "salary": "None-None",
-   "jd": "**About Us** Vanguard International Semiconductor Corporation (VIS) is a leading specialty IC foundry service provider established in 1994 in Hsinchu Science Park, Taiwan. VIS is committed to delivering cost-competitive solutions, advanced process technologies, and high value-added services. Through continuous innovation and operational excellence, VIS supports global customers in achieving manufacturing success. **Job Description** * Lead wafer-fab production planning and scheduling. * Integrate cross-functional resources to optimize capacity utilization and ensure customer delivery commitments are met. * Develop optimal capacity allocation, product-mix planning, and supply-and-demand balancing based on business strategies, order requirements, and capacity changes. * Manage key performance indicators, including capacity utilization, work-in-process, cycle time, and inventory. * Drive corrective actions and operational improvements. * Conduct capacity, cost, and economic-efficiency analyses and provide recommendations to senior management. * Promote the digitalization and smart management of production planning to improve forecast accuracy and decision-making efficiency. * Manage the department’s organization, talent, budget, and resources. **Work Experience** * At least 15 years of experience in the semiconductor industry and at least 10 years of management experience. * Previous experience managing production planning, industrial engineering, or manufacturing operations at a wafer fab. * Experience in smart scheduling or digital transformation is highly preferred. **Preferred Skills** * Strong knowledge of wafer-manufacturing processes, capacity planning, production scheduling, product-mix planning, inventory management, and materials management. * Strong strategic planning, data analysis, economic evaluation, and cross-functional integration capabilities. * Familiarity with MES, APS, ERP, and SAP systems. * Mature leadership, logical decision-making, and senior-level communication skills. **Education** Bachelor’s degree or above in Industrial Engineering, Engineering Management, or a related discipline. A master’s degree is preferred. **Language** Excellent communication skills in English and Chinese.",
+   "jd": "nan",
    "keywords": [
-    "經營企劃"
+    "AI implementation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500697029",
-   "title": "Business Marketing Manager",
+   "url": "https://www.linkedin.com/jobs/view/4499790506",
+   "title": "流程自動化副理(內湖) - TWPP28328",
+   "company": "Compal",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501330920",
+   "title": "Sr. ML Infrastructure / Platform Engineer",
+   "company": "TrendAI",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "**Join Trend ‧ Join New Generation** **趨勢科技 - 全球雲端資安領航者 / 全亞洲最大軟體公司 / 企業版圖橫跨五大洲 / 趨勢全球研發基地在台灣** =============================================================== **About The Team** The **AI Infra Team** tracks the latest trends in AI development and infrastructure to empower our cybersecurity solutions. Our goal is to build and scale robust GPU hosting platforms and production LLM deployment pipelines that power company-wide AI applications. By leveraging advanced **inference engineering** techniques to optimize model latency and throughput, we provide high-performance, reliable LLM serving infrastructure that delivers tangible customer value. We are looking for an **AI Infrastructure Engineer** to join us in driving this mission forward. **About The Role** We are building a production-grade, GPU-accelerated LLM serving platform that powers multiple AI products at enterprise scale. You will be responsible for designing, building, and operating the infrastructure that serves large language models — from raw Kubernetes cluster management to multi-GPU inference optimization and autoscaling. **Required Qualifications** **Model Serving & Inference** * Operate multi-model LLM serving infrastructure * Tune autoscaling policies to balance GPU cost and latency SLAs **Kubernetes & GPU Infrastructure** * Operate production K8s clusters with NVIDIA GPU nodes * Handle GPU node lifecycle: NVIDIA driver setup **Infrastructure as Code** * Write and maintain Terraform/Terragrunt modules for AWS/GCP cloud * Package platform components and model deployments as Helm charts * Manage multi-environment configurations **Observability & Performance** * Maintain monitoring stack: Prometheus, Grafana, * Build dashboards for GPU utilization, KV cache occupancy, TTFT/ITL latency, and cost per token * Set up alerting for SLA violations and OOM events **Bonus Skills** These are not required, but candidates with these skills will stand out. * LoRA / PEFT fine-tuning workflows * MLflow for experiment tracking, model registry, and automated adapter deployment * Experience building LoRA adapter CI/CD pipelines (training → registry → serving) * Experience with alternative inference frameworks such as SGLang or NVIDIA NIM, including deep Parameter Tuning for Continuous Batching, KV Cache management, and Speculative Decoding. =============================================================== *連結智慧 守護世界 --- Connected Intelligence for Securing a Connected World*",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500674955",
+   "title": "|SC&S| ETAP Solution Application Engineer (Pre-sales)",
    "company": "Schneider Electric",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-10",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "策略規劃"
+    "AI implementation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500817141",
-   "title": "PM (Manager to Director Level) - Edge AI & Industrial Server (林口園區)",
-   "company": "Advantech",
-   "location": "Linkou District, New Taipei City, Taiwan",
-   "datePosted": "2026-12-10",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499350044",
-   "title": "Software Engineering Manager, Cloud AI/ML Infrastructure",
-   "company": "Google",
+   "url": "https://www.linkedin.com/jobs/view/4499155204",
+   "title": "Strategic Partnership and Business Development Manager",
+   "company": "Thermo Fisher Scientific",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-09",
+   "datePosted": "2026-12-11",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI導入"
+    "策略規劃"
    ]
   }
  ]
