@@ -1,6 +1,6 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-11T15:38:47Z",
+ "scanned_at": "2026-12-12T15:04:41Z",
  "group_stats": {
   "linkedin:business operations": 0,
   "indeed:business operations": 1,
@@ -9,185 +9,44 @@
   "linkedin:strategy and operations": 25,
   "indeed:strategy and operations": 2,
   "linkedin:digital transformation": 0,
-  "indeed:digital transformation": 10,
-  "linkedin:AI implementation": 20,
-  "indeed:AI implementation": 12,
-  "linkedin:經營企劃": 10,
+  "indeed:digital transformation": 4,
+  "linkedin:AI implementation": 0,
+  "indeed:AI implementation": 6,
+  "linkedin:經營企劃": 20,
   "indeed:經營企劃": 5,
   "linkedin:策略規劃": 10,
-  "indeed:策略規劃": 4,
-  "linkedin:AI導入": 10,
-  "indeed:AI導入": 0
+  "indeed:策略規劃": 6,
+  "linkedin:AI導入": 0,
+  "indeed:AI導入": 1
  },
- "total_listed": 55,
- "new_count": 13,
+ "total_listed": 33,
+ "new_count": 2,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500118583",
-   "title": "Head of Global Procure-to-Pay",
-   "company": "TrendAI",
+   "url": "https://www.linkedin.com/jobs/view/4499538211",
+   "title": "LOC S&OP Lead",
+   "company": "Takeda",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-11",
+   "datePosted": "2026-12-12",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations"
+    "strategy and operations",
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501309390",
-   "title": "General Manager - Building Automation",
+   "url": "https://www.linkedin.com/jobs/view/4501384413",
+   "title": "Director, Digital Platform",
    "company": "Michael Page",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-11",
    "salary": "None-None",
-   "jd": "* Lead and shape the Smart Building business in Taiwan. * Gain exposure to advanced digital and sustainable building solutions. **About Our Client** A leading multinational technology company specializing in integrated building technologies, smart infrastructure solutions. With an established presence in Taiwan and strong global resources, the company helps customers improve building efficiency, sustainability, connectivity, and operational performance through advanced digital technologies. **Job Description** Lead the overall Smart Building business in Taiwan, with full responsibility for business strategy, commercial performance, and operational excellence. Develop and execute business strategies to achieve sustainable revenue growth, profitability, and market share expansion. Lead, develop, and motivate a cross-functional organization covering sales, business development, technical solutions, project execution, and services. Identify and develop new business opportunities across commercial buildings, industrial facilities, healthcare, data centers, and other infrastructure-related segments. Build and maintain strategic relationships with key customers, property developers, consultants, system integrators, channel partners, and other ecosystem stakeholders. Drive the market adoption of innovative building technologies, digital solutions, energy management systems, and sustainability initiatives. Collaborate closely with regional and global stakeholders to align the Taiwan business strategy with broader corporate objectives. Foster a high-performance culture focused on customer satisfaction, employee development, operational quality, and business results. **The Successful Applicant** Previous P&L ownership or business unit management experience. Experience in digital transformation, enterprise IT solutions, IoT, AI, cloud-based platforms, or software-driven business models. Knowledge of energy management, HVAC controls, smart infrastructure, and sustainability solutions. Experience driving digitalization or transitioning a traditional hardware-focused business toward integrated solutions, software, or service-based business models. Experience working within a multinational organization and navigating a regional or global matrix structure. Bachelor's degree in Engineering, Business Administration, or a related discipline; an MBA would be an advantage. **What's On Offer** A senior business leadership position with significant ownership and influence over the Taiwan market. The opportunity to define the growth strategy and future direction of an established Smart Building business. Broad leadership exposure across strategy, P&L, sales, business development, technical solutions, project execution, and services. The chance to lead the transformation from traditional building automation products toward integrated, digital, and service-driven solutions. Exposure to advanced building technologies, IoT, digital transformation, energy management, and sustainable infrastructure. An international working environment with access to strong regional and global resources. High visibility and close collaboration with regional and global leadership stakeholders. **Quote job ref: JN-122026-7163456**",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500658612",
-   "title": "Director, NPI Materials Program Management",
-   "company": "Lenovo",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-10",
-   "salary": "None-None",
-   "jd": "We are Lenovo. We do what we say. We own what we do. We WOW our customers. Lenovo is a US$83 billion revenue global technology powerhouse, ranked #153 in the Fortune Global 500, and serving millions of customers every day in 180 markets. Focused on a bold vision to deliver Smarter Technology for All, Lenovo has built on its success as the world’s largest PC company with a full-stack portfolio of AI-enabled, AI-ready, and AI-optimized devices (PCs, workstations, smartphones, tablets), infrastructure (server, storage, edge, high performance computing and software defined infrastructure), software, solutions, and services. Lenovo’s continued investment in world-changing innovation is building a more equitable, trustworthy, and smarter future for everyone, everywhere. Lenovo is listed on the Hong Kong stock exchange under Lenovo Group Limited (HKSE: 992) (ADR: LNVGY). This transformation together with Lenovo’s world-changing innovation is building a more inclusive, trustworthy, and smarter future for everyone, everywhere. To find out more visit www.lenovo.com, and read about the latest news via our StoryHub. The Role As the Director, you will directly lead the New Product Introduction (NPI) Materials Program Managers and be accountable for materials readiness across a portfolio of cloud service provider platforms. You will set portfolio priorities, allocate team capacity, and oversee the materials Plan of Record from request for proposal through launch. You will partner with Development, Procurement, Supply Chain, NPI, and the CSP business unit to reduce supply risk, shorten readiness cycle time, and keep customer commitments on track. Key Responsibilities * Lead and develop the team. Set goals, assign platform ownership, balance workloads, and coach NPI Materials Program Managers. Hire and onboard team members, provide performance feedback, and support career development. * Set portfolio supply strategy. Review material assumptions and supplier maps during the request-for-proposal phase. Align Procurement and Development on long-lead and constrained components, early purchase recommendations, and second-source strategies that meet customer requirements for sourcing locations. * Govern materials readiness. Run regular portfolio reviews covering build demand, complete-set commitments, critical shortages, test infrastructure, and all-parts-in (API) dates. Reallocate resources when programs compete for supply, and work with Procurement and Supply Chain to resolve trade-offs and route risk buys through the appropriate approvals. * Lead senior escalations and customer reviews. Set standards for materials readiness reports and customer presentations. Support program managers as the day-to-day customer contacts, and lead escalations that require cross-program decisions, executive support, or changes to customer commitments. * Improve portfolio performance. Track API date attainment, materials readiness cycle time, and closure of critical shortages. Assign owners and due dates for corrective actions and use recurring issues to improve planning and launch readiness. **Required Qualifications** * 10+ years of experience in supply chain, materials planning, procurement, or hardware program management, including responsibility for materials readiness across multiple NPI programs. * Experience directly managing and developing program managers or supply chain professionals, including setting goals, allocating work, and managing performance. * Experience managing long-lead components, critical shortages, and material purchase risks, with a working knowledge of printed circuit board assembly (PCBA). * Experience leading cross-functional decisions and communicating supply risks, options, and recovery plans to customers and senior leaders. * Bachelor’s degree in supply chain, engineering, or a related field. **Preferred Qualifications** * Experience with cloud infrastructure or server hardware launches and with original design manufacturers (ODMs). * Project Management Professional (PMP) certification. *We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, religion, sexual orientation, gender identity, national origin, status as a veteran, and basis of disability or any federal, state, or local protected class.*",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4498356116",
-   "title": "Global Sourcing and Supply Manager",
-   "company": "Apple",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-10",
-   "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499376952",
-   "title": "Sales Operation Manager",
-   "company": "Astera Labs",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-09",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499093481",
-   "title": "[知名企業] Strategic Procurement & Commodity Management (管理職)",
-   "company": "Adecco",
-   "location": "Taoyuan District, Taoyuan City, Taiwan",
-   "datePosted": "2026-12-09",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4484452680",
-   "title": "Senior Global Supply Manager",
-   "company": "Amazon Web Services (AWS)",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-09",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500110471",
-   "title": "CIM & AI application Sr Manager 【Hsinchu, Taichung, Changhua, Chiayi, Tainan or oversea】",
-   "company": "Siliconware Precision Industries Co., Ltd.",
-   "location": "Hsinchu Metropolitan Area",
-   "datePosted": "2026-12-11",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500106859",
-   "title": "Senior AI Engineer",
-   "company": "MoBagel",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-11",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499790506",
-   "title": "流程自動化副理(內湖) - TWPP28328",
-   "company": "Compal",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-11",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501330920",
-   "title": "Sr. ML Infrastructure / Platform Engineer",
-   "company": "TrendAI",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-11",
-   "salary": "None-None",
-   "jd": "**Join Trend ‧ Join New Generation** **趨勢科技 - 全球雲端資安領航者 / 全亞洲最大軟體公司 / 企業版圖橫跨五大洲 / 趨勢全球研發基地在台灣** =============================================================== **About The Team** The **AI Infra Team** tracks the latest trends in AI development and infrastructure to empower our cybersecurity solutions. Our goal is to build and scale robust GPU hosting platforms and production LLM deployment pipelines that power company-wide AI applications. By leveraging advanced **inference engineering** techniques to optimize model latency and throughput, we provide high-performance, reliable LLM serving infrastructure that delivers tangible customer value. We are looking for an **AI Infrastructure Engineer** to join us in driving this mission forward. **About The Role** We are building a production-grade, GPU-accelerated LLM serving platform that powers multiple AI products at enterprise scale. You will be responsible for designing, building, and operating the infrastructure that serves large language models — from raw Kubernetes cluster management to multi-GPU inference optimization and autoscaling. **Required Qualifications** **Model Serving & Inference** * Operate multi-model LLM serving infrastructure * Tune autoscaling policies to balance GPU cost and latency SLAs **Kubernetes & GPU Infrastructure** * Operate production K8s clusters with NVIDIA GPU nodes * Handle GPU node lifecycle: NVIDIA driver setup **Infrastructure as Code** * Write and maintain Terraform/Terragrunt modules for AWS/GCP cloud * Package platform components and model deployments as Helm charts * Manage multi-environment configurations **Observability & Performance** * Maintain monitoring stack: Prometheus, Grafana, * Build dashboards for GPU utilization, KV cache occupancy, TTFT/ITL latency, and cost per token * Set up alerting for SLA violations and OOM events **Bonus Skills** These are not required, but candidates with these skills will stand out. * LoRA / PEFT fine-tuning workflows * MLflow for experiment tracking, model registry, and automated adapter deployment * Experience building LoRA adapter CI/CD pipelines (training → registry → serving) * Experience with alternative inference frameworks such as SGLang or NVIDIA NIM, including deep Parameter Tuning for Continuous Batching, KV Cache management, and Speculative Decoding. =============================================================== *連結智慧 守護世界 --- Connected Intelligence for Securing a Connected World*",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500674955",
-   "title": "|SC&S| ETAP Solution Application Engineer (Pre-sales)",
-   "company": "Schneider Electric",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-10",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499155204",
-   "title": "Strategic Partnership and Business Development Manager",
-   "company": "Thermo Fisher Scientific",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-11",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
+    "strategy and operations",
     "策略規劃"
    ]
   }
