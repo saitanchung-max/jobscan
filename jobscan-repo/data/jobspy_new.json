@@ -1,53 +1,234 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-12T15:04:41Z",
+ "scanned_at": "2026-12-13T13:49:43Z",
  "group_stats": {
-  "linkedin:business operations": 0,
-  "indeed:business operations": 1,
+  "linkedin:business operations": 25,
+  "indeed:business operations": 0,
   "linkedin:chief of staff": 0,
   "indeed:chief of staff": 0,
-  "linkedin:strategy and operations": 25,
-  "indeed:strategy and operations": 2,
-  "linkedin:digital transformation": 0,
-  "indeed:digital transformation": 4,
-  "linkedin:AI implementation": 0,
-  "indeed:AI implementation": 6,
-  "linkedin:經營企劃": 20,
-  "indeed:經營企劃": 5,
+  "linkedin:strategy and operations": 20,
+  "indeed:strategy and operations": 0,
+  "linkedin:digital transformation": 25,
+  "indeed:digital transformation": 2,
+  "linkedin:AI implementation": 20,
+  "indeed:AI implementation": 3,
+  "linkedin:經營企劃": 10,
+  "indeed:經營企劃": 0,
   "linkedin:策略規劃": 10,
-  "indeed:策略規劃": 6,
-  "linkedin:AI導入": 0,
+  "indeed:策略規劃": 2,
+  "linkedin:AI導入": 10,
   "indeed:AI導入": 1
  },
- "total_listed": 33,
- "new_count": 2,
+ "total_listed": 72,
+ "new_count": 16,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499538211",
-   "title": "LOC S&OP Lead",
-   "company": "Takeda",
+   "url": "https://www.linkedin.com/jobs/view/4477410508",
+   "title": "Assistant Vice President - Operations Manager - Global Credit Operations",
+   "company": "Bank of America",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-12",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations",
-    "經營企劃"
+    "business operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501384413",
-   "title": "Director, Digital Platform",
+   "url": "https://www.linkedin.com/jobs/view/4501326189",
+   "title": "Supply Chain Manager",
+   "company": "Verkada",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500107630",
+   "title": "Operations Associate,  COO Office",
+   "company": "UG Investment Advisers",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501346041",
+   "title": "Supply Chain Business Partner",
+   "company": "Adecco",
+   "location": "Hsinchu Metropolitan Area",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "A leading global provider of telecommunications and enterprise connectivity solutions, serving multinational organizations across Europe, Asia-Pacific, and other international markets. The company delivers a broad portfolio of services including network connectivity, cloud, security, and digital transformation solutions, supporting businesses in managing complex global operations. **Core Competencies, Knowledge And Experience (max 5)** * Business Partnering: Demonstrates robust understanding of business, identifies and prioritizes stakeholders, builds sustainable relationships to drive increased business performance and best value outcomes. * Commercial Context Awareness: Protects the company’s interests by developing commercial contexts based on thorough understanding of legal and ethical environments and manages contract related IPs and ensures minimal value leakage. * Demand Optimization: Analyses data and operates insight to question and influence local business requirements to optimize demand linked to local business strategy and budget. * Procurement Negotiation: Ability to support centrally led complex and high value negotiations as well as lead local tactical negotiations by applying creative models, leveraging various cost programmes and using various behavioural techniques to achieve best commercial outcome for the company. * Market Dynamics and Insight: Has a clear understanding of local industry trends, economics, financial and market dynamics, commercial models and demonstrates business foresight to contribute to global category strategy and/or evolve a value-chain for supplier solutions. **Must Have Technical / Professional Qualifications** * Excellent communications skills; English and Mandarin * Language skills required * Strong commercial background * Good contractual experience * Prior negotiation experience The Supply Chain Business Partner will be assigned to key regional internal stakeholder groups across the international business entities. This role will play a pivotal part in the supplier selection and commercial operation for customer solutions during the bid phase, and then provide lifecycle management of the Supplier portfolio across a selection of Customers as scoped through procurement, external spend, stakeholder engagement, SCM governance, SCM programme assurance, SCM benefits tracking, contract management and contractual compliance providing a single point of interface between OpCo SCM and the Enterprise account teams throughout the customer contract term. The role has overall responsibility for driving business requirements with the central Category function, driven within the procurement organization, delivering robust supplier contracts across either the inherited or sourced vendor base supporting the customer solution. In addition, the role will be responsible for building strong relationships across a number of internal functions. An ambassador of SCM creating credibility and driving commercial value throughout the Supply Chain, working closely with the line of business, Senior Supply Chain Business Partner and the procurement organization. **Key Accountabilities And Decision Ownership (max 5-7)** **Strategic influence on SCM:** * Interactions with key stakeholders across the line of business to build strong and credible relationships in order to maximize overall delivery. * Use BI tools (SAP, AVA, etc.) to identify opportunities with ability to leverage the global sourcing function or the procurement organization where applicable. * Exercises control by driving Demand Management excellence (questioning, challenging and influencing the future sourcing demand of the Group function and by leveraging global sourcing initiatives where relevant including the 3rd party model). * Requires good commercial awareness and knowledge of the industry in order to contribute to the savings and revenue generation objectives by monitoring contractual risks and ensuring minimal value leakage with key suppliers in line with Commercial Contract Management principles. * Good people management for an individual/team of professionals operating in a matrix organization. Drives team operating standards, sets direction and enables performance. * Addresses issues with impact beyond own team based on knowledge of related disciplines. * Role supports significant spending supporting international business revenues. **Key Performance Indicators (max 5)** * Operational performance - Supply BP * Commercial performance - Savings & CMS * Revenue Generation - Enablement",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499787741",
+   "title": "採購流程優化經理(內湖) - TWPP28529",
+   "company": "Compal",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "* 負責採購相關系統管理、需求分析及功能優化，提升採購作業效率。 * 日常營運與系統維護管理：負責 RFQ、Bidding、Price、Allocation 相關採購流程管控與異常即時處理 * 團隊管理：負責工作分派、進度追蹤及人員培育 * 跨部門系統需求整合與專案管理：負責系統需求規劃、追蹤時程、風險及交付成果 * 採購數據分析與管理：協助採購資料整合、數據品質改善 * 營運報表與 KPI：設計與維護採購營運報表／儀表板（成本、交期、資料正確率等），定期向主管報告 * 系統整合與開發：與採購、財務、資材、IT 等部門協作，負責需求訪談、規格撰寫、UAT 測試與上線後支援 * 流程優化與自動化：盤點重複性作業，運用 Excel／Power Query／Power BI 等工具標準化與自動化，並建立 SOP * 跨部門溝通協調：作為採購營運窗口，處理內外部資料需求與異常，必要時主導小型改善專案",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500138321",
+   "title": "Manufacturing Process Program Manager",
+   "company": "Oracle",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4476133975",
+   "title": "Client Service Delivery Manager",
+   "company": "HSBC",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-10",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500565296",
+   "title": "System Analyst, Digital",
+   "company": "AECOM",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-12",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501349112",
+   "title": "SAP Manager-Lead Global Transformation",
    "company": "Michael Page",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-11",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations",
-    "策略規劃"
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501344191",
+   "title": "Lead the Global SAP Revolution | SAP PM",
+   "company": "Michael Page",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501389723",
+   "title": "Head of Global Payments Solutions Technology (GPST), Taipei, Taiwan",
+   "company": "Bank of America",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501338856",
+   "title": "PROGRAM MANAGER V",
+   "company": "TE Connectivity",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. **Job Overview** DDN Customer Program Management (CPM) – ODM, Asia, leads customer program engagement with original design manufacturers (ODMs) supporting leading AI infrastructure and hyperscaler OEMs. The role strengthens the ODM experience with TE, protects customer commitments, and improves TE’s competitive position across the OEM–ODM ecosystem. As DDN expands ODM coverage in Asia, this program manager partners closely with ODM Sales, FAE, OEM CPMs, Customer Quality teams, Business Line (BL) program and project managers, Solutions Program Management (SPM), Engineering, and Operations. The role connects customer requirements and issues with accountable execution owners, ensuring early visibility, coordinated communication, and timely closure. The successful candidate is an experienced ODM-facing program leader who operates independently, navigates ambiguity, and exercises sound judgment in balancing customer urgency, commercial opportunities, execution risks, and internal priorities. Success requires more than organizing meetings or reporting status: the role must challenge assumptions, anticipate issues, influence decisions, and build customer confidence through demonstrable results. Executive-level communication in both Mandarin Chinese and English is essential. The candidate must be able to present complex issues, recommendations, tradeoffs, and difficult messages clearly and credibly to senior customer and TE leaders in both languages **Job Requirements** * ODM customer engagement: Develop trusted working relationships with ODM program, engineering, quality, sourcing, and operations stakeholders; understand their priorities, pain points, and decision processes. * OEM–ODM alignment: Partner with OEM CPMs, Sales, and FAE teams to reconcile VOC (Voice of Customer): OEM requirements, ODM build needs, milestones, customer-facing commitments, and communications across the customer ecosystem. * Customer issue ownership: Maintain clear visibility of ODM issues and commitments; ensure timely acknowledgment, designated execution owners, recovery actions, due dates, and verified closure. * Early risk sensing: Anticipate and surface issues involving samples, design changes, qualification, yield, supply, capacity, logistics, and ramp readiness before they disrupt customer schedules. * Execution partnership: Work with BL PgMs/PjMs, SPM (for cross-BL solutions), Engineering, Quality, and Operations to validate readiness evidence, challenge assumptions, and elevate unresolved gaps. BLs and Operations retain execution accountability. * Business judgment: Assess customer and commercial impact, competitive implications, urgency, and feasible internal tradeoffs; recommend actions and escalate decisions to authorized business leaders. * Executive engagement: Lead concise, fact-based customer and internal executive discussions, translating detailed execution signals into business exposure, options, recommendations, and clear asks. * Customer pulse and reporting: Maintain an accurate, decision-oriented view of ODM health, commitments, milestones, critical risks, and actions using shared program data rather than duplicative reports. * Cross-organizational influence: Resolve alignment gaps across Sales, OEM/ODM CPMs, BL teams, and Operations through constructive challenge, diplomacy, and persistent follow-through—without direct reporting authority. * Scalable operating model: Help establish repeatable ODM coverage practices, including engagement protocols, escalation paths, customer feedback loops, and lessons learned that can extend beyond the initial pilot. * Systemic improvement: Identify recurring ODM experience and execution gaps, quantify customer/business impact where possible, and mobilize appropriate functional and BL leaders to address root causes. * Agile execution: Adapt rapidly to changing customer requirements and priorities while maintaining clarity of ownership, evidence, decisions, and next actions. **Qualifications** **What your background should look like** * Required experience: 10+ years in customer-facing program management, technical/engineering program management, account program management, manufacturing programs, or a related field, including substantial direct engagement with ODM customers. * ODM ecosystem: Proven experience working with ODM stakeholders through product development, NPI, qualification, production ramp, supply/quality issues, and customer escalations; exposure to hyperscaler OEM–ODM relationships strongly preferred. * Languages: Fluent professional Mandarin Chinese and English, written and spoken, with demonstrated experience presenting to and influencing senior executives and customer leaders in both languages. * Independent leadership: Demonstrated ability to make sound prioritization recommendations, manage ambiguity, navigate conflicting stakeholder interests, and drive outcomes without close supervision. * Business and execution knowledge: Strong understanding of commercial considerations, customer commitments, product development, supply chain, manufacturing readiness, quality, and production ramp. * Industry experience: Experience in AI infrastructure, hyperscale computing, high-speed interconnect, electronics, semiconductor, hardware, or related high-tech environments preferred. * Tools and analytics: Comfortable using program/project management tools and dashboards (e.g., Microsoft Project, Jira, Smartsheet, Asana, Power BI, or equivalents) to manage risks, decisions, and customer-facing status. * Education: Bachelor’s degree in Engineering, Operations, Supply Chain, Business, or related discipline required; technical degree preferred. * Certifications: PMP, Agile, Scrum, Lean, Six Sigma, or similar credentials are advantageous but not required.",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501317330",
+   "title": "M30120 自動化專案管理工程師",
+   "company": "WNC Corporation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "*We are a leading company in the wireless broadband communications industry looking for talented professionals with a winning attitude.* **Job Description** * 專案推動與管理： * C23 機種的DFA review。 * 負責跨部門自動化專案的方案制訂&推動。 * 管理專案成本，進度，確保工作計畫如期完成。 * 資源協調與進度報告： * 協調內外部資源，確保專案所需資源的有效配置。 * 定期向上級和相關部門報告專案進度。 * 需求分析與問題解決： * 確認需求者需要，確認可行性方案 * 針對專案變動、成本調整或資源追加等提出需求 * 會議召開與議題蒐集： * 定期召開專案會議，透過會議討論蒐集專案執行的相關議題、挑戰與可能的風險。 * 記錄會議內容，跟進會議決議事項。 * 自動化技術應用： * 應用自動化技術和工具，提升專案執行效益。 * 持續關注自動化技術的發展，並提出改進建議。 **Education** **Work Experience** **Language** **Skills** Application Deployment、 Application Deployment、 Application Design、 Application Development Languages、 Applications Architecture、 Application Settings、 Building Automation Systems、 Build Process、 Continuous Integrations、 Control System Designs、 Customer Needs Analysis、 Distributed Control System (DCS)、 Full Stack Development、 Functional Specifications、 High Availability Design、 Incident Management、 Information Technology Infrastructure Library (ITIL)、 Issue Tracking、 Job/Batch Scheduling、 Microservices Architecture、 Microsoft Power Automate/Flow、 Object-Oriented Programming (OOP)、 Performance Engineering、 Platform Agnostic、 Problem Management (還有 15 個)",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4485311004",
+   "title": "Spring Internship, Transformation Intern _Global Operations Organization",
+   "company": "Logitech",
+   "location": "Hsinchu City, Taiwan, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501560342",
+   "title": "Staff ML Engineer",
+   "company": "Axiado Corporation",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-12",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501340463",
+   "title": "Sr. AI Engineer",
+   "company": "TrendAI",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-11",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
    ]
   }
  ]
