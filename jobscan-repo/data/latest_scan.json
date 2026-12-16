@@ -1,8 +1,8 @@
 {
- "merged_at": "2026-12-15T19:52:07Z",
+ "merged_at": "2026-12-16T11:57:48Z",
  "per_source": {
   "cake_new.json": {
-   "scanned_at": "2026-12-15T19:48:03.042Z",
+   "scanned_at": "2026-12-16T11:54:33.300Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
@@ -89,40 +89,40 @@
    }
   },
   "104_new.json": {
-   "scanned_at": "2026-12-15T19:49:46Z",
+   "scanned_at": "2026-12-16T11:56:14Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
-    "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
     "經營企劃": "BLOCKED: HTTP 200, content-type=text/html",
     "營運管理": "BLOCKED: HTTP 200, content-type=text/html",
     "數位轉型": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "AI導入": "BLOCKED: HTTP 200, content-type=text/html",
-    "幕僚": "BLOCKED: HTTP 200, content-type=text/html",
-    "策略幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
-    "business operations": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8"
+    "幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "策略幕僚": "BLOCKED: HTTP 200, content-type=text/html",
+    "business operations": "BLOCKED: HTTP 200, content-type=text/html"
    }
   },
   "jobspy_new.json": {
-   "scanned_at": "2026-12-15T19:52:07Z",
-   "total_listed": 76,
-   "new_count": 26,
+   "scanned_at": "2026-12-16T11:57:48Z",
+   "total_listed": 57,
+   "new_count": 11,
    "group_stats": {
-    "linkedin:business operations": 25,
+    "linkedin:business operations": 0,
     "indeed:business operations": 0,
     "linkedin:chief of staff": 10,
     "indeed:chief of staff": 0,
     "linkedin:strategy and operations": 25,
     "indeed:strategy and operations": 0,
-    "linkedin:digital transformation": 0,
-    "indeed:digital transformation": 8,
-    "linkedin:AI implementation": 25,
-    "indeed:AI implementation": 10,
-    "linkedin:經營企劃": 10,
-    "indeed:經營企劃": 1,
-    "linkedin:策略規劃": 25,
-    "indeed:策略規劃": 4,
-    "linkedin:AI導入": 0,
+    "linkedin:digital transformation": 10,
+    "indeed:digital transformation": 10,
+    "linkedin:AI implementation": 10,
+    "indeed:AI implementation": 13,
+    "linkedin:經營企劃": 20,
+    "indeed:經營企劃": 0,
+    "linkedin:策略規劃": 0,
+    "indeed:策略規劃": 5,
+    "linkedin:AI導入": 20,
     "indeed:AI導入": 0
    }
   }
@@ -132,116 +132,18 @@
   "cake_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺",
   "104_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺"
  ],
- "new_count": 26,
+ "new_count": 11,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502647295",
-   "title": "Associate Manager/ Manager, Supply Operations & Insights",
-   "company": "Klook",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "**About Klook** We are a leading pan-regional experiences platform in Asia Pacific, purpose built to digitalize experiences and make them accessible to every traveler. Our mission is to build the digital infrastructure for the global experience economy — empowering merchants to share their passions and travelers to discover the heartbeat of each destination. We operate a mobile-first, curated platform featuring diverse experiences across global destinations. Do you share our belief in the wonders of travel? Global citizens ourselves, Klookers are not only curating memorable experiences for others but co-creating our world of joy within Klook. We work hard and play hard, upkeeping our high-performing culture as we are guided daily by our 6 core values: * Customer First * Push Boundaries * Critical Thinking * Build for Scale * Less is More * Win as One We never settle, and together, we believe in achieving greater heights and realizing endless possibilities ahead of us in the dynamic new era of travel. Care to be a part of this revolution? Join us! As the Vertical Planning & Supply Operations, you will be the operational backbone of our BD team. You will turn supply performance into clear, regular signals, keep campaign discipline tight, and keep merchant and ops issues moving to the right owners. Your work lets our BD team spend their time growing supply and partnerships instead of chasing data, trackers and fixes. **What You'll Do** * Campaign governance: Maintain the campaign guardrail SOP, keeping it current and easy for BD teams to follow. * Supply planning and operation flows: Plan supply scorecards and optimize operation flows around supply gaps, pricing and other key levers. * Data and request hygiene: Keep supply data and records clean, and make sure requests are completed and closed out. * Merchant and ops issue management: Keep track of merchant and ops issues, and log them in the standard format. * Product development queue: Organize and prioritize issues, and communicate status to BD teams and stakeholders. **What You'll Need To Succeed** * Experience: 3–4 years in operations, BD operations, strategy, account management or project management. Experience supporting a commercial or partnerships team is a plus. * Operational rigor: Strong attention to detail and process discipline. You can run recurring reporting cycles and maintain SOPs and trackers without things slipping. * Analytical skills: Comfortable working with data to spot exceptions, find root causes and recommend next steps. Strong Excel or Google Sheets skills. * Ownership and follow-through: You close the loop. You chase actions across teams, and you flag risks early. * Communication: Clear written and verbal communication, with fluency in English and Mandarin. You can work with BD, product and ops stakeholders at different levels. * Mindset: Detail-oriented, proactive and adaptable, with a can-do attitude. **It's Great If You Have** * Industry background: Experience in internet, e-commerce, technology or travel. * Technical savvy: Working knowledge of SQL and AI tools, or experience automating recurring reports. * Process mindset: Experience building or improving SOPs and trackers from scratch. * Company range: Experience in both startup and larger company environments. *Klook is proud to be an equal opportunity employer. We hire talented and passionate people of all backgrounds. We believe that a joyful workplace is an inclusive workplace, one where employees from all walks of life have an equal opportunity to thrive. We’re dedicated to creating a welcoming and supportive culture where everyone belongs.* *Klook does not accept unsolicited resumes from any temporary staffing agency, placement service or professional recruiter (“Agency”). Klook will not be responsible for, and will not pay, any fees, commissions or other payments related to such unsolicited resumes.* *An Agency must obtain advance written approval from Klook’s Talent Acquisition Team to submit resumes, and then only in conjunction with a valid fully-executed agreement for service and in response to a specific job opening for which the Agency has been requested to submit resumes for. Klook will not be responsible for, and will not pay, any fees, commissions or other payments to any Agency that does not have such agreement in place or does not comply with the foregoing.*",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501437579",
-   "title": "General Manager",
-   "company": "WEBA",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501854784",
+   "title": "Senior Program Management Specialist, Cross-Border Business",
+   "company": "Coupang",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-16",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "business operations",
-    "chief of staff",
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502686214",
-   "title": "Operations Supervisor",
-   "company": "FedEx",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "On Road; Handling; Dispatch; Service Assurance; Network Control; Transport Scheduling; Customer Service; Contract Management/ Sourcing; Domestic Special Services; Commercial Airline Management; Spot Management; Lift; Hub Control Centre; Clearance & Brokerage Operations; Clearance Admin Inbound/ Outbound; Export Controls; Customer Services; Dangerous Goods; Cross-border Linehaul; Vendor Management; Admin & Support; Weight & Balance (Ramp Operations); Domestic Hub Operations; Linehaul Operations; Road Linehaul (Transport Scheduling, Fleet Management); Quality Management; Vehicle & Equipment Maintenance; Spot Management **Job Profile Summary** Responsible for leading and developing an effective team, overseeing vendor performance, and optimizing daily operations. This role also requires collaboration with internal and external stakeholders, strategic alignment with management, and provision of guidance and support to the team to ensure team effectiveness. **Job Description** * Manages and oversees the work of vendors, fostering collaboration and ensuring team's adherence to agreements and deadlines * Provides guidance, support and development opportunities to the team to optimize individual and team effectiveness * Supervises daily operations, resolving issues and identifying opportunities for improvement * Collaborates with internal management to align operational goals and address strategic priorities * Maintains open and clear communication with internal and external stakeholders, addressing cocerns and fostering positive relationships * Generates operational reports and presents findings to management, articulating successes and areas of opportunity * Performs other duties as assigned **Requirements** Minimum Education Certificate or Bachelor degree in Logistics, Supply Change Management, Business Management or similar highly desired. **Minimum Experience** At least four (4) years of relevant work experience **Knowledge, Skills And Abilities** * Strong leadership and problem-solving skills * Proven expertise in planning & organizing, with a strong accuracy & attention to detail * Proficiency in computer applications, including MS Office and logistics software 我們的企業 FedEx 提供全球範圍內的電子商務、貨運代理、進出口服務。通過提供綜合國際海運和空運代理、地面運輸和派送、報關代理、貿易和報關諮詢服務，以及先進的電子商務和貿易便利化解決方案，我們幫助各種規模的客戶解決全球運輸貨物的複雜問題。 我們的哲學 員工 - 服務 - 利潤。我們在意我們的員工，所以員工能夠提供完美的服務給我們的顧客，由此顧客給予聯邦快遞足以成長的利潤。我們在同業中的成功源自於員工。透過員工 - 服務 - 利潤的哲學，我們擁有鼓勵員工創新的工作環境，以提供顧客盡所能最高質量的服務。 我們的文化 我們推崇創新、正直和承諾。我們有許多正式的政策、程序和方案來鼓勵我們的員工個人或團隊的最佳表現。 我們的使命 我們力求成為同業中，致力於提供頂尖服務和成為領導品牌的最佳企業。 歡迎您瀏覽我們的網站，希望您在FedEx 的求職經歷會有所收穫。我們期待您的消息!",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502703558",
-   "title": "Senior Supply Chain Manager - Taipei",
-   "company": "GMI Cloud",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "**About Gmi Cloud** GMI Cloud is a fast-growing, AI-native infrastructure company delivering high-performance GPU compute, inference services, and infrastructure for AI agents. Following 8x ARR growth, GMI Cloud continues to scale rapidly across the U.S. and APAC. As a Reference Platform NVIDIA Cloud Partner (NCP) and a validated leading NCP across both markets, we power production AI for leading AI-native companies including Fireworks AI, Cartesia, Reflection, and OpenRouter. From large-scale compute to optimized inference and agentic workloads, GMI Cloud gives AI teams the infrastructure they need to build, deploy, and scale on one unified cloud. One cloud for compute, inference, and agents. **About The Role** You will serve as a strategic supply chain leader, driving GMI Cloud's end-to-end global supply chain vision, organizational management, and operational execution for our AI datacenter buildout. This includes leading commodity management, material master planning, strategic sourcing, international logistics, inventory control, and executive-level vendor governance across our global site clusters in Thailand, Japan, Taiwan, and the US. This is a pivotal leadership role in a dynamic NCP environment. You will architect, scale, and manage a high-performing global team while driving strategic partner alignment with key ecosystem leaders. Success is measured by long-term capacity planning, operational resilience, vendor synergy, and delivering racked, powered GPU capacity on schedule. **What You'll Do** * Define and execute the global supply chain strategy, master material delivery roadmap, and risk management frameworks for GPU compute, networking, storage, and datacenter MEP infrastructure - including contracting services, labor costs, and materials - across Thailand, Japan, the US, and Taiwan. * Build, mentor, and manage multi-disciplinary global supply chain teams across sourcing, procurement, planning, and logistics. Establish organizational structure, strategic KPIs, performance cadences, and leadership development. * Spearhead executive-level relationship management and strategic alliances with key leadership at NVIDIA, tier-1 OEM/ODM partners (e.g. Inspur and key integration partners), contract manufacturers, and critical component vendors. Lead high-stakes commercial negotiations and master agreement executions. * Drive commodity strategy for GPU, CPU, memory, and networking - allocation management, dual-sourcing, cost roadmaps, and long-lead-time risk mitigation. * Run demand planning and S&OP against a fast-moving capacity roadmap. Translate cluster deployment plans into procurement and delivery schedules. * Direct international logistics, customs and trade compliance, and end-to-end material tracking across all site locations, proactively resolving bottlenecks to safeguard deployment schedules. * Establish inventory and asset control across sites - spares strategy, RMA and warranty flow, cycle counting, and accurate reporting to Finance. * Partner closely with Infrastructure, Datacenter Operations, Finance, and the US leadership team. Provide executive-level visibility on cost, risk, and delivery status. **WHAT WE'RE LOOKING FOR** * 6+ years in supply chain, procurement, or sourcing within server, datacenter, or IT hardware. * Track record at a tier-1 server OEM/ODM, hyperscaler, or large enterprise hardware organization, operating at senior leadership level. * Deep commodity knowledge in server systems - GPU/CPU, memory, storage, networking - including allocation-constrained environments. * Proven international logistics experience across Asia and the US, including import/export and customs compliance. * Strong commercial negotiation record with large-value, long-lead-time hardware programs. * Professional working proficiency in English for daily collaboration with our US leadership team and international suppliers, and fluent Mandarin. * Thrive in a fast-moving NCP scaling environment: highly hands-on, detail-oriented, adaptable to shifting driver and hardware requirements, and decisive under incomplete information. **NICE TO HAVE** * Direct experience with NVIDIA Cloud Partner (NCP) GPU cloud delivery, HGX and NVL72-class systems, and BOM optimization across GPU and networking. * Proven collaboration with OEM/ODM ecosystems (e.g. Inspur) for full end-to-end system and rack integration delivery. * Datacenter buildout exposure: MEP materials and contracting services including labor costs, rack integration, and on-site deployment logistics. * Experience standing up a supply chain function or ERP/planning system from scratch. * Prior work with cloud, AI infrastructure, or colocation providers. **WHY THIS ROLE** * Direct ownership of the supply chain that determines how fast a fast-growing AI cloud can scale. * Early access to every new NVIDIA platform generation as a Reference Cloud Partner. * Leadership scope with a genuine team-building mandate, not a maintenance seat. * Multi-site international footprint from day one: Taiwan, APAC, US.",
-   "keywords": [
-    "business operations",
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501466466",
-   "title": "Hardware Program Manager",
-   "company": "Wipro",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "**Job Description** Role Overview We are seeking an experienced and proactive Program Manager (PgM) to support the management, operations, and cross-functional execution of our engineering and technical operations teams. Reporting directly to the Client Program Lead, you will act as the operational backbone for the vendor team, driving operational excellence, resource management, stakeholder alignment, and project governance across multiple technical tracks. The ideal candidate combines robust team leadership, structured execution, and superior presentation skills to translate complex technical metrics into crisp, executive-ready narratives. Key Responsibilities * Team Leadership & Vendor Governance * Manage day-to-day operations and team health for on-site vendor engineers and technical contributors across specialized workstreams. * Facilitate resource allocation, onboarding/offboarding, performance tracking, and team motivation. * Establish clear escalation mechanisms and standard operating procedures (SOPs) to ensure consistent delivery quality. * Project Tracking & Execution Management * Define, track, and report project milestones, deliverables, and blockers using internal tracking tools (issue trackers, tracking sheets, and executive dashboards). * Partner closely with technical leads to identify delivery bottlenecks, mitigate operational risks, and streamline workflows. * Drive continuous process improvements, automation adoption, and operational efficiency initiatives. * Stakeholder Management & Executive Presentations * Serve as the primary bridge between the Wipro engineering workforce and client leadership. * Design, consolidate, and present executive-level project value summaries, quarterly business reviews (QBRs), and operational dashboards. * Articulate complex technical milestones, cost savings, and resource optimization metrics clearly to technical and non-technical stakeholders. **Qualifications** Required Qualifications: * Education & Experience: Bachelor’s degree in Engineering, Business Administration, Project Management, or equivalent practical experience, with 4+ years of program/project management experience in technology or engineering environments. * Team Management: Demonstrated track record of managing technical teams, vendor delivery units, or cross-functional groups (10+ engineers preferred). * Communication & Presentation: Outstanding verbal and written communication skills in both English and Mandarin. Proven ability to craft executive-ready slides and present with confidence to senior management. * Execution & Problem Solving: Strong organizational skills with proficiency in project tracking frameworks, risk management, and operational KPI tracking. **Preferred Qualifications** * Industry Domain: Prior experience in the semiconductor, chip design, hardware development, or IC validation ecosystem is strongly preferred, but not strictly mandatory. * Process Automation Awareness: Familiarity with software/hardware development lifecycles, or script-based workflow automation. * Client / Vendor Ecosystem: Experience working in large matrixed tech companies or global technology service providers (e.g., Wipro, client-onsite TVC models)",
-   "keywords": [
-    "business operations",
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502287283",
-   "title": "Senior Executive, UWOP Dept.",
-   "company": "Chubb",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "**Job Description** The IPL Senior Executive is a key operational role within the COG function, responsible for end-to-end management of policy retention, commission and incentive processing, collections, renewal administration, and Xiaomi extended warranty operations. The incumbent will also serve as the operational lead for new business project administration, including the Mico project and other emerging OPC initiatives.",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502680769",
-   "title": "Engineer I/II",
-   "company": "FedEx",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "business operations",
-    "strategy and operations",
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501249911",
-   "title": "Business Operations Senior Consultant",
-   "company": "Dell Technologies",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-14",
-   "salary": "None-None",
-   "jd": "**Senior Consultant, Business Operations** We're proud to be in the solutions business at Dell Technologies. And our business solutions are built on deep analysis and insight. Our Business Operations team within Business Support develops solutions to current and future challenges. We support activities ranging from marketing and manufacturing to maintenance and more. We define scope and objectives based on a thorough understanding of end users, business needs, and processes. From analyzing, evaluating, and documenting requirements through to specifying solutions, we strive to improve processes and maximize potential. **What you'll achieve:** As a Senior Consultant, you will provide expert guidance on operating models, process design, and performance measurements. You will build frameworks, playbooks, and recommendations that scale best practices. You will partner with leaders to solve complex operational challenges. Senior leadership role accountable for driving global AI business strategy and operational execution across ODM partnerships, ensuring alignment between corporate AI objectives, product delivery, and manufacturing operations worldwide. Join us to do the best work of your career and make a profound social impact as a **Senior Consultant** on our **Business Operations** team **Responsibilities** You will: * Advise on process redesign and operating model improvements * Develop playbooks, SOPs, and toolkits to enable consistency * Analyze operational data; synthesize insights for leadership decisions * Partner on strategic pilots and optimizations with cross-functional teams **Qualifications** Take the first step towards your dream career Every Dell Technologies team member brings something unique to the table. Here's what we are looking for with this role: Essential Requirements * 15+ years in operations, consulting, or continuous improvement roles * Strong analytical, strategic, and storytelling skills * Experience influencing cross-functional teams and senior stakeholders * Ability to translate data into clear recommendations and roadmaps * Confidence presenting to executive audiences Desirable Requirements * Bachelor's degree in Business, Operations, Engineering, or related field; advanced degree preferred * Certifications in Lean/Six Sigma or program management **About Us** **Who We Are** We believe that each of us has the power to make an impact. That's why we put our team members at the center of everything we do. If you're looking for an opportunity to grow your career with some of the best minds and most advanced tech in the industry, we're looking for you. Dell Technologies is a unique family of businesses that helps individuals and organizations transform how they work, live and play. Join us to build a future that works for everyone because Progress Takes All of Us. Dell Technologies is committed to the principle of equal employment opportunity for all employees and to providing employees with a work environment free of discrimination and harassment. **Read the full Equal Employment Opportunity Policy** . Visit our **Culture Code** page to learn more about how we work and lead.",
-   "keywords": [
-    "business operations",
     "chief of staff",
     "strategy and operations",
     "經營企劃"
@@ -249,244 +151,135 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502228339",
-   "title": "Commercial Business Process Manager",
-   "company": "ASM",
+   "url": "https://www.linkedin.com/jobs/view/4501857990",
+   "title": "行銷策略總監／副總監 Marketing Strategy Director / Associate Director",
+   "company": "VMFive",
+   "location": "Songshan District, Taipei City, Taiwan",
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
+   "jd": "【職務介紹】 在快速變化的數位廣告市場中，VMFIVE 結合媒體、數據、技術與創意，致力於發展更貼近品牌需求、具有市場競爭力的廣告產品與解決方案。 我們正在尋找一位兼具廣告產業經驗、商業思維及產品行銷能力的 Hands-on 主管，帶領行銷策略團隊，主導廣告產品的市場定位、商業化及發展策略，透過行銷企劃與銷售賦能，提升產品競爭力並推動業務成長。 這是一個結合商業策略、產品經營與團隊領導的職務。你將有機會深入參與廣告產品從市場洞察、商業化到銷售推廣的過程，不僅帶領團隊發揮專業價值，也能親自將策略與想法付諸實踐，看見自己的專業如何影響產品發展與商業成果。 【工作內容】 1. 市場洞察與商業策略 - 掌握數位廣告、媒體及 AdTech 產業趨勢，分析市場需求、競爭環境與潛在商業機會。 - 深入理解品牌與代理商的行銷需求、預算配置及媒體採購邏輯，制定產品與行銷策略。 2. 產品行銷與商業化（Product Marketing & GTM） - 負責廣告產品的市場定位、價值主張、產品包裝、產品組合及定價策略規劃。 - 分析產品銷售表現、採用情況及客戶回饋，提出產品優化與組合調整建議。 - 評估新產品的市場需求、商業可行性及獲利潛力，整合資源推動產品導入。 - 制定並執行 Go-to-Market Strategy，推動產品上市、銷售推廣及市場成效追蹤。 3. 行銷企劃與策略提案（Marketing Planning） - 帶領團隊發展媒體策略、整合行銷提案及客製化廣告解決方案。 - 掌握重要客戶提案與策略性案件，提供策略指導及專業品質把關。 - 推動產業行銷方案、Agency Roadshow 及市場推廣活動，拓展產品應用與商業機會。 4. 銷售賦能（Sales Enablement） - 開發及優化產品銷售工具（Sales Kit）、標準產品方案，並規劃產品教育訓練。 - 與業務團隊緊密合作，掌握銷售挑戰，提供產品應用與策略支援，提升銷售成效。 5. 團隊管理與人才發展 - 制定部門目標及績效衡量機制，管理工作優先順序、資源配置與交付品質。 - 優化工作流程及跨部門協作機制，提升團隊運作效率。 - 培育團隊成員的市場洞察、策略思考、數據分析及獨立作業能力。 【必要條件】 - 有數位廣告、媒體代理商、媒體平台或 AdTech 相關產業經驗，且至少 3 年團隊管理經驗。 - 熟悉 Programmatic Advertising 生態，理解 PMP、DSP、SSP 等廣告交易模式及商業運作邏輯。 - 曾實際執行產品行銷或廣告解決方案的商業化工作，能獨立完成市場研究、商業分析及產品行銷規劃。 - 擅長媒體策略與整合行銷企劃，能針對不同品牌及產業需求提供專業的策略建議。 - 對市場與數據具有敏銳度，善於從銷售表現及客戶回饋中辨識問題與成長機會。 - 擅長溝通簡報、跨部門協作及團隊領導，能有效整合資源並推動專案。 【加分條件】 - 擁有媒體代理商與媒體平台或 AdTech 公司等跨領域產業歷練。 - 有廣告產品組合經營、商業模式設計或定價策略規劃經驗。 - 曾成功推動新產品從 0 到 1 的市場驗證、上市及商業化，或透過既有產品優化帶動銷售成長。 - 曾主導大型品牌年度提案、Agency Roadshow 或代理商教育訓練。 - 熟悉 AI、數據應用及新興廣告技術，並有實際商業應用經驗。 【上班 7 小時，工作講效率】 我們重視工作成果，也給大家自主安排工作的空間。有新點子，找同事聊聊。碰到卡關，就一起想辦法。公司不鼓勵加班，部分部門開放居家辦公。 【假有得休，年終有保障】 - 優於勞基法的休假制度｜特休之外，還有公司福利假。 - 每年 6 天全薪病假｜到職當天起適用，身體不舒服就好好休息。 - 保障 1 個月年終獎金｜另有績效獎金，視公司年度營運成果發放。 - 到職即享團體保險｜另有員工健康檢查補助，依公司規章辦理。 【開工有紅包，下午有咖啡】 開工領紅包，端午、中秋和生日有禮金。 工作告一段落，就來倒杯咖啡、拿點零食。辦公室的零食補給區隨時可以來逛逛。 平常會揪部門聚餐，偶爾也辦 Team Building，年底再一起吃尾牙。 【從六福村玩到濟州島】 員工旅遊視各年度規劃安排。有時在台灣走走，有時一起飛出國。 這些地方，我們都一起去過： 台灣｜台中、清境、六福村、花蓮、台東 海外｜泰國、日本、韓國",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503063848",
+   "title": "Business Operations Associate",
+   "company": "Arrow Electronics",
+   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503010485",
+   "title": "CS - Ops (nPGP) Project Lead - Hsinchu",
+   "company": "ASML",
    "location": "Hsinchu Metropolitan Area",
-   "datePosted": "2026-12-14",
+   "datePosted": "2026-12-16",
    "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "business operations",
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502656163",
-   "title": "Associate Manager/Manager, Vertical Planning and Operations",
-   "company": "Klook",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "**About Klook** We are a leading pan-regional experiences platform in Asia Pacific, purpose built to digitalize experiences and make them accessible to every traveler. Our mission is to build the digital infrastructure for the global experience economy — empowering merchants to share their passions and travelers to discover the heartbeat of each destination. We operate a mobile-first, curated platform featuring diverse experiences across global destinations. Do you share our belief in the wonders of travel? Global citizens ourselves, Klookers are not only curating memorable experiences for others but co-creating our world of joy within Klook. We work hard and play hard, upkeeping our high-performing culture as we are guided daily by our 6 core values: * Customer First * Push Boundaries * Critical Thinking * Build for Scale * Less is More * Win as One We never settle, and together, we believe in achieving greater heights and realizing endless possibilities ahead of us in the dynamic new era of travel. Care to be a part of this revolution? Join us! **What you’ll do?** * Lead & drive commercial and service level performance for travel product verticals globally, ranging from, attractions, tours & activities to mobility vertical. * Strategy: Shape the business model and roadmaps for the vertical, from supply to demand to business strategy and technology innovation. Work with regional teams to develop go-to-market strategies for new product verticals. * Program Management: Lead initiatives and work with cross functional teams globally to drive vertical performance at scale, such as customer satisfaction, traffic channels, supply coverage, inventory availability, pricing, profitability, costs, content, booking experience etc * Product & Technology: work with our product & technology teams to improve exposure, usability and conversion rate of booking processes on Klook’s mobile app, website, and other distribution channels * Data Analysis: build metrics and implement mechanisms to monitor and analyze commercial and operational performance **What you’ll need?** * 5 years of experience in OTA, ecommerce, tech startup, strategy consulting, business analytics, category or brand management, and product management * Experience in travel products such as Attractions & Shows, Tours & Activities or in-destination Transportation (eg. railway, bus, ferry) is a plus * Track record of successfully driving cross departmental projects is preferred * Fluent in both English and Chinese. Proficiency in additional languages is a plus. * A start-up attitude – highly collaborative with an entrepreneurial, roll-up-your sleeves attitude that’s not afraid to work independently when required * Globally-minded and comfortable working with people from different cultural background and in different time zones * Effective communicator with excellent interpersonal skills and an ability to build strong relationships across all levels and effectively adapt to varied situations * Leader with the ability to work across a matrix environment in a fast paced environment and constantly evolving environment * Analytical with a strong bias for data-based decisions, able to distill insights with data from multiple sources * Exhibits sound business judgment, a proven track record of taking ownership, and delivering results **What you’ll get?** * An awesome team of international colleagues * A rare chance to build a global travel and leisure brand with a loooong runway of opportunities ahead * An environment that values and supports your growth * Ownership of projects with real impact * No boredom! Every day is a new exciting challenge *Klook is proud to be an equal opportunity employer. We hire talented and passionate people of all backgrounds. We believe that a joyful workplace is an inclusive workplace, one where employees from all walks of life have an equal opportunity to thrive. We’re dedicated to creating a welcoming and supportive culture where everyone belongs.* *Klook does not accept unsolicited resumes from any temporary staffing agency, placement service or professional recruiter (“Agency”). Klook will not be responsible for, and will not pay, any fees, commissions or other payments related to such unsolicited resumes.* *An Agency must obtain advance written approval from Klook’s Talent Acquisition Team to submit resumes, and then only in conjunction with a valid fully-executed agreement for service and in response to a specific job opening for which the Agency has been requested to submit resumes for. Klook will not be responsible for, and will not pay, any fees, commissions or other payments to any Agency that does not have such agreement in place or does not comply with the foregoing.*",
-   "keywords": [
-    "chief of staff",
-    "strategy and operations",
-    "經營企劃",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500382621",
-   "title": "DIRECTOR, PLATFORM & ECOSYSTEM",
-   "company": "Edenred",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "chief of staff",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501806285",
-   "title": "Memory Sourcing Strategy Manager",
-   "company": "Qualcomm",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "****Company:**** Qualcomm Semiconductor Limited ****Job Area:**** Operations Group, Operations Group > Procurement ****General Summary:**** Qualcomm is seeking an experienced and strategic leader to own the end‑to‑end Memory Sourcing Strategy and Market Intelligence Program across DRAM and NAND. This role combines deep market analysis with strategic procurement leadership, enabling Qualcomm to secure competitive, reliable, and long‑term memory supply across all major business segments (Mobile, Automotive, Compute, IoT, XR, Infrastructure). This person will serve as Qualcomm’s internal expert on the memory ecosystem— driving intelligence, sourcing strategy, supplier engagement, contract negotiations, and continuous improvements in memory procurement processes. *This role requires full-time onsite work in Taiwan.* ****Key Responsibilities**** Market Insights & Analytics * Lead comprehensive DRAM & NAND market intelligence: supply/demand modeling, pricing trends, cost structures, capacity expansions, and technology roadmaps. * Track competitive landscape across global suppliers. * Develop forecast scenarios for executive decision‑making on pricing, supply risk, and technology transitions. * Produce regular dashboards, insights reports, and executive presentations. Memory Sourcing Strategy & Supplier Management * Define and drive Qualcomm’s global memory sourcing strategy, aligned with product roadmaps and business priorities. * Develop multi‑year strategies covering technology roadmaps, supplier positioning, commercial structures, and long‑term supply risk mitigation. * Partner with Engineering and Product Management to align sourcing choices with platform requirements across multiple business lines. * Lead supplier segmentation and strategic supplier relationship management for memory suppliers. Contract Negotiation & Commercial Leadership * Lead commercial negotiations with DRAM and NAND suppliers to secure competitive pricing, supply continuity, and strategic value. * Structure long‑term agreements including pricing frameworks, volume commitments, supply assurance, liability terms, and risk‑sharing mechanisms. * Collaborate with Legal and Finance to ensure compliant, optimized, and risk‑balanced contract execution. * Support quarterly business reviews with suppliers and executive‑level negotiations. Process Improvement & Procurement Operations * Identify and implement procurement process improvements for memory sourcing, including data flows, negotiation frameworks, governance, and supplier management processes. * Improve cross‑functional workflows between Procurement, Engineering, Planning, and Product teams. * Develop procurement tools, templates, and analytics frameworks to enhance decision‑making efficiency and accuracy. * Increase automation and data‑driven insights within the memory sourcing lifecycle. Cross‑functional Leadership * Serve as Qualcomm’s in‑house subject‑matter expert for all DRAM & NAND trends, pricing, and strategic procurement matters. * Partner closely with Engineering, Product Planning, Finance, Legal, Operations, and Executive leadership. * Provide proactive insights to support NPI readiness, cost planning, and margin improvement initiatives. ****Minimum Qualifications**** * Bachelor’s or Master’s degree in Engineering, Supply Chain, Economics, Business, or related field. * 8–12+ years of experience in semiconductor memory sourcing, memory market intelligence, or supplier management. * Deep understanding of DRAM & NAND technologies, cost structures, and supplier ecosystem. * Demonstrated experience with commercial negotiations and long‑term supplier agreements. * Strong analytical skills (forecasting, modeling, competitive analysis). * Excellent executive‑level communication and presentation skills. ****Preferred Qualifications**** * Experience at a top memory supplier, OEM, or leading semiconductor company. * Expertise in multi‑year sourcing strategy development. * Strong financial acumen and comfort with complex commercial models. * Proficiency in analytics and visualization tools (Excel, Power BI, Tableau). * Experience improving procurement systems, processes, or tools. **Success Metrics** * Development and execution of a multi‑year memory sourcing strategy. * Improved cost competitiveness through negotiation outcomes and commercial frameworks. * Improved forecast accuracy for DRAM & NAND pricing and supply conditions. * Reduced supply chain risk and increased supplier diversification strategies. * Measurable improvement in procurement processes and tools. * Increased visibility and adoption of memory intelligence across business groups. ****Minimum Qualifications:**** * Bachelor's degree in Business, Operations, or related field. * 6+ years of industry-specific experience in Procurement, Operations, or related work experience. * Completed advanced degrees in a relevant field may be substituted for up to two years (Master’s = one year, Doctorate = two years) of work experience. **Applicants** : Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here. Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries). Qualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law. **To all Staffing and Recruiting Agencies** : Our Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications. If you would like more information about this role, please contact Qualcomm Careers.",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501462772",
-   "title": "[L'OREAL Taiwan] E-Commerce Lead",
-   "company": "L'Oréal",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "nan",
+   "jd": "**Context** Works partly in operations and partly on project management. Manages mono-disciplinary stand-alone projects or leads sub projects. Coordinates the implementation of a defined, short-term change or project within set organizational procedures and standards. Projects typically involve continuous improvement of processes within own sector, which requires understanding of the process and the topic. Knows the industry standards for project management and is able to lead others on the project. Project timeline: 3-6 months. Resources: 1-2 FTE. Reporting line: manager level. Impact on small groups of employees. Analyses requirements with sponsor/customer or senior colleagues, designs the implementation proposal and evaluates feasibility. **Requirements** Has solid work experience, with several years of experience in specific Project Management roles and project delivery. Has good knowledge of competence or area managed and awareness of the business issues. **Responsibilities** Strategy and policy contribution * Support the overall n-PGP/ BPI / Project strategy for Regional Engagement. Translate the Global Engagement strategy to a regional specific strategy (e.g. multi-local, multi country level) & lead execution of the strategy-based regional plan. * Develop a way of working and process for the region and breakdown into site specific engagement that can support the realization of objectives Advice and analysis at minimum impact operationally * Support cross country balancing and aligning, and trigger cross-country support if necessary * Consolidate local feedback into regional feedback and advice per VoC (country) for OPS Portfolio Balancing (road-mapping) Instruments, guidelines and procedures * Counter-part with Regional Engagement Team & CS Central team to develop and address on way of working, deployment and planning for strong partnership Management Information * Report, share and evaluate activities on a regional (cross site)level by means of periodical and ad hoc reports / analysis to enable information transparency at Regional level of stakeholders * Address and report status/risk/insights on defined scope at regional level in order to enable Key Stakeholders to make decision and determine or adjust strategy Implementation * Support sustaining solutions are being implemented and safeguards local benefits and standardization * Balancing local change absorption capacity and smoothen deployment rhythm together with Program & Project teams Relationship Management * Build and maintain a sustainable and accessible network of OSE Stakeholders, Operations Stakeholders, Operations Field Stakeholders and partners to represent OSE on a Regional level People Management * Supervise work of the site with projects leads * Influence without authority and engaging with site operational team for win-win. * Manage large regional (and local) Stakeholder network and steer without formal mandate to obtain full commitment to set objectives **Inclusion and diversity** ASML is an Equal Opportunity Employer that values and respects the importance of a diverse and inclusive workforce. It is the policy of the company to recruit, hire, train and promote persons in all job titles without regard to race, color, religion, sex, age, national origin, veteran status, disability, sexual orientation, or gender identity. We recognize that inclusion and diversity is a driving force in the success of our company. Need to know more about applying for a job at ASML? Read our frequently asked questions.",
    "keywords": [
     "strategy and operations",
-    "策略規劃"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501419733",
-   "title": "[L'OREAL Taiwan] Revenue Growth Management Manager - Consumer Products Division",
-   "company": "L'Oréal",
+   "url": "https://www.linkedin.com/jobs/view/4502100821",
+   "title": "顧問類-顧問/資深顧問(NetSuite ERP)",
+   "company": "資誠 (PwC Taiwan)",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
+   "datePosted": "2026-12-16",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations",
-    "經營企劃",
-    "策略規劃"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501448200",
-   "title": "NPI Materials Program Manager",
-   "company": "Lenovo",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "The NPI Materials Program Manager is responsible for managing the Plan of Record for supply readiness for a given set of platforms. This role works cross-functionally across Development, Procurement, Supply Chain, NPI, and the CSP Business Unit to develop supply strategies to minimize risk and improve cycle time; to run the execution of risk buys and material purchases; and to adjust all parts in (API) dates based on material availability. This role also acts as the primary focal for customer communications (both verbally via meeting presentations and also via reporting) and is the customer’s first escalation point. **Key Responsibilities** * Supply Strategy * Define material assumptions, key activities, and unique requirements or process for new products during the RFP phase. * Partner with Procurement and development to develop a program’s supply chain map, including identifying suppliers, locations, and part lead times. In early phases, use this activity to organize strategy on design choices and risk buy timing. * Define opportunities for taking advanced positions on long-lead time and/or constrained materials ahead of award, or at various later stages depending on program risk and need. * Develop and execute second-source (and Non-China, Non-Taiwan) supplier strategies to minimize schedule risk and meet customer metrics. * Supply Execution * Collect the total demand picture (Development, Customer, Spares/FRU’s, One Time PO’s). * Identify long lead-time parts and execute the risk buy process to procure materials. * Support and coordinate the critical shortage items for Development demand. * Track squared sets commits and work with Procurement & GSM teams to align on risk commit all parts in (API) dates. * Communicate material status internally, lead supply escalations, and track key materials milestones. * Track key metrics and hold partner teams accountable for achievement/compliance. * Coordinate and track key parts for Test Infrastructure. * External Communication * Focal for customer communication, acting as the single point of contact for NPI materials for their set of programs. * Responsible for coordinating across all departments to ensure the completion of MRR reports, including Customer volume, ODM volume, and Lenovo lab volume. Responsible for presenting to the customer. **Required Experience** * Experience in a customer-facing role * PMP certification a bonus * 10-15 years of experience in Supply Chain or Planning, preferably in the Technology sector * PCBA Background * Bachelor's Degree in Supply Chain, Engineering, or a related field. * Critical Thinking & Problem Solving * Effective Communication Skills * Highly Analytical * Bias for Action * Experience leading Cross-Functional teams/Projects",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500391715",
-   "title": "士林｜AI｜Forward Deployment Engineer (AI 影像部署工程師)",
-   "company": "Inventec",
+   "url": "https://www.linkedin.com/jobs/view/4503045085",
+   "title": "Technical Consultant (Japan Market, Base in Taipei)",
+   "company": "Appier",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": null,
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI implementation"
+    "AI implementation",
+    "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502719022",
-   "title": "AI Software Engineer (TrendAI IQ Team)",
-   "company": "TrendAI",
+   "url": "https://www.linkedin.com/jobs/view/4501899119",
+   "title": "AI應用專案工程師",
+   "company": "UT FREIGHT SERVICE LTD.",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": null,
-   "jd": "**Join Trend ‧ Join New Generation** **趨勢科技 - 全球雲端資安領航者 / 全亞洲最大軟體公司 / 企業版圖橫跨五大洲 / 趨勢全球研發基地在台灣** =============================================================== **AI Software Engineer (TrendAI IQ Team)** Join Trend * Build the Future of AI-Native Enterprise Applications **About The Role** We are looking for passionate and forward-thinking **AI Software Engineers** to join the TrendAI IQ Team and help shape the next generation of AI-powered enterprise applications and platforms. As AI transforms how software is built, we believe the boundaries between traditional software engineering, full-stack development, and AI engineering are becoming increasingly blurred. Our team is building the **TrendAI Platform** , connecting enterprise data, intelligence, AI agents, and reusable capabilities to deliver intelligent applications that empower business teams to make better decisions and take meaningful actions. In this role, you will work across the software development lifecycle — from understanding business challenges and designing solutions to building applications, integrating AI capabilities, and delivering production-ready systems. We embrace an **AI-native engineering culture** , where AI coding agents and modern development tools are integral to how we design, build, test, and continuously improve software. Whether your background is in software development, full-stack engineering, or applied AI, we welcome engineers who have strong fundamentals, enjoy learning new technologies, and are excited to build real-world AI solutions. **Key Responsibilities** * Design, develop, and maintain AI-powered applications and scalable backend services, covering full-stack development, APIs, and enterprise data integration. * Build and integrate LLM-powered agents, MCP tools, and intelligent workflows to address real-world business challenges. * Contribute to the evolution of the TrendAI Platform by developing reusable components, shared services, and standardized development practices that enable flexible, independent application development. * Collaborate with cross-functional teams and business stakeholders to translate requirements into practical, user-friendly, and impactful solutions. * Leverage AI coding agents and modern development tools throughout the software development lifecycle, from design and implementation to testing, debugging, and code review. * Ensure application quality, reliability, security, and maintainability through sound engineering practices, automated testing, and continuous improvement. * Explore emerging AI technologies and engineering practices, sharing knowledge and driving innovation across the team. **Required Qualifications** * Bachelor's degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience. * Solid understanding of software engineering fundamentals, including programming, API design, debugging, testing, and maintainable code. * Proficiency in at least one modern programming language, preferably Python, TypeScript/JavaScript, or C#. * Hands-on experience with application development, backend services, web applications, or AI-powered solutions through professional work, internships, or personal projects. * Familiarity with databases, RESTful APIs, and integration between different systems. * Basic understanding of LLMs, AI applications, and how modern AI tools can be applied to software engineering. * Interest in using AI development tools to improve engineering workflows, with the ability to critically evaluate their outputs. * Strong problem-solving skills, ownership mindset, adaptability, and willingness to learn. * Good communication and collaboration skills, including the ability to communicate effectively in English. **We welcome both experienced engineers and promising early-career candidates.** For fresh graduates or self-taught developers, strong personal projects, practical experience, and demonstrated learning ability can be considered in place of professional experience. **Nice-to-Have Qualifications** * Experience with modern full-stack technologies such as React, TypeScript, Python/FastAPI, or .NET Core, including UI/UX design principles. * Experience developing LLM-powered applications, AI agents, RAG systems, or agentic workflows, with familiarity with MCP, LangGraph, or similar frameworks. * Understanding of AI application evaluation, observability, context engineering, and production reliability. * Familiarity with cloud platforms (AWS/Azure), Docker, CI/CD, and modern deployment practices. * Experience with databases, enterprise data integration, SQL/KQL, Azure Data Explorer, or knowledge graphs. * Practical experience with AI-native development workflows, reusable components, developer tooling, or engineering automation that improves team productivity. **What We Value** We value engineers who: * Think beyond traditional role boundaries — willing to work across applications, AI, data, and platform capabilities. * Build with AI, not just for AI — using AI as both a development partner and a capability embedded in the products we deliver. * Take ownership from idea to production — balancing delivery speed with engineering quality. * Learn and adapt continuously — staying curious and embracing new approaches as technology evolves. * Focus on real business impact — turning complex problems into useful, reliable, and intelligent solutions. **Join Us** If you are excited about building intelligent applications, exploring agentic AI, and redefining how software is developed in an AI-native environment, we would love to hear from you. **Join the TrendAI IQ Team and help build the next generation of enterprise AI applications and platforms.** =============================================================== *連結智慧 守護世界 --- Connected Intelligence for Securing a Connected World*",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501457871",
-   "title": "BC - Senior Fullstack Engineer_AI",
-   "company": "IN Search Management Consultants Co., Ltd 卓恩管理顧問有限公司",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": null,
-   "jd": "**Summary:** Our client is an international technology company developing an AI-powered data intelligence platform that helps global brands and businesses gain deeper insights into digital audiences, consumer behavior, and social media trends. Its proprietary technology integrates large-scale data processing, advanced analytics, and artificial intelligence to transform unstructured digital content into actionable business intelligence. The platform serves internationally recognized clients across consumer, retail, media, and technology industries. With continued product development and global expansion, the company is looking for a hands-on Senior Software Engineer to strengthen its engineering team in Taiwan. **Responsibilities:** * Design, develop, and deliver end-to-end product features, including backend services, APIs, and data infrastructure. * Build, maintain, and optimize data ingestion pipelines that collect and process large volumes of information from external digital platforms. * Design and improve data storage architectures, database performance, and query efficiency to support growing data volumes and analytical workloads. * Integrate AI capabilities into existing products, including content classification, recommendation systems, and LLM-powered applications. * Develop integrations that allow external AI applications and assistants to securely access and utilize the platform’s data and services. * Monitor production systems, troubleshoot technical issues, optimize performance, and ensure reliable system operations. * Work with Customer Success and other internal teams to investigate data-related issues, perform data analysis, and resolve technical inquiries. * Maintain high engineering standards through code reviews, automated testing, technical documentation, and effective use of AI-assisted development tools. * Work closely with the Tech Lead and product/design team to evaluate technical solutions and translate business requirements into practical engineering implementations. **Requirements:** * 5+ years of professional software engineering experience, with a proven track record of developing and maintaining production systems. * Familiarity with AWS cloud infrastructure, containerization, deployment processes, and system monitoring. * Strong understanding of software engineering best practices, including clean code, testing, code reviews, and system performance optimization. * Practical experience using AI-powered development tools such as Claude Code, Cursor, or GitHub Copilot, with the ability to review AI-generated code and maintain security and quality standards. * Understanding of AI application evaluation, including output quality, response time, cost optimization, and implementation safeguards. * Profession in both English and Mandarin communication, with the ability to explain technical concepts and trade-offs to non-technical stakeholders.",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501458561",
-   "title": "Senior Program Manager, Brand Data",
-   "company": "Coupang",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": null,
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI implementation"
+    "AI implementation",
+    "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502618342",
-   "title": "M30263 自動化專案管理工程師",
-   "company": "WNC Corporation",
-   "location": "Hsinchu County, Taiwan, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": null,
-   "jd": "*We are a leading company in the wireless broadband communications industry looking for talented professionals with a winning attitude.* **Job Description** * Project Promotion and Management: - DFA review for C23 models. - Responsible for formulating and promoting cross-departmental automation project solutions. - Manage project costs and schedules to ensure timely completion of work plans. 2. Resource Coordination and Progress Reporting: - Coordinate internal and external resources to ensure effective allocation of project resources. - Regularly report project progress to superiors and relevant departments. 3. Requirement Analysis and Problem Solving: - Confirm stakeholder needs and feasible solutions. - Propose requirements for project changes, cost adjustments, or additional resources. 4. Meeting Organization and Issue Collection: - Hold regular project meetings to discuss and collect issues, challenges, and potential risks related to project execution. - Record meeting content and follow up on resolutions. 5. Application of Automation Technology: - Apply automation technologies and tools to improve project execution efficiency. - Continuously monitor the development of automation technologies and propose improvement suggestions. **Education** **Work Experience** **Language** **Skills** Application Deployment、 Application Deployment、 Application Design、 Application Development Languages、 Applications Architecture、 Application Settings、 Building Automation Systems、 Build Process、 Continuous Integrations、 Control System Designs、 Customer Needs Analysis、 Distributed Control System (DCS)、 Full Stack Development、 Functional Specifications、 High Availability Design、 Incident Management、 Information Technology Infrastructure Library (ITIL)、 Issue Tracking、 Job/Batch Scheduling、 Microservices Architecture、 Microsoft Power Automate/Flow、 Object-Oriented Programming (OOP)、 Performance Engineering、 Platform Agnostic、 Problem Management (還有 15 個)",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501281170",
-   "title": "Software Engineer, Engineering Productivity, XR",
-   "company": "Google",
-   "location": "Banqiao District, New Taipei City, Taiwan",
-   "datePosted": "2026-12-14",
-   "salary": null,
+   "url": "https://www.linkedin.com/jobs/view/4501136811",
+   "title": "Business & Strategic Insights Supervisor",
+   "company": "JTI",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI implementation"
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502237176",
-   "title": "AI Security Engineer – Taiwan",
-   "company": "Obsidian Security",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-14",
-   "salary": null,
+   "url": "https://www.linkedin.com/jobs/view/4502107531",
+   "title": "AI Software Engineer – Robotics - GC881178",
+   "company": "Morgan Philips Group",
+   "location": "Taoyuan City, Taiwan",
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI implementation"
+    "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501472106",
-   "title": "Product Manager",
-   "company": "BeOne Medicines",
+   "url": "https://www.linkedin.com/jobs/view/4501113633",
+   "title": "Sr Director, Customer Engineering, Compute and Enterprise AI",
+   "company": "AMD",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
+   "datePosted": "2026-12-16",
    "salary": "None-None",
-   "jd": "**About Us** **BeOne is a global oncology company that is discovering and developing innovative treatments that are more affordable and accessible to cancer patients worldwide. With a broad portfolio, we are expediting development of our diverse pipeline of novel therapeutics through our internal capabilities and collaborations. We are committed to radically improving access to medicines for far more patients who need them. Our growing global team of more than 10,000 colleagues spans five continents, with administrative offices in Basel, Beijing, and Cambridge, U.S. To learn more about BeOne, please visit** **www.beonemedicines.com** **and follow us on LinkedIn and X (formerly known as Twitter).** **BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer.** **Job Description** **Job Description** * Key Responsibilities1. Strategic Planning & Business OwnershipLead Long-Range Planning (LRP) and annual AOP development for assigned solid tumor portfolioDefine clear brand strategy, patient journey, and value proposition aligned with market dynamics and organizational goalsTranslate strategy into actionable and measurable plans with strong execution rigor2. Cross-functional LeadershipAct as the central driver across cross-functional teams (Medical, Market Access, Sales, Regulatory, Supply Chain, Finance)Ensure early alignment and continuous communication to drive effective decision-making and executionProactively identify risks and drive solutions across stakeholders3. KOL Engagement & Medical CollaborationDevelop and execute KOL engagement strategy to strengthen scientific positioning and market adoptionCollaborate closely with Medical Affairs to ensure aligned communication and evidence generation strategyBuild long-term partnerships with key stakeholders in oncology ecosystem4. Agile Marketing & Execution ExcellenceDemonstrate entrepreneurial and agile mindset to adapt strategies based on market changesLead key marketing initiatives including campaigns, events (MB), and multi-channel engagementEnsure high-quality deliverables with strong logic, structure, and business impact5. Financial Planning & OPEX ManagementManage marketing budget (OPEX) with strong discipline and ROI mindsetMonitor business performance and optimize resource allocation to maximize impactPartner with Finance to ensure accurate forecasting and financial compliance * Additional Job DescriptionAdditional Job DescriptionQualificationsBachelor’s degree or above in Life Sciences, Pharmacy, or related field; MBA is a plus2+ years of pharmaceutical marketing experience, with solid tumor experience preferredProven track record in strategic planning (LRP/AOP) and brand managementStrong cross-functional leadership and stakeholder management skillsDemonstrated ability to think structurally, define problems, and drive solutions independentlyExcellent communication and influencing skillsHigh level of ownership, resilience, and adaptability in a dynamic environment **Qualification Required** What We Offer To Our Valued Employees * Market competitive compensation package including performance-based annual bonus scheme * Company shares (generous welcome grant!) * In-house and external learning and development opportunities * Fantastic benefits program and keep improving! * Plus you get to work with a dynamic team of collaborative, supportive, inclusive, and fun professionals whose mission is clear: Cancer has no borders and neither do we. * Join us and Make momentum in your career! BeOne Global Competencies When we exhibit our values of Patients First, Collaborative Spirit, Bold Ingenuity and Driving Excellence, through our twelve global competencies below, we help get more affordable medicines to more patients around the world. * Fosters Teamwork * Provides and Solicits Honest and Actionable Feedback * Self-Awareness * Acts Inclusively * Demonstrates Initiative * Entrepreneurial Mindset * Continuous Learning * Embraces Change * Results-Oriented * Analytical Thinking/Data Analysis * Financial Excellence * Communicates with Clarity *BeOne* *is committed to respect and protect personal information rights of job applicants and will process job applicants’ personal information in accordance with applicable laws and regulations.* *Due to BeOne’s global operation, job applicants’ data will be stored overseas with adequate protection. Besides, job applicants’ data will be stored for no longer than is necessary to facilitate potential application for other suitable positions in BeOne. For further details, please refer to BeOne’s Job Applicant Privacy Policy (* *https://beonemedicines.com/privacy-policy* *).* *If you voluntarily provide your personal information to us, it is deemed as you have acknowledged and consented to (if required by the applicable laws) BeOne’s Job Applicant Privacy Policy as well as the relevant privacy terms. If you voluntarily provide the personal information of other job applicants to us, it is deemed as you have ensured that the relevant individuals have acknowledged and consented to (if required by the applicable laws) BeOne’s Job Applicant Privacy Policy as well as the relevant privacy terms.* *If you have any concern, please DO NOT provide any resume or other personal information to us.*",
+   "jd": "nan",
    "keywords": [
-    "策略規劃"
+    "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501419676",
-   "title": "(Sr.) Brand Manager, Eyecare - Retina",
-   "company": "AbbVie",
+   "url": "https://www.linkedin.com/jobs/view/4433660248",
+   "title": "【擴編】數據與AI應用分析師｜成長實驗與流程自動化",
+   "company": "Kamee咖米",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
+   "datePosted": "2026-12-16",
    "salary": "None-None",
-   "jd": "**Company Description** **About AbbVie** AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com. Follow @abbvie on LinkedIn, Facebook, Instagram, X and YouTube. **Job Description** PRIMARY FUNCTION/OBJECTIVE Lead the development and execution of the Eyecare brand and commercial strategy, setting clear future direction for existing brands and new business opportunities. Own allocated brand performance and P&L, translate deep patient, customer and market insights into differentiated, patient-centric strategies, and mobilize the Brand Team and In-Field Team to deliver sustainable growth, in accordance with AbbVie policies, business conduct standards and applicable laws and regulations. **Core Job Responsibilities** Brand Strategy & Future Direction * Develop, lead and effectively execute integrated brand/commercial strategies with clear strategic choices, timelines, budgets, accountabilities and performance measures, aligned with the Brand Planning process and business unit priorities. * Set the medium- and long-term direction for existing brands, portfolio evolution and new business opportunities, integrating market dynamics, competitive positioning, customer segmentation and unmet patient needs. * Lead the Strategic Brand Plan, annual tactical Brand Plan and Long Range Plan (LRP) inputs; establish explicit assumptions, growth drivers, risks and contingency actions. * Translate strategy into focused omnichannel tactics and communicate priorities, brand positioning and segment-specific messages to cross-functional and In-Field Teams.Brand P&L, Financial Planning & Performance * Hold accountability for allocated brand P&L, including financial planning, forecast and updates, revenue and margin delivery, investment allocation and LRP assumptions. * Maximize sales and margin performance through disciplined execution of brand plans, effective resource prioritization and leadership of Brand Team initiatives. * Lead the co-creation of brand KPIs with the Brand Team; monitor commercial results, marketing ROI and leading indicators, and initiate timely corrective actions to close performance gaps. Customer Insights, Market Opportunities & Innovation * Lead the synthesis of patient journey, HCP, payer, customer and In-Field insights to identify actionable growth opportunities, strengthen brand positioning and shape patient-centric solutions. * Identify opportunities for market expansion and innovative commercial programs, including partnerships, multi-stakeholder initiatives and omnichannel engagement. * Challenge existing approaches using market intelligence and competitive insights; test, scale or adjust initiatives based on measurable impact and evolving customer needs. Cross-Functional Leadership & Execution Excellence * Demonstrate leadership across the Brand Team and In-Field Team; align stakeholders around a shared brand vision, strategic priorities, roles and decision-making. * Allocate and coordinate cross-functional responsibilities to convert strategy into execution, ensuring clear communication, consistent brand story and aligned in-field tactics and materials. * Guide high-quality, compliant implementation of marketing programs and ensure activities, agencies and partners deliver against agreed objectives, budgets and timelines. * Take ownership of Brand Team processes, governance, follow-through and continuous improvement; coach and influence colleagues through expertise and collaboration. **Qualifications** * Bachelor’s degree or equivalent; > 4 years marketing experience and a demonstrated track record of success in the pharmaceutical or biotechnology industry. * Proven capability in strategic brand planning, commercialization, financial forecasting, P&L management and performance improvement. * Strong cross-functional leadership, influencing and stakeholder-management skills, including ability to align and mobilize teams without direct reporting authority. * Solid understanding of the healthcare environment, patient/customer insights, competitive dynamics, omnichannel and digital marketing. * Ability to translate complex insights into clear strategic choices and executable plans; strong analytical, communication and presentation skills. * Professional proficiency in spoken and written English. * Successful experience leading a brand or portfolio with measurable commercial outcomes, preferably across both strategic planning and execution. * Experience leading new launch across pre-launch and post-launch planning and execution with successful performance record by external benchmark. * Eyecare or specialty-care marketing experience; prior sales or cross-functional commercial experience is an advantage. * Academic background in pharmacy, life sciences or business; MBA is an advantage Additional Information AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community. Equal Opportunity Employer/Veterans/Disabled. US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more: https://www.abbvie.com/join-us/reasonable-accommodations.html",
+   "jd": "nan",
    "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501432854",
-   "title": "Senior Manager, Strategic Partnerships",
-   "company": "Coupang",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-15",
-   "salary": "None-None",
-   "jd": "**Company Introduction** What if shopping felt effortless? That’s the experience Coupang is building in Taiwan. Through services like Rocket Delivery and Rocket Overseas, we’re giving customers access to millions of products with the speed, selection and reliability they expect in their everyday lives. Our owned delivery network delivers the vast majority of orders the next day, seven days a week, while Dawn Delivery has expanded to reach more than half of Taiwan’s population. As we grow across Taiwan, we’re expanding our fulfillment and last-mile delivery network to serve customers across the country. At the same time, we’re investing in the technology, infrastructure and talent that make it all possible. Join us to move fast, build at scale and shape one of Coupang’s fastest-growing businesses. **What You Will Do** **Partnership Strategy** * Define and own the strategic and tactical partnership roadmap for Coupang Taiwan, aligned to company-wide commercial and growth objectives. * Craft Coupang’s external partnership value proposition - why the best banks, payment schemes, loyalty coalitions, telecom, merchants, and ecosystem players should partner with us. * Evaluate new partnership opportunities end-to-end: market mapping, business case, deal structuring, negotiation, and closing. **External Relationships & Deal Leadership** * Own and grow senior-level external relationships, including C-level/VP counterparts at partner financial institutions, telecom providers, and other strategic collaborators. * Lead high-stakes commercial negotiations — including promotion funding, co-marketing investments, exclusive offers, and revenue/GMV-share structures. * Establish partnership frameworks, joint business plans, and governance cadences (QBRs, executive sponsor programs) that turn signed deals into sustained results. **Cross-Functional Leadership** * Partner with leadership across Marketing, Product, Finance, Legal, and Operations to launch and scale partnership initiatives. * Set the operating model for partnership execution — from monthly bank promotions to flagship strategic alliances — and raise the bar on execution quality. * Mentor and develop junior team members; help build the partnerships function for scale. **What You Will Bring** * Bachelor’s degree in Business, Finance, or a related field; MBA is a plus. * 7-10 years of experience in business development, strategic partnerships, or corporate development, ideally spanning e-commerce, payments, banking/fintech, or consumer internet. * A proven track record of originating, structuring, and closing strategic partnerships — and turning them into measurable business results. * Executive presence and negotiation skills; comfortable engaging senior external stakeholders and representing Coupang at industry level. * Deep understanding of the payments and banking ecosystem in Taiwan is strongly preferred. * Strategic thinker who is also hands-on — you can define the vision and drive the details. * Native proficiency in Chinese and business- level fluency in English (spoken and written). **Why Join Us** * Build the partnerships function, not just run it: shape the strategy, the team, and the playbook. * Work directly with leadership on deals that meaningfully move Coupang’s growth in Taiwan. * Combine the scale and resources of a global e-commerce leader with the ownership of a build-from-scratch role. **Recruitment Process and Others** **Recruitment Process** Application Review - Job Fit Interview - Focus Interview – Offer The exact nature of the recruitment process may vary according to the specific job and may be changed due to scheduling or other circumstances. Interview schedules and the results will be informed to the applicant via the e-mail address submitted at the application stage. **Details to Consider** This job posting may be closed prior to the stated end date for application if all openings are filled. Coupang has the right to rescind an offer of employment if a candidate is found to have submitted false information as part of the application process. Those eligible for employment protection (recipients of veteran’s benefits, the disabled, etc.) may receive preferential treatment for employment in accordance with applicable laws. **Privacy Notice** Your personal information will be collected and managed by Coupang as stated in the Application Privacy Notice located below: https://www.coupang.jobs/privacy-policy/",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4499994916",
-   "title": "Senior Product Manager",
-   "company": "Baxter International Inc.",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-14",
-   "salary": "None-None",
-   "jd": "**This is where** your work makes a difference. At Baxter, we believe every person—regardless of who they are or where they are from—deserves a chance to live a healthy life. It was our founding belief in 1931 and continues to be our guiding principle. We are redefining healthcare delivery to make a greater impact today, tomorrow, and beyond. Our Baxter colleagues are united by our Mission to Save and Sustain Lives. Together, our community is driven by a culture of courage, trust, and collaboration. Every individual is empowered to take ownership and make a meaningful impact. We strive for efficient and effective operations, and we hold each other accountable for delivering exceptional results. Here, you will find more than just a job—you will find purpose and pride. **Roles and responsibilities:** * Responsible for developing and managing the marketing program for the successful introduction and commercialization of the Infusion Therapies and Platforms (ITP) product line in Taiwan. This includes developing and implementing strategic and tactical plans for the assigned product line. Primary focus is on the day-to-day management of the assigned product, including programs, promotional materials, tracking and managing competitive activity etc. (75%).Main Therapeutic areas: Infection, ER, and Chemotherapy using Infusion Systems, Pharma productsTo develop marketing strategy and execution plans to promote assigned product/branding and support premium pricing strategyTo work closely with sales team and other cross function members to ensure the execution of marketing plans, while it’s in compliance with company policy and external regulationsTo coordinate with other departments to ensure the timely support obtaining and efficient marketing operationTo facilitate new product availability analysis, pre-launch and after launch operationTo track market profile: customer information, market news/information, health care policy, competitors, etc * To build professional relationships and partnerships with key customers, hospital managers, associations and government healthcare officials through marketing programs. (15%) * To facilitate effective marketing communication between local market and regional GBU. (10%) **Qualification** * Minimum 5 years marketing/sales working experience in consumer / healthcare industry with 3+ years hands-on experience in marketing. * Proven track record for consistency in performance within sales or marketing function * Strategic thinking, innovative and strong analytical skills to drive marketing plans * Leadership skills to drive marketing plan executional excellence * Solid skills in KOL management and customer advocacy development * Able to work with cross functional team to drive results * Good interpersonal & presentation skills * Fluent in both English and Mandarin * Bachelor's degree in Healthcare/Science or equivalent, Master degree preferred **Equal Employment Opportunity** Baxter is an equal opportunity employer. Baxter evaluates qualified applicants without regard to race, color, religion, gender, national origin, age, sexual orientation, gender identity or expression, protected veteran status, disability/handicap status or any other legally protected characteristic. **Reasonable Accommodations** Baxter is committed to working with and providing reasonable accommodations to individuals with disabilities globally. If, because of a medical condition or disability, you need a reasonable accommodation for any part of the application or interview process, please click on the link here and let us know the nature of your request along with your contact information. **Recruitment Fraud Notice** Baxter has discovered incidents of employment scams, where fraudulent parties pose as Baxter employees, recruiters, or other agents, and engage with online job seekers in an attempt to steal personal and/or financial information. To learn how you can protect yourself, review our Recruitment Fraud Notice. **AI Disclaimer** Baxter may use AI-enabled technologies to support portions of the hiring process, such as scheduling or skills matching. Final decisions regarding candidate applications and selection are made by our hiring teams, who review any AI-assisted outputs before decisions are made, and we remain committed to fairness, inclusion, and thoughtful decision-making led by our hiring teams throughout the selection process. Our AI-enabled technologies do not automatically disqualify candidates or make hiring decisions.",
-   "keywords": [
-    "策略規劃"
+    "AI導入"
    ]
   }
  ]
