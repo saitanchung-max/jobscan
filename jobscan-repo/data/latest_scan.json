@@ -1,8 +1,8 @@
 {
- "merged_at": "2026-12-16T11:57:48Z",
+ "merged_at": "2026-12-17T06:26:52Z",
  "per_source": {
   "cake_new.json": {
-   "scanned_at": "2026-12-16T11:54:33.300Z",
+   "scanned_at": "2026-12-17T06:23:40.893Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
@@ -89,39 +89,39 @@
    }
   },
   "104_new.json": {
-   "scanned_at": "2026-12-16T11:56:14Z",
+   "scanned_at": "2026-12-17T06:25:22Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
-    "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
+    "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "經營企劃": "BLOCKED: HTTP 200, content-type=text/html",
     "營運管理": "BLOCKED: HTTP 200, content-type=text/html",
-    "數位轉型": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "數位轉型": "BLOCKED: HTTP 200, content-type=text/html",
     "AI導入": "BLOCKED: HTTP 200, content-type=text/html",
-    "幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "幕僚": "BLOCKED: HTTP 200, content-type=text/html",
     "策略幕僚": "BLOCKED: HTTP 200, content-type=text/html",
     "business operations": "BLOCKED: HTTP 200, content-type=text/html"
    }
   },
   "jobspy_new.json": {
-   "scanned_at": "2026-12-16T11:57:48Z",
-   "total_listed": 57,
-   "new_count": 11,
+   "scanned_at": "2026-12-17T06:26:51Z",
+   "total_listed": 60,
+   "new_count": 13,
    "group_stats": {
     "linkedin:business operations": 0,
     "indeed:business operations": 0,
-    "linkedin:chief of staff": 10,
+    "linkedin:chief of staff": 0,
     "indeed:chief of staff": 0,
-    "linkedin:strategy and operations": 25,
+    "linkedin:strategy and operations": 10,
     "indeed:strategy and operations": 0,
     "linkedin:digital transformation": 10,
-    "indeed:digital transformation": 10,
-    "linkedin:AI implementation": 10,
-    "indeed:AI implementation": 13,
-    "linkedin:經營企劃": 20,
-    "indeed:經營企劃": 0,
-    "linkedin:策略規劃": 0,
-    "indeed:策略規劃": 5,
+    "indeed:digital transformation": 15,
+    "linkedin:AI implementation": 20,
+    "indeed:AI implementation": 11,
+    "linkedin:經營企劃": 25,
+    "indeed:經營企劃": 2,
+    "linkedin:策略規劃": 10,
+    "indeed:策略規劃": 9,
     "linkedin:AI導入": 20,
     "indeed:AI導入": 0
    }
@@ -132,81 +132,68 @@
   "cake_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺",
   "104_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺"
  ],
- "new_count": 11,
+ "new_count": 13,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501854784",
-   "title": "Senior Program Management Specialist, Cross-Border Business",
-   "company": "Coupang",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4501648061",
+   "title": "Director, Logistics",
+   "company": "foodpanda",
+   "location": "Neihu District, Taipei City, Taiwan",
+   "datePosted": "2026-12-17",
    "salary": "None-None",
-   "jd": "nan",
+   "jd": "**About The Opportunity** We are looking for a highly driven, strategic, and hands-on **Director, Logistics** to join our team in delivering amazing experiences for our customers, riders, and partners. As the Director, Logistics, you will take full ownership of end-to-end logistics operations, strategy, and financials (P&L/budget). You will lead complex operational projects, optimize rider fleet management, drive process digitalization, and lead high-performing teams to support further business growth across the market. **Job Description** **Key Responsibilities** * Logistics Strategy & P&L Ownership: Lead local logistics strategy, manage the operational budget/P&L, and execute high-impact projects (ie. delivery service act) to drive unit economics and cost efficiencies. * Rider Fleet & Operations Management: Oversee, scale, and optimize the rider fleet system, ensuring steady rider supply, strong retention, and a positive rider community. * Process Digitalization & Operational Excellence: Digitalize and automate logistics workflows to optimize delivery setups, enhance customer experience, and improve daily rider operations. * Product Rollouts & Data Analytics: Own key operational KPIs and partner with regional teams to execute product rollouts seamlessly with minimal friction for riders. * Team Leadership: Build, mentor, and empower a high-performing logistics team to achieve operational goals. **Qualifications** **What You Need to Be Successful** * Education: Bachelor’s or Master’s degree in Business, Engineering, Economics, STEM, or a related field. * Experience: 5–15+ years of solid experience in Operations Management, Logistics, Supply Chain, or Consulting within fast-paced e-commerce or tech startup environments. * Management & Leadership: Proven track record in building, developing, and empowering high-performing teams, with exceptional cross-functional and stakeholder management skills. * Analytical Skills: Highly analytical and data-driven with strong structured problem-solving ability (SQL experience is a plus). * Personal Attributes: Strategic yet hands-on, highly adaptable, self-motivated, and comfortable challenging the status quo in a dynamic, high-pressure environment.",
    "keywords": [
-    "chief of staff",
     "strategy and operations",
     "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501857990",
-   "title": "行銷策略總監／副總監 Marketing Strategy Director / Associate Director",
-   "company": "VMFive",
-   "location": "Songshan District, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "【職務介紹】 在快速變化的數位廣告市場中，VMFIVE 結合媒體、數據、技術與創意，致力於發展更貼近品牌需求、具有市場競爭力的廣告產品與解決方案。 我們正在尋找一位兼具廣告產業經驗、商業思維及產品行銷能力的 Hands-on 主管，帶領行銷策略團隊，主導廣告產品的市場定位、商業化及發展策略，透過行銷企劃與銷售賦能，提升產品競爭力並推動業務成長。 這是一個結合商業策略、產品經營與團隊領導的職務。你將有機會深入參與廣告產品從市場洞察、商業化到銷售推廣的過程，不僅帶領團隊發揮專業價值，也能親自將策略與想法付諸實踐，看見自己的專業如何影響產品發展與商業成果。 【工作內容】 1. 市場洞察與商業策略 - 掌握數位廣告、媒體及 AdTech 產業趨勢，分析市場需求、競爭環境與潛在商業機會。 - 深入理解品牌與代理商的行銷需求、預算配置及媒體採購邏輯，制定產品與行銷策略。 2. 產品行銷與商業化（Product Marketing & GTM） - 負責廣告產品的市場定位、價值主張、產品包裝、產品組合及定價策略規劃。 - 分析產品銷售表現、採用情況及客戶回饋，提出產品優化與組合調整建議。 - 評估新產品的市場需求、商業可行性及獲利潛力，整合資源推動產品導入。 - 制定並執行 Go-to-Market Strategy，推動產品上市、銷售推廣及市場成效追蹤。 3. 行銷企劃與策略提案（Marketing Planning） - 帶領團隊發展媒體策略、整合行銷提案及客製化廣告解決方案。 - 掌握重要客戶提案與策略性案件，提供策略指導及專業品質把關。 - 推動產業行銷方案、Agency Roadshow 及市場推廣活動，拓展產品應用與商業機會。 4. 銷售賦能（Sales Enablement） - 開發及優化產品銷售工具（Sales Kit）、標準產品方案，並規劃產品教育訓練。 - 與業務團隊緊密合作，掌握銷售挑戰，提供產品應用與策略支援，提升銷售成效。 5. 團隊管理與人才發展 - 制定部門目標及績效衡量機制，管理工作優先順序、資源配置與交付品質。 - 優化工作流程及跨部門協作機制，提升團隊運作效率。 - 培育團隊成員的市場洞察、策略思考、數據分析及獨立作業能力。 【必要條件】 - 有數位廣告、媒體代理商、媒體平台或 AdTech 相關產業經驗，且至少 3 年團隊管理經驗。 - 熟悉 Programmatic Advertising 生態，理解 PMP、DSP、SSP 等廣告交易模式及商業運作邏輯。 - 曾實際執行產品行銷或廣告解決方案的商業化工作，能獨立完成市場研究、商業分析及產品行銷規劃。 - 擅長媒體策略與整合行銷企劃，能針對不同品牌及產業需求提供專業的策略建議。 - 對市場與數據具有敏銳度，善於從銷售表現及客戶回饋中辨識問題與成長機會。 - 擅長溝通簡報、跨部門協作及團隊領導，能有效整合資源並推動專案。 【加分條件】 - 擁有媒體代理商與媒體平台或 AdTech 公司等跨領域產業歷練。 - 有廣告產品組合經營、商業模式設計或定價策略規劃經驗。 - 曾成功推動新產品從 0 到 1 的市場驗證、上市及商業化，或透過既有產品優化帶動銷售成長。 - 曾主導大型品牌年度提案、Agency Roadshow 或代理商教育訓練。 - 熟悉 AI、數據應用及新興廣告技術，並有實際商業應用經驗。 【上班 7 小時，工作講效率】 我們重視工作成果，也給大家自主安排工作的空間。有新點子，找同事聊聊。碰到卡關，就一起想辦法。公司不鼓勵加班，部分部門開放居家辦公。 【假有得休，年終有保障】 - 優於勞基法的休假制度｜特休之外，還有公司福利假。 - 每年 6 天全薪病假｜到職當天起適用，身體不舒服就好好休息。 - 保障 1 個月年終獎金｜另有績效獎金，視公司年度營運成果發放。 - 到職即享團體保險｜另有員工健康檢查補助，依公司規章辦理。 【開工有紅包，下午有咖啡】 開工領紅包，端午、中秋和生日有禮金。 工作告一段落，就來倒杯咖啡、拿點零食。辦公室的零食補給區隨時可以來逛逛。 平常會揪部門聚餐，偶爾也辦 Team Building，年底再一起吃尾牙。 【從六福村玩到濟州島】 員工旅遊視各年度規劃安排。有時在台灣走走，有時一起飛出國。 這些地方，我們都一起去過： 台灣｜台中、清境、六福村、花蓮、台東 海外｜泰國、日本、韓國",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503063848",
-   "title": "Business Operations Associate",
-   "company": "Arrow Electronics",
-   "location": "Taoyuan District, Taoyuan City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4503258435",
+   "title": "Associate Manager, CXM Consulting",
+   "company": "Ugam Solutions Pvt. Ltd.",
+   "location": "Taipei–Keelung Metropolitan area",
    "datePosted": "2026-12-16",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503010485",
-   "title": "CS - Ops (nPGP) Project Lead - Hsinchu",
-   "company": "ASML",
-   "location": "Hsinchu Metropolitan Area",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "**Context** Works partly in operations and partly on project management. Manages mono-disciplinary stand-alone projects or leads sub projects. Coordinates the implementation of a defined, short-term change or project within set organizational procedures and standards. Projects typically involve continuous improvement of processes within own sector, which requires understanding of the process and the topic. Knows the industry standards for project management and is able to lead others on the project. Project timeline: 3-6 months. Resources: 1-2 FTE. Reporting line: manager level. Impact on small groups of employees. Analyses requirements with sponsor/customer or senior colleagues, designs the implementation proposal and evaluates feasibility. **Requirements** Has solid work experience, with several years of experience in specific Project Management roles and project delivery. Has good knowledge of competence or area managed and awareness of the business issues. **Responsibilities** Strategy and policy contribution * Support the overall n-PGP/ BPI / Project strategy for Regional Engagement. Translate the Global Engagement strategy to a regional specific strategy (e.g. multi-local, multi country level) & lead execution of the strategy-based regional plan. * Develop a way of working and process for the region and breakdown into site specific engagement that can support the realization of objectives Advice and analysis at minimum impact operationally * Support cross country balancing and aligning, and trigger cross-country support if necessary * Consolidate local feedback into regional feedback and advice per VoC (country) for OPS Portfolio Balancing (road-mapping) Instruments, guidelines and procedures * Counter-part with Regional Engagement Team & CS Central team to develop and address on way of working, deployment and planning for strong partnership Management Information * Report, share and evaluate activities on a regional (cross site)level by means of periodical and ad hoc reports / analysis to enable information transparency at Regional level of stakeholders * Address and report status/risk/insights on defined scope at regional level in order to enable Key Stakeholders to make decision and determine or adjust strategy Implementation * Support sustaining solutions are being implemented and safeguards local benefits and standardization * Balancing local change absorption capacity and smoothen deployment rhythm together with Program & Project teams Relationship Management * Build and maintain a sustainable and accessible network of OSE Stakeholders, Operations Stakeholders, Operations Field Stakeholders and partners to represent OSE on a Regional level People Management * Supervise work of the site with projects leads * Influence without authority and engaging with site operational team for win-win. * Manage large regional (and local) Stakeholder network and steer without formal mandate to obtain full commitment to set objectives **Inclusion and diversity** ASML is an Equal Opportunity Employer that values and respects the importance of a diverse and inclusive workforce. It is the policy of the company to recruit, hire, train and promote persons in all job titles without regard to race, color, religion, sex, age, national origin, veteran status, disability, sexual orientation, or gender identity. We recognize that inclusion and diversity is a driving force in the success of our company. Need to know more about applying for a job at ASML? Read our frequently asked questions.",
-   "keywords": [
-    "strategy and operations",
     "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502100821",
-   "title": "顧問類-顧問/資深顧問(NetSuite ERP)",
-   "company": "資誠 (PwC Taiwan)",
+   "url": "https://www.linkedin.com/jobs/view/4502314349",
+   "title": "AI Engineer",
+   "company": "Otto Group one.O",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
+   "datePosted": "2026-12-17",
    "salary": "None-None",
-   "jd": "nan",
+   "jd": "**This hybrid role is based in Taipei. Beyond your technical expertise, fluent English & Mandarin communication skills are key requirements.** **About the Role** We are looking for a talented Software Engineer who is passionate about leveraging AI technologies to build innovative solutions. This role is ideal for a strong developer who excels at software engineering fundamentals and is excited to apply AI/ML services and tools to solve real-world problems. You are a builder at heart, not necessarily an AI researcher, but you have a 'touch of using AI' to create powerful applications. You will be part of the team led by our Tech Lead, working across several AI projects in the group. One of them is our new humanoid robot lab in Taipei, where we explore how robots can take over repetitive manual work. Other projects bring AI agents, large language models (LLMs) and knowledge systems into software used by our group companies. You will build things that work, and you will help your colleagues learn to build them too. Growing our team’s AI skills is part of the job, not an extra. **What You Will Do** • Design, build and ship AI features in real software: LLM agents, tool use, retrieval-augmented generation (RAG), speech and vision • In the robot lab, help the robot understand and act — speech interaction, object detection, simple pick-and-place — and run models on edge devices such as NVIDIA Jetson • Choose the right approach — ready-made models, APIs or fine-tuning — and explain the trade-offs in plain words • Measure quality, speed and cost, and report honestly what works, what does not, and why • Turn what you learn into reusable components and clear documentation that other projects can use • Run workshops and coach colleagues who are new to AI • Work in English with colleagues in Germany **Requirements** • Typically 3+ years in software or machine learning engineering, with AI features in real use. • Strong Python, and experience with at least one machine learning framework such as PyTorch. • Hands-on experience building production LLM and multi-agent systems — task decomposition, tool use, MCP (Model Context Protocol) integrations, and reusable Skills / workflow packaging. • Practical experience in Harness Engineering — designing reliable execution environments around models, context and memory management (RAG or structured markdown knowledge bases such as LLM-wiki), and automated verification or evaluation loops. • Experience implementing AI safety controls — input/output guardrails, prompt-injection defense, sensitive-data filtering, and deterministic security hooks or permission boundaries around tool execution. • Experience deploying models and AI services on Linux — containers, APIs, or cloud. • You can explain technical ideas to people who are not engineers, and you enjoy doing it. • You are comfortable with uncertainty — some of this work is new for us, too. **Nice to Have** • Building with or extending coding agents (e.g., Claude Code, Codex, Gemini CLI, Cursor) and repository-level agent conventions (AGENTS.md / SKILL.md). • Sandboxed execution (Docker, gVisor, E2B) and human-in-the-loop approval gates for high-impact actions. • Agent observability and tracing (e.g., Langfuse, LangSmith, OpenTelemetry), plus model routing to balance latency, cost, and quality. • Model fine-tuning and MLOps (machine learning operations). • Experience in logistics, warehousing or retail. • Hands-on experience in robotics, computer vision, or speech processing, and running models on edge devices (e.g., NVIDIA Jetson). • ROS 2 (Robot Operating System 2). • Robot manipulation, imitation learning or reinforcement learning. • Vision-Language-Action (VLA) models or robot foundation models. • Simulation tools such as NVIDIA Isaac Sim, Omniverse or MuJoCo. • Availability to work on-site in our Taipei lab several days a week when hands-on robot hardware testing is needed.",
    "keywords": [
-    "digital transformation"
+    "AI implementation",
+    "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503045085",
-   "title": "Technical Consultant (Japan Market, Base in Taipei)",
-   "company": "Appier",
+   "url": "https://www.linkedin.com/jobs/view/4503444475",
+   "title": "【TW Life】Jr. AI Business Analyst, AI Dept.",
+   "company": "Chubb",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-17",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4502144020",
+   "title": "Senior Software Engineer, Cloud AI/ML Infrastructure",
+   "company": "Google",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-16",
    "salary": "None-None",
@@ -218,23 +205,62 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501899119",
-   "title": "AI應用專案工程師",
-   "company": "UT FREIGHT SERVICE LTD.",
+   "url": "https://www.linkedin.com/jobs/view/4503096131",
+   "title": "【TW Life】Sub-Manager, AI Engineer",
+   "company": "Chubb",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-16",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI implementation",
-    "AI導入"
+    "AI implementation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501136811",
-   "title": "Business & Strategic Insights Supervisor",
-   "company": "JTI",
+   "url": "https://www.linkedin.com/jobs/view/4502112069",
+   "title": "技術主管",
+   "company": "Nextlink Technology",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-16",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503440013",
+   "title": "【凱基銀行/ 海外事業處.海外業務管理部】策略規劃專員",
+   "company": "凱基銀行 KGI Bank",
+   "location": "Taipei–Keelung Metropolitan area",
+   "datePosted": "2026-12-17",
+   "salary": "None-None",
+   "jd": "Join us to build a leading financial company in Asia! Job Family 業務管理/KGIB Business Management、 業務管理-個人金融/Retail Banking (Job Family)、 總經理室/CEO Office **Job Description** * 規劃海外處各項業務發展策略、推動方案及效益追蹤。 * 擬定海外據點布局策略及申設規劃。 * 參與海外分行籌設專案與協助營運準備事項。 * 規劃跨境/跨平台協作機制與協助推動集團合作。 * 其他業務/產品專案規劃與執行。 Education – Degree / Field of Study Work Shift 正常工時 (Regular) - 需打卡 (Taiwan)",
+   "keywords": [
+    "經營企劃",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4502330504",
+   "title": "[L'OREAL Taiwan] Sr. Demand Planner/ Assistant Manager",
+   "company": "L'Oréal",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-17",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503237021",
+   "title": "MNC FMCG | Supply Chain Manager 供應鏈主管",
+   "company": "Michael Page",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-16",
    "salary": "None-None",
@@ -245,41 +271,41 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502107531",
-   "title": "AI Software Engineer – Robotics - GC881178",
-   "company": "Morgan Philips Group",
-   "location": "Taoyuan City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4502139868",
+   "title": "Substrate Supply Commodity Manager",
+   "company": "Intel",
+   "location": "Hsinchu City, Taiwan, Taiwan",
    "datePosted": "2026-12-16",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI導入"
+    "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501113633",
-   "title": "Sr Director, Customer Engineering, Compute and Enterprise AI",
-   "company": "AMD",
+   "url": "https://www.linkedin.com/jobs/view/4502325178",
+   "title": "Product Marketing Specialist",
+   "company": "RGP Asia Pacific",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
+   "datePosted": "2026-12-17",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI導入"
+    "策略規劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4433660248",
-   "title": "【擴編】數據與AI應用分析師｜成長實驗與流程自動化",
-   "company": "Kamee咖米",
-   "location": "Taipei, Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4502129089",
+   "title": "Brand Strategist 品牌策略專員",
+   "company": "dentsu",
+   "location": "Taipei–Keelung Metropolitan area",
    "datePosted": "2026-12-16",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "AI導入"
+    "策略規劃"
    ]
   }
  ]
