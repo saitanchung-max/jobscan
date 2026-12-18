@@ -1,8 +1,8 @@
 {
- "merged_at": "2026-12-17T06:26:52Z",
+ "merged_at": "2026-12-18T05:49:48Z",
  "per_source": {
   "cake_new.json": {
-   "scanned_at": "2026-12-17T06:23:40.893Z",
+   "scanned_at": "2026-12-18T05:46:55.449Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
@@ -89,40 +89,40 @@
    }
   },
   "104_new.json": {
-   "scanned_at": "2026-12-17T06:25:22Z",
+   "scanned_at": "2026-12-18T05:48:34Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
-    "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
-    "經營企劃": "BLOCKED: HTTP 200, content-type=text/html",
-    "營運管理": "BLOCKED: HTTP 200, content-type=text/html",
-    "數位轉型": "BLOCKED: HTTP 200, content-type=text/html",
-    "AI導入": "BLOCKED: HTTP 200, content-type=text/html",
-    "幕僚": "BLOCKED: HTTP 200, content-type=text/html",
-    "策略幕僚": "BLOCKED: HTTP 200, content-type=text/html",
-    "business operations": "BLOCKED: HTTP 200, content-type=text/html"
+    "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
+    "經營企劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "營運管理": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "數位轉型": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "AI導入": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "策略幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "business operations": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8"
    }
   },
   "jobspy_new.json": {
-   "scanned_at": "2026-12-17T06:26:51Z",
-   "total_listed": 60,
-   "new_count": 13,
+   "scanned_at": "2026-12-18T05:49:48Z",
+   "total_listed": 53,
+   "new_count": 8,
    "group_stats": {
-    "linkedin:business operations": 0,
+    "linkedin:business operations": 10,
     "indeed:business operations": 0,
-    "linkedin:chief of staff": 0,
+    "linkedin:chief of staff": 10,
     "indeed:chief of staff": 0,
-    "linkedin:strategy and operations": 10,
+    "linkedin:strategy and operations": 0,
     "indeed:strategy and operations": 0,
-    "linkedin:digital transformation": 10,
-    "indeed:digital transformation": 15,
-    "linkedin:AI implementation": 20,
-    "indeed:AI implementation": 11,
-    "linkedin:經營企劃": 25,
-    "indeed:經營企劃": 2,
-    "linkedin:策略規劃": 10,
-    "indeed:策略規劃": 9,
-    "linkedin:AI導入": 20,
+    "linkedin:digital transformation": 25,
+    "indeed:digital transformation": 14,
+    "linkedin:AI implementation": 10,
+    "indeed:AI implementation": 9,
+    "linkedin:經營企劃": 10,
+    "indeed:經營企劃": 0,
+    "linkedin:策略規劃": 0,
+    "indeed:策略規劃": 7,
+    "linkedin:AI導入": 10,
     "indeed:AI導入": 0
    }
   }
@@ -132,29 +132,41 @@
   "cake_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺",
   "104_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺"
  ],
- "new_count": 13,
+ "new_count": 8,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501648061",
-   "title": "Director, Logistics",
-   "company": "foodpanda",
-   "location": "Neihu District, Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4503461715",
+   "title": "Associate Manager, Business Development Operations",
+   "company": "Klook",
+   "location": "Taipei City, Taiwan",
    "datePosted": "2026-12-17",
    "salary": "None-None",
-   "jd": "**About The Opportunity** We are looking for a highly driven, strategic, and hands-on **Director, Logistics** to join our team in delivering amazing experiences for our customers, riders, and partners. As the Director, Logistics, you will take full ownership of end-to-end logistics operations, strategy, and financials (P&L/budget). You will lead complex operational projects, optimize rider fleet management, drive process digitalization, and lead high-performing teams to support further business growth across the market. **Job Description** **Key Responsibilities** * Logistics Strategy & P&L Ownership: Lead local logistics strategy, manage the operational budget/P&L, and execute high-impact projects (ie. delivery service act) to drive unit economics and cost efficiencies. * Rider Fleet & Operations Management: Oversee, scale, and optimize the rider fleet system, ensuring steady rider supply, strong retention, and a positive rider community. * Process Digitalization & Operational Excellence: Digitalize and automate logistics workflows to optimize delivery setups, enhance customer experience, and improve daily rider operations. * Product Rollouts & Data Analytics: Own key operational KPIs and partner with regional teams to execute product rollouts seamlessly with minimal friction for riders. * Team Leadership: Build, mentor, and empower a high-performing logistics team to achieve operational goals. **Qualifications** **What You Need to Be Successful** * Education: Bachelor’s or Master’s degree in Business, Engineering, Economics, STEM, or a related field. * Experience: 5–15+ years of solid experience in Operations Management, Logistics, Supply Chain, or Consulting within fast-paced e-commerce or tech startup environments. * Management & Leadership: Proven track record in building, developing, and empowering high-performing teams, with exceptional cross-functional and stakeholder management skills. * Analytical Skills: Highly analytical and data-driven with strong structured problem-solving ability (SQL experience is a plus). * Personal Attributes: Strategic yet hands-on, highly adaptable, self-motivated, and comfortable challenging the status quo in a dynamic, high-pressure environment.",
+   "jd": "nan",
    "keywords": [
-    "strategy and operations",
-    "經營企劃"
+    "business operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503258435",
-   "title": "Associate Manager, CXM Consulting",
-   "company": "Ugam Solutions Pvt. Ltd.",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503722984",
+   "title": "Business Analysis Manager",
+   "company": "Cisco",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-17",
+   "salary": "None-None",
+   "jd": "We are seeking a detail-oriented and experienced Manufacturing Transactional Lead to oversee the accuracy and efficiency of our supply chain transactions within our Oracle ERP environment. In this role, you will serve as the critical bridge between our internal operations, data integrity standards, and external service providers. You will be responsible for monitoring transactional performance, managing our managed service provider relationship, resolving data discrepancies, and ensuring our ERP perfectly mirrors our external manufacturing partner network. The ideal candidate possesses deep expertise in Oracle ERP supply chain modules, strong vendor management capabilities, and a rigorous commitment to data accuracy. **Key Responsibilities** * Monitor, measure, and report on the accuracy, completeness, and timeliness of all supply chain transactions executed within the Oracle ERP system. * Act as the primary operational point of contact for the managed service provider responsible for executing daily supply chain transactions. * Establish, track, and enforce robust Key Performance Indicators (KPIs) and Service Level Agreements (SLAs) for the managed service vendor, delivering regular performance scorecards and metrics to internal leadership. * Identify, investigate, and resolve transactional and data errors promptly to prevent downstream supply chain disruptions and maintain optimal workflow continuity. * Ensure rigorous ERP data integrity, keeping the system fully up to date and reflective of current operational realities. * Collaborate closely with Outsourced Semiconductor Assembly and Test (OSAT) partners to ensure ERP records accurately mirror their operational and inventory levels. * Facilitate precise, real-time inventory reporting at any given point in time to support financial accuracy, planning, and executive decision-making. **Key Performance Indicators (KPIs)** * Transaction Accuracy Rate: Maintaining a high percentage of error-free supply chain transactions within the Oracle ERP. * Timeliness of Processing: Ensuring all transactions are processed and posted within established SLA timeframes. * Vendor Performance: Meeting or exceeding agreed-upon KPIs by the managed service provider under your oversight. * Inventory Reconciliation Variance: Achieving minimal variance between physical/OSAT inventory levels and real-time Oracle ERP reporting. * Error Resolution Time: Minimizing the average time required to identify, investigate, and resolve transactional errors. **Qualifications** * Bachelor’s degree in Supply Chain Management, Operations Management, Information Systems, Business Administration, or a related field. Why Cisco? At Cisco, we’re revolutionizing how data and infrastructure connect and protect organizations in the AI era – and beyond. We’ve been innovating fearlessly for 40 years to create solutions that power how humans and technology work together across the physical and digital worlds. These solutions provide customers with unparalleled security, visibility, and insights across the entire digital footprint. Fueled by the depth and breadth of our technology, we experiment and create meaningful solutions. Add to that our worldwide network of doers and experts, and you’ll see that the opportunities to grow and build are limitless. We work as a team, collaborating with empathy to make really big things happen on a global scale. Because our solutions are everywhere, our impact is everywhere. We are Cisco, and our power starts with you.",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4502041704",
+   "title": "Associate Director of Digital PM & Client Experience",
+   "company": "Standard Chartered",
+   "location": "Banqiao District, New Taipei City, Taiwan",
+   "datePosted": "2026-12-18",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
@@ -163,149 +175,67 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502314349",
-   "title": "AI Engineer",
-   "company": "Otto Group one.O",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "**This hybrid role is based in Taipei. Beyond your technical expertise, fluent English & Mandarin communication skills are key requirements.** **About the Role** We are looking for a talented Software Engineer who is passionate about leveraging AI technologies to build innovative solutions. This role is ideal for a strong developer who excels at software engineering fundamentals and is excited to apply AI/ML services and tools to solve real-world problems. You are a builder at heart, not necessarily an AI researcher, but you have a 'touch of using AI' to create powerful applications. You will be part of the team led by our Tech Lead, working across several AI projects in the group. One of them is our new humanoid robot lab in Taipei, where we explore how robots can take over repetitive manual work. Other projects bring AI agents, large language models (LLMs) and knowledge systems into software used by our group companies. You will build things that work, and you will help your colleagues learn to build them too. Growing our team’s AI skills is part of the job, not an extra. **What You Will Do** • Design, build and ship AI features in real software: LLM agents, tool use, retrieval-augmented generation (RAG), speech and vision • In the robot lab, help the robot understand and act — speech interaction, object detection, simple pick-and-place — and run models on edge devices such as NVIDIA Jetson • Choose the right approach — ready-made models, APIs or fine-tuning — and explain the trade-offs in plain words • Measure quality, speed and cost, and report honestly what works, what does not, and why • Turn what you learn into reusable components and clear documentation that other projects can use • Run workshops and coach colleagues who are new to AI • Work in English with colleagues in Germany **Requirements** • Typically 3+ years in software or machine learning engineering, with AI features in real use. • Strong Python, and experience with at least one machine learning framework such as PyTorch. • Hands-on experience building production LLM and multi-agent systems — task decomposition, tool use, MCP (Model Context Protocol) integrations, and reusable Skills / workflow packaging. • Practical experience in Harness Engineering — designing reliable execution environments around models, context and memory management (RAG or structured markdown knowledge bases such as LLM-wiki), and automated verification or evaluation loops. • Experience implementing AI safety controls — input/output guardrails, prompt-injection defense, sensitive-data filtering, and deterministic security hooks or permission boundaries around tool execution. • Experience deploying models and AI services on Linux — containers, APIs, or cloud. • You can explain technical ideas to people who are not engineers, and you enjoy doing it. • You are comfortable with uncertainty — some of this work is new for us, too. **Nice to Have** • Building with or extending coding agents (e.g., Claude Code, Codex, Gemini CLI, Cursor) and repository-level agent conventions (AGENTS.md / SKILL.md). • Sandboxed execution (Docker, gVisor, E2B) and human-in-the-loop approval gates for high-impact actions. • Agent observability and tracing (e.g., Langfuse, LangSmith, OpenTelemetry), plus model routing to balance latency, cost, and quality. • Model fine-tuning and MLOps (machine learning operations). • Experience in logistics, warehousing or retail. • Hands-on experience in robotics, computer vision, or speech processing, and running models on edge devices (e.g., NVIDIA Jetson). • ROS 2 (Robot Operating System 2). • Robot manipulation, imitation learning or reinforcement learning. • Vision-Language-Action (VLA) models or robot foundation models. • Simulation tools such as NVIDIA Isaac Sim, Omniverse or MuJoCo. • Availability to work on-site in our Taipei lab several days a week when hands-on robot hardware testing is needed.",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503444475",
-   "title": "【TW Life】Jr. AI Business Analyst, AI Dept.",
-   "company": "Chubb",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502144020",
-   "title": "Senior Software Engineer, Cloud AI/ML Infrastructure",
-   "company": "Google",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503096131",
-   "title": "【TW Life】Sub-Manager, AI Engineer",
-   "company": "Chubb",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502112069",
-   "title": "技術主管",
-   "company": "Nextlink Technology",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503440013",
-   "title": "【凱基銀行/ 海外事業處.海外業務管理部】策略規劃專員",
-   "company": "凱基銀行 KGI Bank",
+   "url": "https://www.linkedin.com/jobs/view/4503919330",
+   "title": "ERP SAP Assistant Manager",
+   "company": "Wiwynn",
    "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-12-17",
+   "datePosted": "2026-12-18",
    "salary": "None-None",
-   "jd": "Join us to build a leading financial company in Asia! Job Family 業務管理/KGIB Business Management、 業務管理-個人金融/Retail Banking (Job Family)、 總經理室/CEO Office **Job Description** * 規劃海外處各項業務發展策略、推動方案及效益追蹤。 * 擬定海外據點布局策略及申設規劃。 * 參與海外分行籌設專案與協助營運準備事項。 * 規劃跨境/跨平台協作機制與協助推動集團合作。 * 其他業務/產品專案規劃與執行。 Education – Degree / Field of Study Work Shift 正常工時 (Regular) - 需打卡 (Taiwan)",
+   "jd": "nan",
    "keywords": [
-    "經營企劃",
-    "策略規劃"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502330504",
-   "title": "[L'OREAL Taiwan] Sr. Demand Planner/ Assistant Manager",
-   "company": "L'Oréal",
+   "url": "https://www.linkedin.com/jobs/view/4502625069",
+   "title": "AW0100-Enterprise IT Services & Digital Workplace Senior Manager",
+   "company": "WNC Corporation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-12-18",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499643319",
+   "title": "【總部】拉亞漢堡-資訊部經理｜帶領自建團隊・打造連鎖餐飲數位系統",
+   "company": "森邦 Sun Spark Group",
+   "location": "Taoyuan City, Taoyuan City, Taiwan",
+   "datePosted": "2026-12-17",
+   "salary": "None-None",
+   "jd": "**工作內容** 這個職位的工作，是把困難留在總部。 拉亞漢堡在全台有 500 多家門市，九成以上是加盟店。我們相信門市的人應該把時間花在客人身上，所以系統要做到門市零學習負擔，難的事由總部扛。資訊部是一支十多人的自建工程團隊，涵蓋前端、後端、數據、網路與資安。這個職位帶領這支團隊，直屬執行長。 策略與方向由執行長決定，你負責落地：把一句話的方向拆成計畫、排優先順序、交付，並把現場的真實狀況帶回來。 【這份工作值得做的地方】 多數連鎖加盟總部給加盟主的，是品牌與供貨。我們想多給一樣：一套讓開店的人更好經營的系統與資料。這件事做成了，有機會改寫這個產業裡總部與加盟主的關係。 * 你的每一項改動會同時進到 500 多家門市，用的人是每天清晨開店的加盟夥伴，和超過百萬名會員 * 加盟夥伴是自己出資開店的人。訂貨少錯一次、對帳少花一小時，就是他們多出來的收入與時間 * 餐飲業很少有總部自己養工程團隊，所以沒有現成答案可以抄，很多題目你會是第一個解的人 * 直屬執行長，團隊十多人，你的決定很快就看得到結果 【你會做的事】 1. 帶領工程團隊，負責分工、人員培養與交付品質。 2. 交付並維運門市與顧客每天使用的系統，包含線上點餐 、門市訂貨、物流、數據與報表。 3. 打通門市、訂貨、倉儲、物流到財務的資訊流，讓一筆銷售不必靠人重打一次。 4. 把銷售資料整理成總部可以直接用來判斷的資訊。 5. 與營運、財務、加盟督導、品牌部門合作，必要時重新設計流程，而不只是把舊流程搬上系統。 6. 負責資訊安全、雲端帳號與廠商管理。 7. 為上線品質與事故處理負責。 【我們怎麼工作】 * 團隊每天用 AI 代理寫程式，測試與部署自動化。App 的改版週期從半年縮到半天 * 小步上線，出錯能馬上回復 * 每一項改動都先看使用者怎麼用 * 後台重效率，前台重溫度。我們不用機器取代店員與客人的互動 * 新的做得比舊的好，就把舊的拿掉，不讓兩套東西並存 【這個職位不適合】 * 主要經驗是採購、網管與廠商管理的人 * 要規格定好才開工的人 * 把導入新科技本身當成績的人 * 希望先擴編再交付的人 **其他條件** 【必要條件】 1. 曾把一套交易型系統帶到正式上線，並負責上線後的事故。點餐、支付、電商結帳、門市系統擇一即可。 2. 帶過工程團隊，有培養出可獨立負責的成員的實例。 3. 有跨部門推動的實例，對象是營運、財務、加盟或門市，其中至少一次是重新設計流程。 4. 能讀懂架構決策並為它負責。 ﻿ 【加分條件】 * 日常工作已使用 AI 工具，且有自己的複核習慣 * 連鎖加盟體系的系統導入經驗 * 訂貨、倉儲或供應鏈系統的整合經驗 * 電子發票、多元支付的實作經驗 * 資安事件處理經驗 餐飲業的經驗不必先有，願意站在早餐尖峰的櫃檯旁邊看就可以。",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503733939",
+   "title": "System Software Engineering Program Manager - Agentic AI Box",
+   "company": "HP",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-17",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "經營企劃"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503237021",
-   "title": "MNC FMCG | Supply Chain Manager 供應鏈主管",
-   "company": "Michael Page",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502139868",
-   "title": "Substrate Supply Commodity Manager",
-   "company": "Intel",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "經營企劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502325178",
-   "title": "Product Marketing Specialist",
-   "company": "RGP Asia Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4502454979",
+   "title": "Student Intern – Business Systems & Process Improvement",
+   "company": "NXP Semiconductors",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-17",
    "salary": "None-None",
-   "jd": "nan",
+   "jd": "**About The Opportunity** **Build Your Skills. Explore Business Operations. Make an Impact.** Are you curious about how global businesses operate behind the scenes? Interested in technology, business processes, or finding smarter ways of working? Join NXP's **Systems & Processes Team** for a long-term internship of approximately one year, where you'll gain hands-on experience supporting business operations, collaborating with international teams, and exploring opportunities to improve processes through automation and AI. You'll work alongside experienced colleagues who will guide you as you develop your skills, take on new responsibilities, and grow professionally. This is more than just an internship. It's an opportunity to build practical experience, understand how a global organization works, and explore potential future career opportunities with NXP. **What You'll Do** * Support Business Systems & Operations * Assist with daily business system operations, including SAP and B2B processes. * Help investigate and coordinate solutions for system-related issues, working with business users and IT teams. * Support communication between internal teams, IT specialists, and external business partners. * Explore Process Improvement & Automation * Gain hands-on experience with existing business processes and identify opportunities to simplify repetitive tasks. * Explore how automation, AI, and digital tools can improve efficiency. * Share fresh ideas and contribute to process improvement initiatives. * Collaborate & Grow Through Real Projects * Support ongoing projects, including documentation, data analysis, and progress tracking. * Work with experienced colleagues on system improvements and business initiatives. * Gradually take ownership of tasks as you gain knowledge and confidence. * Participate in knowledge-sharing sessions and training opportunities. **Essential Qualifications** **What We're Looking For** * Currently pursuing a Bachelor's or Master's degree in Business Administration, Management, Supply Chain, Information Management, or a related field. * Fluent in English, with strong written and verbal communication skills. * Comfortable using Microsoft Office tools, particularly Excel and PowerPoint. * Organized, detail-oriented, and able to manage multiple tasks. * Curious, proactive, and eager to learn new skills. * Comfortable working both independently and collaboratively. **Nice To Have (Not Required)** * Interest in supply chain operations, business systems, or digital transformation. * Familiarity with SAP, B2B processes, or enterprise systems. * Experience or interest in AI tools, process automation, or workflow improvement. * Previous internship, project, or extracurricular experience. **No prior experience with SAP or B2B systems is required. We value your willingness to learn and bring fresh perspectives!** **What You'll Gain** 🚀 **Real-World Business Experience** Understand how business systems and supply chain processes support a global semiconductor company. 💡 **Exposure to AI & Automation** Explore opportunities to apply emerging technologies and improve everyday workflows. 🌏 **International Collaboration** Develop communication and problem-solving skills by working with colleagues across different functions. 📈 **Learning & Career Development** Receive guidance from experienced professionals, gradually build independence, and develop transferable skills. 🤝 **Potential Future Opportunities** Build a strong foundation for your career while exploring potential long-term opportunities with NXP. More information about NXP in Greater China...",
    "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502129089",
-   "title": "Brand Strategist 品牌策略專員",
-   "company": "dentsu",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-12-16",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "策略規劃"
+    "digital transformation"
    ]
   }
  ]
