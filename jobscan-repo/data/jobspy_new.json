@@ -1,372 +1,88 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-20T05:36:46Z",
+ "scanned_at": "2026-12-21T06:06:52Z",
  "group_stats": {
-  "linkedin:business operations": 20,
+  "linkedin:business operations": 0,
   "indeed:business operations": 0,
-  "linkedin:chief of staff": 25,
+  "linkedin:chief of staff": 0,
   "indeed:chief of staff": 1,
-  "linkedin:strategy and operations": 25,
+  "linkedin:strategy and operations": 10,
   "indeed:strategy and operations": 0,
-  "linkedin:digital transformation": 25,
-  "indeed:digital transformation": 5,
-  "linkedin:AI implementation": 25,
+  "linkedin:digital transformation": 0,
+  "indeed:digital transformation": 4,
+  "linkedin:AI implementation": 20,
   "indeed:AI implementation": 3,
   "linkedin:經營企劃": 25,
-  "indeed:經營企劃": 1,
-  "linkedin:策略規劃": 25,
+  "indeed:經營企劃": 0,
+  "linkedin:策略規劃": 10,
   "indeed:策略規劃": 1,
   "linkedin:AI導入": 25,
-  "indeed:AI導入": 1
+  "indeed:AI導入": 0
  },
- "total_listed": 119,
- "new_count": 26,
+ "total_listed": 62,
+ "new_count": 5,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503358410",
-   "title": "Business Operations Senior Consultant",
-   "company": "Dell Technologies",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-19",
-   "salary": "None-None",
-   "jd": "**Senior Consultant, Business Operations** We're proud to be in the solutions business at Dell Technologies. And our business solutions are built on deep analysis and insight. Our Business Operations team within Business Support develops solutions to current and future challenges. We support activities ranging from marketing and manufacturing to maintenance and more. We define scope and objectives based on a thorough understanding of end users, business needs, and processes. From analyzing, evaluating, and documenting requirements through to specifying solutions, we strive to improve processes and maximize potential. **What you'll achieve:** As a Senior Consultant, you will provide expert guidance on operating models, process design, and performance measurements. You will build frameworks, playbooks, and recommendations that scale best practices. You will partner with leaders to solve complex operational challenges. Senior leadership role accountable for driving global AI business strategy and operational execution across ODM partnerships, ensuring alignment between corporate AI objectives, product delivery, and manufacturing operations worldwide. Join us to do the best work of your career and make a profound social impact as a **Senior Consultant** on our **Business Operations** team **Responsibilities** You will: * Advise on process redesign and operating model improvements * Develop playbooks, SOPs, and toolkits to enable consistency * Analyze operational data; synthesize insights for leadership decisions * Partner on strategic pilots and optimizations with cross-functional teams **Qualifications** Take the first step towards your dream career Every Dell Technologies team member brings something unique to the table. Here's what we are looking for with this role: Essential Requirements * 15+ years in operations, consulting, or continuous improvement roles * Strong analytical, strategic, and storytelling skills * Experience influencing cross-functional teams and senior stakeholders * Ability to translate data into clear recommendations and roadmaps * Confidence presenting to executive audiences Desirable Requirements * Bachelor's degree in Business, Operations, Engineering, or related field; advanced degree preferred * Certifications in Lean/Six Sigma or program management **About Us** **Who We Are** We believe that each of us has the power to make an impact. That's why we put our team members at the center of everything we do. If you're looking for an opportunity to grow your career with some of the best minds and most advanced tech in the industry, we're looking for you. Dell Technologies is a unique family of businesses that helps individuals and organizations transform how they work, live and play. Join us to build a future that works for everyone because Progress Takes All of Us. Dell Technologies is committed to the principle of equal employment opportunity for all employees and to providing employees with a work environment free of discrimination and harassment. **Read the full Equal Employment Opportunity Policy** . Visit our **Culture Code** page to learn more about how we work and lead.",
+   "url": "https://www.linkedin.com/jobs/view/4477355709",
+   "title": "Software Engineer",
+   "company": "Brooks Automation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-12-20",
+   "salary": null,
+   "jd": "nan",
    "keywords": [
-    "business operations",
-    "chief of staff",
-    "strategy and operations",
-    "digital transformation",
-    "經營企劃",
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504560577",
+   "title": "Business Development Manager Taiwan",
+   "company": "Ivoclar",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4502929189",
+   "title": "[L'OREAL Taiwan] Product Manager, Aesop",
+   "company": "L'Oréal",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-18",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4502903954",
+   "title": "【116年度研發替代役】AI演算法工程師(內湖)",
+   "company": "Compal",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-18",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
     "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4486599677",
-   "title": "Workforce Operation Manager",
-   "company": "Lam Research",
-   "location": "Hsinchu Metropolitan Area",
+   "url": "https://www.linkedin.com/jobs/view/4503946571",
+   "title": "AI/ML Engineer",
+   "company": "Farooq77 AI",
+   "location": "Ren'ai District, Taiwan, Taiwan",
    "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "**The group you’ll be a part of** The Customer Support Business Group focuses on enabling our customers with premier customer support throughout their lifecycle with Lam. We drive performance, productivity, safety, and quality of customers installed base performance and deliver service and lifecycle solutions for their most critical equipment and processes. **The impact you’ll make** Drive Taiwan MP workforce readiness and resource optimization to support business growth and dynamic ramp requirements. * Ensure effective alignment between workforce demand, capacity, and resource deployment. * Provide management visibility and drive timely actions on workforce gaps and risks. **What You’ll Do** * Manage workforce demand, supply, capacity, and gap analysis. * Coordinate resource allocation and global/loaned labor to support ramp requirements. * Drive manpower gap mitigation and escalation closure. * Lead QCR/QFR workforce reporting and readiness visibility. * Partner with Account Teams and cross-functional teams to improve workforce planning and resource utilization. **Who We’re Looking For** * Bachelor’s degree or above. * Experience in workforce/manpower planning, resource planning, or business operations. * Strong data analysis and Excel skills; Power BI is a plus. * Strong communication, coordination, and problem-solving skills. * Good English communication and presentation skills. **Our commitment** We believe it is important for every person to feel valued, included, and empowered to achieve their full potential. By bringing unique individuals and viewpoints together, we achieve extraordinary results. Lam Research (\"Lam\" or the \"Company\") is an equal opportunity employer. Lam is committed to and reaffirms support of equal opportunity in employment and non-discrimination in employment policies, practices and procedures on the basis of race, religious creed, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex (including pregnancy, childbirth and related medical conditions), gender, gender identity, gender expression, age, sexual orientation, or military and veteran status or any other category protected by applicable federal, state, or local laws. It is the Company's intention to comply with all applicable laws and regulations. Company policy prohibits unlawful discrimination against applicants or employees. *Lam offers a variety of work location models based on the needs of each role. Our hybrid roles combine the benefits of on-site collaboration with colleagues and the flexibility to work remotely and fall into two categories – On-site Flex and Virtual Flex. ‘On-site Flex’ you’ll work 3+ days per week on-site at a Lam or customer/supplier location, with the opportunity to work remotely for the balance of the week. ‘Virtual Flex’ you’ll work 1-2 days per week on-site at a Lam or customer/supplier location, and remotely the rest of the time.*",
-   "keywords": [
-    "business operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4504338175",
-   "title": "『Hahow』出版總監 Publishing Director",
-   "company": "Hahow 好學校",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-19",
-   "salary": "None-None",
-   "jd": "關於出版中心 出版中心負責 Hahow 自製新課的開發與上市：從找講師、選題、市場驗證，到課程製作與募資（課程正式上線前的預購集資）。我們把有價值的知識，做成學員學得會、市場願意買單的線上課程。 關於這個職位 你將帶領兩個跨職能課程小組，統籌講師開發、選題、市調、課程製作與募資，對 Hahow 自製新課的年度損益、內容品質與交付成果負責。同時建立穩定、可預測的課程供給，在達成當年度績效的同時，持續累積支撐未來成長的課程開發儲備。 這個角色的成功，將體現在自製新課的募資業績與獲利表現、課程儲備的充足度、準時交付與品質標準的落實，以及小組主管與團隊的成長。 【你將會負責】 ▪︎ 制定內容策略，對年度損益負責：依市場需求、學習趨勢與講師專長，規劃年度課程主題與內容組合；將業績與獲利目標拆解至各小組，管理預算與成本結構，定期檢討差異並提出改善行動。 ▪︎ 帶領市場驗證與講師合作：帶領小組發掘講師與課程議題，以用戶研究與前期測試驗證受眾、切角、定價與購買意願；主導重要講師的商務洽談，並開發 IP 內容的多元收費形式。 ▪︎ 建立立項機制，管理課程儲備：制定立項標準與審查流程並通過商務長審查，依授權管理重大變更與停案。滾動規劃未來 9 至 12 個月的開發與在製課程，及早排除案源、講師與製作瓶頸，維持穩定上線節奏。 ▪︎ 統籌製作、上市與結算：確保課綱、影音、文案與視覺符合課程定位與對學員的承諾；督導前測、預熱與募資企劃，依廣告投資報酬與貢獻利益決定加碼或停損（付費廣告另由成效行銷團隊執行）。與財務協作完成講師費用共擔、實收追蹤與結案結算。 ▪︎ 培育小組主管，打造能持續交付的團隊：以目標管理帶領小組主管，明確授權並適時介入關鍵卡點；與 2C 平台、品質管理、品牌及財務團隊對齊交付責任，推動流程標準化，運用數據與 AI 工具提升品質與效率。 【必備條件】 ▪︎ 10 年以上內容開發、課程設計或教育產業經驗，其中 5 年以上團隊領導經驗，曾帶領多位小組主管。 ▪︎ 曾對內容或產品單位的年度損益負責，能讀懂專案損益（分潤、製作、行銷、分攤成本），並以投資報酬、貢獻利益與現金週期配置資源。 ▪︎ 具備從選題、講師合作、內容製作到上市募資的完整操盤經驗；有 IP 內容多元收費實戰經驗者尤佳。 ▪︎ 具備商務談判、跨部門溝通與數據分析能力，能運用 AI 工具改善工作流程。 【我們重視的工作方式】 ☑ 對成果負責：主動發現問題，將行動落實到負責人、期限與成果。 ☑ 有商業判斷：能在品質、營收、獲利與產能之間取捨，並清楚說明判斷理由。 ☑ 推動決策落地：資訊不完整時能先建立假設、驗證與修正，並向不同意見者說明理由。 【薪資福利】 ★待遇面議（經常性薪資達 4 萬元或以上）。 ★第一年即有15天特休，每多一年多一天。 ★彈性上下班與遠距工作的友善環境。 ★Hahow for Business 海量課程無限暢學。 ★提供AI補助，我們鼓勵同仁透過AI創新工作流程。 ★部門Team Building補助：黑白大廚競賽、密室逃脫玩起來。 ★健身房就在樓上：持員工證就能免費使用專業跑步機及重訓設備。 應徵方式 歡迎附上代表案例，說明你負責的內容或產品、團隊規模、商業成果，以及如何改善開發或交付流程。涉及前公司或合作夥伴的機密資訊，可匿名或以區間呈現。 我們預計會在兩週內主動聯繫合適的候選人安排面試，若這次未收到通知，也謝謝你願意與我們分享你的資訊，期待未來有成為一個團隊的機會!",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503321987",
-   "title": "Product Lead, Focus (Executive Function Program)",
-   "company": "Crimson Education",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-19",
-   "salary": "None-None",
-   "jd": "li]:list-[lower-alpha] \" data-controller=\"careersite--responsive-video\"> Crimson Education is the world’s leading college admissions consulting firm, with over 1,490 Ivy League offers and 2,410 to the US Top 15. We help ambitious students gain admission to the world’s top universities through expert-led guidance and proven, data-driven strategies. Crimson students are 7x more likely to get into the Ivy League than their peers. We were recently featured on the front page of the Wall Street Journal. Crimson is the only college admissions consultancy that brings together: * Former Ivy League and Top 20 admissions officers to rigorously review and refine applications * Professors and PhD teaching fellows from leading universities to guide students through original, independent research — with pathways to selective peer-reviewed publication or conference presentation * Past ISEF winners and judges who coach students to compete for state, national, and international science fair awards * Capstone project mentors who help students design and scale leadership initiatives with real-world impact, measurable outcomes, and credible external validation We’re backed by leading VC firms, including Tiger Global, Heal Partners, IceHouse Ventures, and Movac, and recently closed a USD $40M Series D funding round at a USD $640M valuation. We now operate across 21 markets worldwide, including the US, Canada, UK, Singapore, Japan, Hong Kong, Australia, and New Zealand. **About Focus** Focus is Crimson Education’s executive function program for high school students (14+), designed to prioritize the development of EF and leadership skills that drive academic, extracurricular, and personal success. The product is delivered through a two-layer model: a Focus Coach who plans strategy and sets milestones, and an Execution Mentor who supports day-to-day follow-through. Focus is built on an evidence-based skill framework and the Future Readiness Index assessment, with weekly coaching, daily reinforcement, and parent webinars. **The Role** The Focus Product Lead owns growth, quality, and positioning of the Focus program globally. The success of the role is measured on student outcomes, delivery quality, and the clarity/strength of sales & marketing enablement, seen in revenue growth. Key Responsibilities * Student outcomes + Define, measure, and continuously improve the outcomes Focus delivers for students. + Build systems to track progress and ensure students are consistently achieving their goals. * Coach and mentor pipeline + Recruit, onboard, and support Focus Coaches and Execution Mentors to a high standard. + Maintain a strong global bench of talent and ensure performance is monitored and improved over time. * Delivery quality + Ensure every student’s journey through Focus is structured, consistent, and impactful. + Standardize best practices across markets while allowing room for local adaptation. * Sales and marketing enablement + Create clear, high-quality pitch materials and FAQs that help global sales teams position Focus effectively. + Collect and package testimonials, case studies, and outcomes into compelling marketing assets (with support from a visual designer as necessary). * Cross-functional collaboration + Partner with product, sales, and marketing teams to ensure Focus is positioned correctly and delivered with excellence worldwide. + Establish strong feedback loops with families, mentors, and sales teams to refine product positioning and delivery. * Strategic growth + Identify opportunities to expand Focus through bundling, partnerships, or localization. + Monitor competitors and ensure Focus stays ahead in quality and positioning. **Why work for Crimson?** * Rapidly growing start up, with a flexible working environment where you will be empowered to structure how you work * Limitless development and exposure - our internal promotions/role changes made up 33% of all recruitment last year * $1000 individual training budget per year, we love to ‘Level Up’ (it’s one of our core values)! * Psychologist on staff * Insightful fireside chats and workshops to help support our high-performing and ambitious team * Radical Candor is a feedback approach we live by * We’re a global player with 28 markets (and growing) across the globe. Most roles have the option to work from one of our many offices or remotely! If you're passionate about growing in a fast-paced, collaborative environment and want to work with cutting-edge technology, then we'd love to hear from you! Please keep an eye on your spam/junk email folder for correspondence from Team Tailor.",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4504356769",
-   "title": "Asset Management - APAC Regulatory Reporting Governance Lead - Vice President",
-   "company": "JPMorganChase",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-19",
-   "salary": "None-None",
-   "jd": "**Job Description** Join a global operations team that helps deliver accurate, timely regulatory reporting across a dynamic regulatory landscape. In this role, you will shape regional reporting processes, strengthen governance and controls, and drive continuous improvement. You will partner closely with operations, risk, and compliance stakeholders to support consistent execution and oversight. If you enjoy translating regulatory change into practical operating models, this role offers broad exposure and meaningful impact. As an APAC Regulatory Reporting Governance Lead - Vice President within Asset Management Operations team, you will lead regional governance and change management for regulatory reporting across multiple Asia Pacific markets. You will partner with report owners and control teams to enhance process effectiveness, improve quality controls, and support consistent reporting outcomes. You will also contribute to global governance practices, including reporting metrics and maintaining reporting inventories. **Job Responsibilities** * Lead regional coordination for regulatory reporting governance across Asia Pacific markets, including oversight of reporting inventories and submission timeliness tracking * Partner with local operations teams to assess upcoming regulatory changes and help define operating model impacts and implementation plans * Manage change activities for new or amended regulatory reporting requirements, including documentation and stakeholder alignment * Support report owners in maintaining clear understanding of reporting requirements, end-to-end processes, and evidence standards * Identify and drive process improvements to enhance efficiency, accuracy, and control effectiveness * Design and execute quality assurance testing approaches to help validate completeness and accuracy of reporting outputs * Prepare and present regional reporting metrics and management information to stakeholders * Collaborate with global governance partners to support consistency of standards, controls, and best practices across regions **Required Qualifications, Capabilities And Skills** * Bachelor's degree * At least 8 years of relevant experience in financial services operations, compliance, risk management or related control functions, with exposure to regulatory requirements or governance processes * Experience coordinating activities or managing workstreams involving multiple stakeholders and competing priorities * Experience analyzing operational processes, identifying issues and recommending practical improvements * Experience communicating with stakeholders across different functions, including presenting information and facilitating discussions * Ability to manage deliverables independently and adapt to changing regulatory and business requirements **Preferred Qualifications, Capabilities And Skills** * Experience in asset management or investment management operations * Familiarity with regulatory reporting requirements, governance processes or change management * Exposure to operational controls, quality assurance testing or regulatory reporting oversight * Experience collaborating with regional or global teams across multiple markets * Familiarity with regulatory reporting systems, vendor platforms or reporting technology * Demonstrated ability to identify opportunities for AI and automation integration within operational workflows, including experience evaluating, implementing, or governing AI-driven solutions to achieve scalable process improvements and strategic objectives **ABOUT US** J.P. Morgan is a global leader in financial services, providing strategic advice and products to the world's most prominent corporations, governments, wealthy individuals and institutional investors. Our first-class business in a first-class way approach to serving clients drives everything we do. We strive to build trusted, long-term partnerships to help our clients achieve their business objectives. We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation. **About The Team** J.P. Morgan Asset & Wealth Management delivers industry-leading investment management and private banking solutions. Asset Management provides individuals, advisors and institutions with strategies and expertise that span the full spectrum of asset classes through our global network of investment professionals. Wealth Management helps individuals, families and foundations take a more intentional approach to their wealth or finances to better define, focus and realize their goals.",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502080547",
-   "title": "Sr. Technical Program Manager",
-   "company": "Corsair",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502902946",
-   "title": "【產品板塊】商務卡產品企劃與經營 PM  (Corporate Card Product Manager)",
-   "company": "Cathay United Bank",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "chief of staff",
-    "經營企劃",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502417504",
-   "title": "Principal Program Manager, UR",
-   "company": "Micron Technology",
-   "location": "Taoyuan District, Taoyuan City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4485091279",
-   "title": "Integrated Solutions Program Manager",
-   "company": "Molex",
-   "location": "Tamsui District, New Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "**Your Job** The Taiwan Key Customer Integrated Solutions Program Manager (ISPM) is the primary program leader for strategic customer opportunities requiring coordinated solutions across multiple products, technologies, manufacturing locations, and functions. The role leads programs from opportunity identification and pre-NPI definition through formal product development, industrialization, launch, and customer delivery. Based in Taiwan and closely connected to the customer, this role converts customer priorities and technical needs into an executable program framework, aligns regional and global teams, and provides one accountable interface for scope, timing, risks, decisions, and commitments. The position maintains lifecycle continuity while partnering with execution program managers and plant project managers to deliver results **What You Will Do** Key Customer Program Leadership * Own the integrated program relationship for assigned strategic customer(s) and serve as the primary program point of contact across opportunity definition, development, qualification, launch, and ramp. * Build a clear understanding of the customer roadmap, application priorities, decision process, technical requirements, timing, and business constraints. * Translate customer needs into program charters, scope boundaries, deliverables, assumptions, decision points, and measurable success criteria. * Maintain an integrated view across related products and projects so customer commitments are managed as one coordinated program rather than as disconnected workstreams. Front-End Opportunity and Solution Definition * Lead early-phase alignment from pre-PR1 / PR0 through program readiness, including opportunity framing, feasibility, resource needs, preliminary timing, and execution strategy. * Coordinate Product Management, Sales, FAE, Engineering, Operations, Quality, Supply Chain, and Commercial teams to define a technically feasible and commercially aligned solution. * Identify ambiguity, requirement gaps, dependencies, and tradeoffs early; drive closure or escalation before execution commitments are made. * Establish readiness and handoff criteria for transition into formal PDP / NPI execution while preserving accountability and context. Customer Governance and Communication * Lead customer program reviews and provide concise, fact-based communication on milestones, risks, changes, decisions, and recovery actions. * Align internal stakeholders before external commitments and maintain disciplined control of customer expectations, especially during requirement changes or accelerated requests. * Establish an effective governance cadence, including working-level reviews, leadership escalation, decision logs, action tracking, and executive reporting as appropriate. * Ensure customer feedback and voice-of-customer inputs are documented, prioritized, traceable, and translated into accountable internal actions. Program Execution and Delivery * Develop and maintain an integrated program plan covering scope, schedule, cost, quality, resources, dependencies, validation, industrialization, and launch readiness. * Coordinate execution across global and regional cross-functional teams, including multiple execution program managers and plant project managers when applicable. * Lead regular program reviews, risk assessments, issue resolution, recovery planning, and escalation to protect customer and business objectives. * Manage scope changes, requirement changes, timing changes, and commercial or technical dependencies through structured change control. * Drive on-time decisions and closure of critical actions while maintaining clear ownership and accountability. Regional and Global Alignment * Act as the Taiwan-based connection between the key customer and global business, engineering, manufacturing, and program management teams. * Coordinate effectively across Asia, Americas, and Europe time zones and ensure decisions, risks, and customer commitments are consistently communicated. * Partner with local customer-facing teams and global execution teams to balance responsiveness with realistic technical, operational, and supply-chain capability. * Support a scalable customer-program operating model by applying consistent governance, templates, metrics, and lessons learned. **Who You Are (Basic Qualifications)** * Bachelor's degree in engineering, business, supply chain, or a related field, or equivalent relevant experience. * 5+ years of program or project management experience in a technical, engineered-product, electronics, interconnect, semiconductor, or manufacturing environment. * Demonstrated experience leading complex, cross-functional programs involving customer requirements, product development, and manufacturing execution. * Strong customer-facing communication, facilitation, negotiation, and expectation-management skills. * Ability to influence without direct authority and drive alignment across functions, sites, cultures, and organizational levels. * Proven ability to manage ambiguity, establish structure, identify risks, and drive timely decisions. * Working knowledge of product development / NPI processes, integrated schedules, risk management, change control, and executive reporting. * Professional proficiency in Mandarin Chinese and English for customer and global-team communication. * Ability to work across time zones and travel to customer, engineering, supplier, and manufacturing locations as business needs require. **What Will Put You Ahead** * Experience supporting a strategic global customer or key account in Taiwan. * Background in integrated solutions involving multiple product families, technologies, sites, or business units. * Experience with high-power, data-center, server, networking, connector, cable-assembly, busbar, or related electromechanical products. * Experience leading programs from early customer engagement through qualification, industrialization, and volume ramp. * Familiarity with structured PDP / NPI stage-gate frameworks and customer-specific qualification processes. * PMP, PgMP, Agile, Lean, or Six Sigma certification. **Success Measures** * Clear and timely conversion of customer opportunities into executable, approved program plans. * Predictable delivery against customer commitments for scope, timing, quality, cost, and launch readiness. * Early identification and closure of requirement gaps, risks, dependencies, and decisions. * Effective cross-functional and cross-site alignment with transparent ownership and escalation. * High-quality customer communication and disciplined management of changes and expectations **Who We Are** At Koch, employees are empowered to do what they do best to make life better. Learn how our business philosophy helps employees unleash their potential while creating value for themselves and the company. Additionally, everyone has individual work and personal needs. We seek to enable the best work environment that helps you and the business work together to produce superior results.",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502922798",
-   "title": "Operations Design Specialist",
-   "company": "Omterra",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "strategy and operations"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502934712",
-   "title": "Associate, Taipei",
-   "company": "Business Sweden",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "**Do you have experience in management consulting or strategic analysis and enjoy helping clients grow internationally? Would you like to work at the intersection of business and diplomacy, engaging with business leaders and public-sector decision-makers? Are you analytical, commercially minded and motivated by turning insights into action? Join our Taipei team as an Associate.** As part of Business Sweden’s APAC team, our Taipei office plays an important role in supporting Swedish companies looking to grow and strengthen their presence in Taiwan and the wider Asia-Pacific region. Working closely with colleagues across our global network, we combine local market expertise with strategic advisory services and hands-on business development support. Our work covers areas such as market entry and expansion, growth strategy, business development, supply chain, and customer and partner acquisition. We help Swedish companies identify business opportunities, navigate the Taiwanese market, and build strong relationships with local stakeholders. We are now looking for an Associate to join our Taipei team. As an Associate, you will work as part of project teams supporting Swedish companies with their international growth. Your work will include: * Conducting market, competitor and company analysis * Supporting customer, partner and stakeholder interviews * Developing insights and strategic recommendations for clients * Preparing client presentations, workshops and project deliverables * Supporting market entry, growth and commercial development projects * Helping identify and develop potential customers, partners and business opportunities * Working closely with colleagues across Business Sweden’s international network The role offers broad exposure across industries, clients and types of assignments, with the opportunity to combine strategic analysis with hands-on business development in an international environment. The role is based in **Taipei** , but you will work with our teams and clients around the world as required. We apply probationary employment in all applicable positions. Skills & Requirements **Core competencies and collaborative skills** * Demonstrate commitment, honesty, and accountability in tasks. * Provide support and take ownership to ensure high quality delivery on time. * Collaborate effectively to achieve good results with a positive can-do attitude. * Contribute to team spirit and transparent communication. * A problem solver who easily adapts to new ways of working. * Voice your own ideas and share opinions. Show appreciation for different perspectives. **Formal requirements** * Master’s degree in Business Administration, Engineering, or a related field. * 1–3 years of relevant professional experience, preferably in management consulting, an in-house strategy team or a similar analytical business role * Prior experience in consulting or advisory roles with exposure to market analysis, client management or project delivery is highly valued. * Demonstrated experience in sales and marketing activities. * Results-oriented, analytical, and adaptable in a fast-paced environment. * Strong interpersonal and teamwork skills, with the ability to take on new challenges. * A high level of proficiency in both written and spoken ***English and Mandarin*** is a requirement. **Does this describe you?** Please submit your CV in English as soon as possible as we will be screening applications on a rolling basis. Your application will be handled confidentially.",
-   "keywords": [
-    "strategy and operations",
-    "經營企劃",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495013646",
-   "title": "Integration Engineer-SDU 2",
-   "company": "Ericsson",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502337865",
-   "title": "Business Analyst",
-   "company": "Ampstek",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502462811",
-   "title": "Technical Product Manager",
-   "company": "美好證券 Good Finance",
-   "location": "Zhongshan District, Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "**Tech Product Manager** At Good Finance, we are committed to empowering individuals to turn their visions into reality, creating greater value and a better future for society. Driven by a passion for financial technology, we aim to be a trusted force that helps people achieve their dreams. By focusing on professionalism and precision, we transform our expertise into meaningful, long-term support for our clients. Unlike traditional financial institutions, Good Finance offers a distinctive environment that prioritizes innovative solutions while maintaining the highest ethical standards. Our Technology Product Division is the engine of our creativity, and as a Tech Product Manager, you will not just imagine a better financial future—you will build it. We are looking for a partner to bridge the gap between business, design, and technology, redefining what is possible in finance. We believe in continuous learning, open knowledge-sharing, and constant optimization of our products and services. Together, we strive to provide secure, reliable financial solutions and help our clients live better, more confident lives. **Position Overview** We are seeking a curious, passionate, and experienced Tech Product Manager to lead the development of world-class fintech tools. In this role, you will stand at the intersection of business strategy and user experience, analyzing market trends and competitive landscapes to craft a compelling product vision. You will identify strategic opportunities and propose innovative concepts that not only meet evolving market needs but also empower our clients to make smarter financial decisions. Working intimately with cross-functional partners—including design, engineering, data, and compliance teams—you will drive the entire product lifecycle from concept to launch. You will be responsible for translating abstract ideas into detailed Product Requirement Documents (PRDs) and user flows, ensuring technical feasibility without compromising on usability. Your ability to coordinate across legal, operations, and risk departments will be crucial in delivering high-quality solutions that align with our business goals and regulatory frameworks. As a product champion, you will foster a culture of data-driven innovation. You will leverage user behavior data and collaborate with data scientists to apply AI and machine learning, optimizing conversion funnels and delivering personalized experiences. Your \"challenger mindset\" will encourage the team to question the status quo, ensuring that our products remain compliant, secure, and deeply human-centered in a rapidly changing digital landscape. **Key Responsibilities** * **Product Strategy:** Analyze financial market trends, user behavior, and competitive landscapes to craft a compelling product vision and roadmap. * **Design & Documentation:** Create and maintain detailed Product Requirement Documents (PRDs), feature specs, workflows, and UX/UI wireframes. * **Cross-Functional Leadership:** Coordinate across design, engineering, legal, finance, operations, and risk teams to ensure product feasibility and alignment with business goals. * **Lifecycle Management:** Drive the entire product lifecycle—from concept and development to testing, launch, and continuous iteration. * **Data-Driven Optimization:** Leverage data on user behavior and conversion funnels to continuously optimize the user experience; work with data scientists to apply AI/ML for smarter risk management and personalization. * **Regulatory Compliance:** Partner with internal compliance teams and regulators to ensure products adhere to financial regulations (AML, KYC, data privacy) and navigate the legal landscape confidently. **What You’ll Gain** * Be part of an open, warm, and curious team that values shared growth. * Room to explore, innovate, and experiment in the Fintech Product domain. * Contribute to building a trustworthy, user-centered financial ecosystem. * Gain exposure to the intersection of AI, finance, and design, seeing how technology creates better lives. **Qualifications** * Bachelor's degree in Information Systems, Computer Science, Design, or a related field. * 5+ years of experience in fintech product management. * Solid technical literacy; capable of discussing implementation details with web, mobile, and backend engineers. * Strong communication skills across all levels, with the ability to translate technical ideas for non-technical audiences. * Experience in customer-centric design and data-driven product development. * Understanding of financial regulations (AML, KYC) and compliance requirements. * Skilled in business analysis, process optimization, and agile project management. * *Preferred:* Exposure to AI and its application in fintech products. * A challenger mindset—ready to question the status quo and propose bold, better solutions.",
-   "keywords": [
-    "digital transformation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502507236",
-   "title": "士林｜資料工程師",
-   "company": "Inventec",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "* Databricks 平台維運與開發： 運用 Databricks Workflows 建立與維護自動化數據管線，確保資料每日準時產出。 * 核心 ETL 流程開發： 負責資料的提取、清洗與轉換（ETL），將內部系統資料導入 Databricks 中進行結構化處理。 * 多源系統數據對接： 協助規劃並執行公司內部多元系統（如 ERP, CRM 等）串接到 Databricks 的路徑，解決資料導入的技術痛點。 * 數據架構實作： 實踐 Medallion Architecture (Bronze/Silver/Gold) 架構，優化數據儲存品質。 * Genie AI 應用： 探索如何利用 Databricks 內建的 AI 工具，提升內部數據分析的自動化程度。 * 數據服務平台整合 (輔助)： 維護現有穩定運行的數據管理介面。",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4443509901",
-   "title": "Staff Applications Engineer",
-   "company": "Onto Innovation",
-   "location": "Hsinchu Metropolitan Area",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503734734",
-   "title": "Supply Chain Decision Scientist",
-   "company": "HP",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503968449",
-   "title": "EC KA",
-   "company": "Adecco",
-   "location": "Taipei–Keelung Metropolitan area",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "【Client Description】 全球知名日系消費品集團，台灣團隊規模超過300人，組織穩健且持續擴編。 重視數據分析、消費者研究及品牌經營能力，提供完整培訓與跨品牌輪調機會，對於希望長期累積品牌管理與產品開發經驗的人來說，是相當具有發展性的企業。 【Candidate Profile】 * 具備FMCG 3-5年經驗 * 熟悉 EC 平台操作與商業邏輯 * 具數據敏感度 【Responsibilities】 **電商通路策略規劃** * 規劃各大電商平台年度、季度及檔期策略 * 與平台窗口討論曝光資源、首頁版位、檔期活動 * 確保品牌在重要檔期（618、雙11、雙12等）的成長表現 **生意與數據分析** * 分析銷售數據、品類趨勢及消費者購買行為 * 追蹤各SKU表現、轉換率及流量成效 * 根據數據提出價格、組合包及促銷策略建議 **Trade Marketing規劃** * 規劃促銷活動、贈品機制及會員經營方案 * 協助品牌團隊把行銷活動轉換成實際銷售成果 * 追蹤投資報酬率（ROI）與活動成效 ﻿#Adecco TWSMCG",
-   "keywords": [
-    "經營企劃",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502045889",
-   "title": "品類企劃專員（食品team)",
-   "company": "悠旅生活事業(Starbucks Taiwan)",
-   "location": "Xinyi District, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "工作內容 1. 品類經營與商業分析： 分析商品銷售、營收、毛利及市場趨勢，發掘品類成長機會，提出具體商業策略與改善方案。 2. 商品企劃與開發： 負責新品從市場洞察、概念發想、產品開發、定價到上市的完整流程。 3. 品牌與商品策略： 結合消費者需求、品牌定位及商業目標，規劃商品組合、上市策略與行銷活動。 4. 專案管理與跨部門合作： 整合研發、採購、供應鏈及營運等團隊資源，確保商品開發與上市順利執行。 條件要求 工作經歷:3年以上 學歷要求:大學 科系要求:市場行銷相關 語文條件: 英文 -- 聽 /中等、說 /中等、讀 /中等、寫 /中等 擅長工具: Excel、Outlook、PowerPoint、Word、Adobe Acrobat 工作技能 提案與簡報技巧、異業合作規劃與執行、行銷宣傳預算編製與控管、數據分析、市場調查企劃與執行、市場調查資料分析與報告撰寫、市場趨勢分析 其他條件 1. 具備 3 年以上食品、FMCG、零售或連鎖餐飲相關商品開發、品牌管理或品類管理經驗。 2. 具備優秀的商業敏感度與數據分析能力，能從數據發現問題，提出具體且可執行的商業建議。 3. 熟悉商品開發及上市流程，具備市場洞察、商品策略與專案管理能力。 4. 具備良好的邏輯思考、問題解決及跨部門溝通能力，能獨立推動專案。 加分條件（Preferred Qualifications） \\* 具備 Food Retail 相關經驗，如便利商店、連鎖咖啡、連鎖餐飲或超市。 \\* 熟悉商品損益、毛利分析、SKU 管理及數據分析。 \\* 具備良好的英文溝通能力。",
-   "keywords": [
-    "經營企劃",
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503930805",
-   "title": "Business Development Manager",
-   "company": "Thermo Fisher Scientific",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "**Work Schedule** Standard (Mon-Fri) **Environmental Conditions** Office DESCRIPTION: Join our team at Thermo Fisher Scientific where you'll contribute to business growth and strategic partnerships across key markets. As Sales Development Manager, you'll identify opportunities while building strong relationships with customers in sectors including pharmaceuticals, biotechnology, semiconductors, and academic research. You'll develop and implement comprehensive market strategies, coordinate cross-functional initiatives, and provide solutions that help our customers make the world healthier, cleaner and safer. This role offers the opportunity to work with advanced scientific technologies while collaborating with colleagues across our organization. Position Purpose * Identify and develop high-impact growth opportunities that require capabilities across multiple Thermo Fisher Scientific divisions. * Serve as the enterprise business development leader and cross-division orchestrator, connecting customer priorities with Thermo Fisher capabilities to create differentiated One Thermo Fisher value propositions. * Lead strategic opportunities from early identification through internal alignment, solution development, executive engagement, commercial strategy, and opportunity conversion. Key Responsibilities * Strategic Business Development * Identify and develop high-value growth opportunities across strategic customers, industries, applications, and emerging markets, with emphasis on complex and cross-divisional opportunities. * Support the development of a five-year STRAP plan for Taiwan to accelerate sustainable growth. * Translate customer strategies, investment priorities, technology roadmaps, research programs, and unmet needs into qualified business opportunities and strategic business cases. * Build and manage a portfolio of strategic opportunities from concept through customer engagement, solution development, commercial alignment, and conversion. * Cross-Division/Corporate Opportunity Development * Proactively identify opportunities that require products, technologies, services, or expertise from multiple Thermo Fisher divisions. * Bring together division leaders, commercial teams, technical experts, marketing, applications, and service around a common customer opportunity and shared business objective. * Establish clear roles, ownership, contribution models, and execution plans while resolving gaps, overlaps, and internal barriers. * One Thermo Fisher Value Proposition * Lead the development of integrated customer value propositions that combine Thermo Fisher technologies, workflows, services, expertise, and commercial capabilities. * Shift customer engagement from individual products toward complete workflows, enterprise solutions, and strategic outcomes, articulating Why Thermo Fisher, Why Together, Why Now, and What Unique Value We Enable. * Quantify and differentiate customer value through productivity, workflow efficiency, quality, speed, scientific capability, cost optimization, risk reduction, and strategic impact. * Cross-Division Engagement & Alignment * Act as the neutral enterprise orchestrator, creating alignment across divisions around customer priorities, strategic opportunities, competitive positioning, and proposed solutions. * Facilitate cross-divisional strategy discussions, establish shared success criteria, and address ownership gaps, competing priorities, or execution barriers. * Ensure Thermo Fisher presents one coordinated customer strategy by connecting Taiwan, regional, and global capabilities where required. * Strategic Customer Opportunity Creation * Engage senior customer stakeholders to understand long-term priorities, investment plans, workflows, strategic programs, and future capability requirements. * Identify white-space opportunities beyond existing product discussions where Thermo Fisher can expand its strategic relevance and share of customer. * Convert customer priorities into defined cross-divisional opportunities, multi-year growth roadmaps, and executive engagement plans. * Enterprise Solution & Workflow Development * Map Thermo Fisher capabilities against the customer’s complete workflow, strategic objective, or business challenge to identify opportunities for integrated solutions. * Partner with technical and commercial teams to combine capabilities across divisions and address gaps through internal capabilities, partnerships, or new business models. * Develop repeatable enterprise solution frameworks and commercial models that can be scaled across strategic accounts and market segments. * Strategic Partnership Development * Identify strategic partners that strengthen Thermo Fisher’s ability to access markets, complete workflows, develop differentiated solutions, or accelerate opportunity conversion. * Establish outcome-driven partnerships with customers, research institutions, government organizations, technology providers, and ecosystem stakeholders. * Link partnerships directly to measurable business outcomes, including market development, capability enhancement, strategic pipeline, and revenue creation. * Market & Opportunity Intelligence * Monitor customer investments, emerging applications, technology trends, industry developments, government initiatives, and competitive activities to identify future growth opportunities. * Translate market intelligence and early customer signals into specific business-development hypotheses and cross-divisional opportunity maps. * Provide leadership with actionable recommendations on where Thermo Fisher should engage, invest, partner, or develop new value propositions. * Opportunity Governance & Execution * Establish disciplined governance for major strategic opportunities, including objectives, participating divisions, sponsors, owners, milestones, dependencies, and next actions. * Conduct regular cross-divisional reviews, track opportunities from creation through commercial conversion, and escalate barriers requiring leadership intervention. * Capture lessons learned and replicate successful cross-divisional business-development models across customers, segments, and strategic markets. Role Mission: Identify high-value strategic opportunities, align Thermo Fisher capabilities across divisions, and convert them into differentiated One Thermo Fisher value propositions that create measurable customer value and incremental business growth. REQUIREMENTS: * Master’s degree in Life Sciences, Chemistry, Engineering, Business, or a related field, with 8+ years of relevant sales, strategic business development, or commercial experience in life sciences, analytical instrumentation, healthcare, or related industries. * Demonstrated success in developing and executing strategic business development and growth plans, identifying new opportunities, building qualified pipelines, and delivering measurable revenue growth. * Proven ability to lead complex, cross-divisional and cross-functional opportunities, aligning commercial, technical, marketing, service, and leadership stakeholders around shared customer objectives and a One Thermo Fisher value proposition. * Strong understanding of customer workflows, applications, scientific technologies, market dynamics, and laboratory operations, with the ability to translate customer strategic priorities into integrated business opportunities. * Excellence in establishing and maintaining senior-level customer relationships, including key decision-makers, influencers, strategic partners, and executive stakeholders. * Strong strategic thinking, commercial acumen, analytical, and problem-solving capabilities, with the ability to develop compelling business cases, opportunity strategies, and differentiated value propositions. * Advanced communication, executive presentation, influencing, and negotiation skills, with the ability to simplify complex concepts and gain alignment across diverse internal and external stakeholders. * Demonstrated abil",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502072553",
-   "title": "JC0330-市場研究資深管理師",
-   "company": "WNC Corporation",
-   "location": "Hsinchu County, Taiwan, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502909819",
-   "title": "Assistant Brand Manager Marketing",
-   "company": "喬山健康科技股份有限公司",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "【Responsibilities】 1、Joint GTM Planning & Execution: Partner with subsidiaries to co-develop and execute Go-to-Market (GTM) strategies. Ensure HQ direction is seamlessly integrated into local marketing plans to drive tangible business results. 2、Business Intelligence: Leverage AI tools to synthesize performance data. Transform metrics into practical solutions and conduct rapid competitor benchmarking to support decision-making. 3、E-Commerce & Performance Partnership: Act as the Strategic Partner for local EC & Digital Marketing. Diagnose funnel gaps and provide high-conversion assets and data-backed guidelines to solve local performance bottlenecks. 4、Full-Funnel Strategic Alignment: Bridge the gap between Brand Awareness and Sales Conversion. Coordinate across HQ and subsidiary teams (Product,Sales, Marketing) to ensure a unified and consistent global brand message. 5、Global Best Practice Scaling: Identify and \"re-engineer\" high-performing local campaigns for global deployment. Act as the hub for innovative EC strategies, ensuring winning tactics are shared and scaled across all markets. 【Requirements】 1、Experience: 8+ years in Brand, Digital, or EC marketing. Experience in a regional or HQ role is highly preferred. 2、Skills: Deep understanding of Performance Marketing (GA4, Ads) and Omnichannel E-commerce operations. 3、Language: Professional English proficiency is mandatory for international collaboration and reporting. 4、AI Proficiency: Expert at leveraging AI tools for business analysis, reporting, and market research.",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502915750",
-   "title": "Assistant Product Manager",
-   "company": "Unilever",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "*Earlier this year, Unilever announced an agreement to combine its Foods business with McCormick & Company, creating a scaled global flavour powerhouse. The proposed combination would bring together iconic Foods brands, including Hellmann’s and Knorr, with McCormick’s portfolio to create a global leader across spices, seasonings, condiments and complementary food categories, supported by strong retail and foodservice platforms. McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands. The transaction remains subject to regulatory approvals and other customary closing conditions, with completion estimated for mid-2027* **Job Purpose** *Drive long-term brand growth in the Taiwan market by developing and executing consumer-centric brand strategies and integrated marketing communications. This role focuses on strengthening brand equity, building consumer preference, and creating meaningful brand experiences* *This is a Taiwan-based position requiring a successful candidate to work in Taiwan. We kindly encourage applicants to consider this requirement before applying* **Key Responsibilities** * Brand Strategy & Planning: Develop and execute annual brand strategies and marketing plans to strengthen brand positioning, differentiation, and long-term brand equity * Consumer & Market Insights: Analyze consumer behavior, market trends, and competitive dynamics to uncover insights and translate them into actionable brand-building opportunities * Brand Communication & Storytelling: Develop compelling brand communication strategies, creative concepts, and messaging to ensure consistent brand identity and meaningful consumer connections * Integrated Marketing Campaigns: Lead end-to-end planning and execution of consumer-facing campaigns across digital, social media, traditional media, PR, and influencer marketing to enhance brand awareness and engagement * Innovation & Product Launches: Collaborate with cross-functional teams to develop consumer propositions, product positioning, and communication plans for new product launches and brand innovations * Brand Performance Management: Monitor brand health, consumer perception, and campaign effectiveness to evaluate marketing impact and continuously optimize brand-building initiatives * Budget & Stakeholder Management: Manage brand marketing budgets and agency partnerships while collaborating with regional teams and internal stakeholders to ensure effective execution of brand strategies **Required Qualifications** * Bachelor’s degree or above in Marketing, Business Administration, or a related field * Minimum 5 years of brand management or consumer marketing experience in the FMCG industry; food category experience is highly preferred * Proven experience in brand strategy, integrated marketing communications, and consumer-centric campaigns, with strong creative judgment and strategic thinking * Strong analytical, project management, and stakeholder management skills, with the ability to independently lead marketing initiatives in a fast-paced environment * Fluency in both Mandarin Chinese and English, with excellent written and verbal communication skills We welcome applicants from all walks of life and are committed to creating an environment where everyone can thrive/succeed. All applicants will receive fair and respectful consideration, and we actively support the growth and development of every employee. We are committed to making reasonable adjustments to provide a positive, barrier-free recruitment journey. Should you require additional information or reasonable adjustments to allow you to present your best self during this process, please contact your Talent Partner. Unilever is an organisation committed to equity, inclusion and diversity to drive our business results and create a better future, every day, for our diverse employees, global consumers, partners, and communities. We believe a diverse workforce allows us to match our growth ambitions and drive inclusion across the business. At Unilever we are interested in every individual bringing their ‘Whole Self’ to work and this includes you! Thus if you require any support or access requirements, we encourage you to advise us at the time of your application so that we can support you through your recruitment journey.",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502084861",
-   "title": "Business Development Manager - Taiwan",
-   "company": "Kraft Heinz",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502030000",
-   "title": "Product Manager",
-   "company": "Applied Materials Taiwan",
-   "location": "Hsinchu City, Taiwan, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503493073",
-   "title": "Ecosystem Marketing - Robotics & Physical AI (Embedded/ 林口園區)",
-   "company": "Advantech",
-   "location": "Linkou District, New Taipei City, Taiwan",
-   "datePosted": "2026-12-17",
-   "salary": "None-None",
-   "jd": "研華近年積極布局機器人與實體 AI（Physical AI）市場，發展搭載 NVIDIA、Qualcomm、Intel 等運算平台的機器人控制器與邊緣 AI 系統，服務全球機器人製造商、系統整合商及終端使用者。透過與晶片原廠、感測器廠商、軟體夥伴及全球各區域團隊的緊密合作，共同建構機器人生態系，加速創新技術與產業應用的落地。 我們期待具備產品思維、技術理解力及市場洞察力的您加入研華的行銷團隊，負責全球機器人生態系發展與市場推廣。您將整合研華的硬體平台與生態系夥伴的軟體、演算法及感測器技術，形成具市場價值的整體解決方案，並透過國內外展會、論壇、公開演講、媒體及夥伴聯合行銷，傳遞產品與技術價值，提升研華在機器人與實體 AI 領域的品牌影響力，創造更多潛在合作與市場機會。 本職位結合產品策略、解決方案定位、生態系行銷及技術推廣，並與 Robotics BDM、Robotics Marcom 緊密協作，主導產品上市行銷、夥伴聯合市場推廣（Joint GTM）及對外技術交流，將生態系合作成果轉化為具體的市場價值，共同拓展研華在全球機器人與實體 AI 市場的發展機會。 **主要工作內容** **產品定位與行銷規劃** * 負責機器人控制器與邊緣 AI 產品的市場定位，包括目標客戶、產品賣點和與競品的差異，並規劃產品上市的行銷做法。 * 把技術規格整理成客戶容易理解的說明，例如 Jetson Thor / IGX 的運算能力、即時控制和感測器整合，並針對工程師、產品經理和主管等不同對象，調整說明方式。 * 與產品經理、研發和 Robotics BDM 合作，整理市場、客戶與夥伴的意見，作為產品規劃與行銷工作的參考。 **夥伴聯合行銷** * 配合 Robotics BDM，與 NVIDIA、Intel、AMD、Qualcomm 等，以及感測器夥伴、軟體夥伴建立關係，並規劃聯合行銷活動、產品上市宣傳和聯合演講。 * 夥伴建立與商務條件由 BDM 負責，本職位負責夥伴行銷。在 BDM 建立夥伴關係後，協助規劃聯合行銷，介紹感測器、演算法與軟體夥伴和研華產品的搭配方式。 * 與 BDM、產品經理和夥伴一起整理聯合解決方案的介紹內容，例如 AMR、人形機器人、機器手臂、巡檢與物流機器人等應用。 * 追蹤聯合行銷活動的參加人數與反應，並把夥伴和市場的意見回報給產品部門。 **對外演講** * 代表研華參加國內外機器人與邊緣運算展會、論壇和研討會，例如 Automation Taipei / TAIROS、COMPUTEX、TIMTOS，以及媒體和協會舉辦的活動，擔任講者介紹研華的產品與看法。 * 依聽眾不同調整演講內容，包括工程師、產品經理、主管和媒體。需要能把技術講清楚，並回答現場問題與媒體提問。 * 規劃與晶片廠商、ISV 和機器人廠商的聯合演講與產品展示。 * 分析演講場次、聽眾人數與背景、媒體報導和後續客戶名單，作為成效參考。 **內容與活動協作** * 提出內容需求並確認內容方向，包括簡報、解決方案介紹、白皮書、技術文章、影片、產品展示和客戶案例，並與 Product Marcom 協作產出內容。 * 與BDM與Product Marcom協作規劃行銷活動的主題與議程，包括展會、夥伴活動和線上研討會，並進行跨部門人力與資源整合，活動取得的客戶名單整理後交給 BDM 與業務團隊。 **市場資訊與跨部門合作** * 留意機器人與實體 AI 的市場變化、晶片廠商的新產品和競品動態，整理後提供給產品與行銷團隊參考。 * 把演講內容、行銷素材和活動成果分享給全球各區域團隊使用。 * 主要合作對象包括 Robotics BDM、產品經理、研發、FAE、業務和 Product Marcom。 **必要條件** * 學歷：大學以上，工程、商管或行銷相關科系。具工程背景、能與研發和 FAE 討論技術問題者尤佳。 * 經驗：8年以上 B2B 產品行銷、夥伴行銷、產品管理或業務開發經驗。具機器人、實體 AI、邊緣 AI 或工業自動化經驗者優先。 * 演講能力：有公開演講經驗，能用中文和英文在展會、論壇與研討會演講，說明產品與技術，並回答聽眾提問。 * 行銷企劃：做過產品上市宣傳、聯合行銷活動或演講企劃，能獨立規劃行銷工作。 * 技術理解：了解邊緣 AI 平台、機器人系統和常見感測器與介面的基本概念，例如 NVIDIA Jetson、相機、LiDAR、EtherCAT、ROS 2。不需寫程式，但要能和工程師與客戶的技術人員溝通。 * 跨部門整合能力：能彙整產品經理、研發、FAE、BDM、Product Marcom 與業務等不同部門的資訊，整理成清楚的重點與結論，並協調各部門完成行銷企劃、演講與活動。 * 語文能力：英文聽說讀寫流利，建議 TOEIC 700 分以上或同等程度。 * 出差：須視情況需配合出差。 **加分條件** * 曾在晶片或平台廠商、或其夥伴公司工作，熟悉夥伴計畫與聯合行銷做法。 * 熟悉 NVIDIA Jetson Thor / IGX、Isaac，或有人形機器人、AMR / AGV、機器手臂、工業自動化等相關經驗，或有演講紀錄與媒體關係。 * 具備日文、韓文、德文等第二外語。",
+   "salary": "70.0-200.0 USD",
+   "jd": "Full-time * Hybrid * Active AI/ML Engineer micro1 is hiring an AI/ML Engineer to build secure, scalable, production-grade artificial intelligence and machine learning systems for mission-critical government initiatives and micro1's proprietary AI infrastructure. The role focuses on large language models, retrieval-augmented generation, multi-agent orchestration, secure cloud environments, data pipelines, APIs, and modern AI engineering practices. Application source and hiring organization This listing is hosted on Micro1's application platform. The platform is not necessarily the hiring employer. Farooq77 does not infer an employer name from the application domain; check the original listing for the employer identity, eligibility, compensation, and project terms. Salary USD70 - USD200 / hour Department AI & Machine Learning Engineering **Experience** Experienced Curated by Farooq77 Jobs Role fit snapshot Engagement Full-time hybrid | micro1 application platform Experience Recorded experience: Experienced Core expertise AI & Machine Learning Engineering | Artificial Intelligence | Machine Learning | Large Language Models Named tools Python | AWS Listing dates Posted 2026-08-26 | Employer closing date not confirmed Compensation Recorded compensation: $70-$200/hour Independent candidate guidance * Farooq77 What this Micro1 role really calls for The strongest evidence connects implementation choices to correctness, maintainability, testing, security, and reproducibility. Listing a language or framework alone does not show how you solve engineering problems. The work described in this listing * Design, implement, and optimize production-grade AI and machine learning models using LLMs, RAG, and prompt engineering. * Develop and orchestrate multi-agent systems using frameworks such as LangGraph and LangChain. * Integrate and deploy AI solutions in secure cloud environments, including AWS GovCloud, Google GovCloud, Azure IL5+, Vertex AI, and AWS Bedrock. **Requirements To Check Against Your Experience** * Proficiency in Python for AI and machine learning development. * Experience developing REST APIs and integrating software development kits. * Hands-on production experience with large language models, RAG systems, and prompt engineering. * Familiarity with multi-agent orchestration, tool use, LangGraph, and LangChain. Prove engineering quality, not just familiarity with a stack Prepare a small, non-confidential code sample or project walkthrough. Explain the problem, design trade-offs, tests, edge cases, and how you would diagnose a failure. This is Farooq77’s independent interpretation of the published role details, not a statement from Micro1 or a guarantee about its screening process. Confirm project scope, eligibility, compensation, workload, assessment steps, and current availability on the original application page. **Responsibilities** * Design, implement, and optimize production-grade AI and machine learning models using LLMs, RAG, and prompt engineering. * Develop and orchestrate multi-agent systems using frameworks such as LangGraph and LangChain. * Integrate and deploy AI solutions in secure cloud environments, including AWS GovCloud, Google GovCloud, Azure IL5+, Vertex AI, and AWS Bedrock. * Build robust data pipelines, manage ETL processes, and develop metadata catalogs and ontologies for AI training and inference. * Create and maintain REST APIs and SDK integrations for reliable data and model interactions. * Collaborate with product, security, and engineering teams to deliver secure and scalable systems using modern DevOps and CI/CD practices. * Document technical decisions and communicate complex AI and engineering concepts clearly to technical and non-technical stakeholders. **Skills** PythonArtificial IntelligenceMachine LearningLarge Language ModelsLLMsRetrieval-Augmented GenerationRAGPrompt EngineeringMulti-Agent SystemsAgentic AILangGraphLangChainAWSAWS GovCloudGoogle GovCloudAzureVertex AIAWS BedrockData PipelinesETLREST APIsSDK IntegrationMetadata CatalogsOntologiesCI/CDSecure CodingDevOps **Requirements** * Proficiency in Python for AI and machine learning development. * Experience developing REST APIs and integrating software development kits. * Hands-on production experience with large language models, RAG systems, and prompt engineering. * Familiarity with multi-agent orchestration, tool use, LangGraph, and LangChain. * Strong understanding of cloud AI services and secure environments such as AWS GovCloud, Google GovCloud, Azure IL5+, Vertex AI, and AWS Bedrock. * Experience building and maintaining data pipelines, ETL processes, ontologies, and metadata catalogs. * Strong understanding of secure coding practices and modern DevOps workflows, including CI/CD pipelines. * Exceptional written and verbal communication skills for technical collaboration and documentation. * Experience with AI and agentic platforms such as Anthropic for Gov, OpenAI Enterprise, Gemini Enterprise, or Grok Enterprise is preferred. * Knowledge of metadata catalog platforms, MCP, and advanced API development techniques is advantageous. * Prior exposure to government or highly regulated cloud environments and compliance standards is preferred. **Benefits** * Full-time AI and machine learning engineering opportunity. * Opportunity to contribute to mission-critical government AI initiatives. * Work on micro1's proprietary AI infrastructure and advanced agentic AI systems. * Hands-on work with frontier LLM, RAG, and multi-agent technologies. * Experience deploying AI systems across secure and government-focused cloud environments. * Opportunity to collaborate with product, security, and engineering teams on production-grade AI systems. Before you apply * Confirm that your location is eligible for the role. * Confirm the employment or contract type. * Verify the current compensation at the official source. * Review the required skills and experience. * Check that the listing is still open before applying. * Never pay a fee to submit a job application. This listing is curated by Farooq77 and may originate from a third-party employer or platform. The application link may include referral or tracking parameters. The official application source is the final authority for role details, eligibility, compensation, and availability. Apply Now →",
    "keywords": [
     "AI導入"
    ]
