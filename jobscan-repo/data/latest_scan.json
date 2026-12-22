@@ -1,8 +1,8 @@
 {
- "merged_at": "2026-12-21T06:06:52Z",
+ "merged_at": "2026-12-22T07:02:45Z",
  "per_source": {
   "cake_new.json": {
-   "scanned_at": "2026-12-21T06:03:40.652Z",
+   "scanned_at": "2026-12-22T06:58:03.326Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
@@ -89,40 +89,40 @@
    }
   },
   "104_new.json": {
-   "scanned_at": "2026-12-21T06:05:22Z",
+   "scanned_at": "2026-12-22T06:59:45Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
-    "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
+    "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "經營企劃": "BLOCKED: HTTP 200, content-type=text/html",
     "營運管理": "BLOCKED: HTTP 200, content-type=text/html",
-    "數位轉型": "BLOCKED: HTTP 200, content-type=text/html",
-    "AI導入": "BLOCKED: HTTP 200, content-type=text/html",
+    "數位轉型": "BLOCKED: HTTP 403, content-type=text/html",
+    "AI導入": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "幕僚": "BLOCKED: HTTP 200, content-type=text/html",
-    "策略幕僚": "BLOCKED: HTTP 200, content-type=text/html",
+    "策略幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "business operations": "BLOCKED: HTTP 200, content-type=text/html"
    }
   },
   "jobspy_new.json": {
-   "scanned_at": "2026-12-21T06:06:52Z",
-   "total_listed": 62,
-   "new_count": 5,
+   "scanned_at": "2026-12-22T07:02:45Z",
+   "total_listed": 93,
+   "new_count": 27,
    "group_stats": {
-    "linkedin:business operations": 0,
+    "linkedin:business operations": 25,
     "indeed:business operations": 0,
-    "linkedin:chief of staff": 0,
-    "indeed:chief of staff": 1,
-    "linkedin:strategy and operations": 10,
+    "linkedin:chief of staff": 25,
+    "indeed:chief of staff": 0,
+    "linkedin:strategy and operations": 25,
     "indeed:strategy and operations": 0,
     "linkedin:digital transformation": 0,
-    "indeed:digital transformation": 4,
-    "linkedin:AI implementation": 20,
-    "indeed:AI implementation": 3,
+    "indeed:digital transformation": 2,
+    "linkedin:AI implementation": 25,
+    "indeed:AI implementation": 6,
     "linkedin:經營企劃": 25,
     "indeed:經營企劃": 0,
-    "linkedin:策略規劃": 10,
+    "linkedin:策略規劃": 25,
     "indeed:策略規劃": 1,
-    "linkedin:AI導入": 25,
+    "linkedin:AI導入": 20,
     "indeed:AI導入": 0
    }
   }
@@ -132,15 +132,253 @@
   "cake_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺",
   "104_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺"
  ],
- "new_count": 5,
+ "new_count": 27,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4477355709",
-   "title": "Software Engineer",
-   "company": "Brooks Automation",
+   "url": "https://www.linkedin.com/jobs/view/4504093728",
+   "title": "CEO Office & Transformation Team - Strategy & Transformation Expert",
+   "company": "Allianz Taiwan Life Insurance",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
+   "salary": "None-None",
+   "jd": "At Allianz Taiwan Life, we are proud to be recognized as one of the Best Workplaces in Taiwan 2025. As part of Allianz Group, one of the world’s leading insurance and asset management groups, we provide protection and retirement solutions that support customers in planning for their future. Would you like to join our team? We’re looking for someone to join our CEO Office & Transformation team and help move the business forward. If you enjoy working on strategic topics but also like getting things done, this role gives you the best of both worlds. The CEO Office & Transformation team ensures the company’s priorities translate into real outcomes. In this role, you will not only support but also actively manage key strategic programs and initiatives, working across the business to keep them on track and moving forward. You will coordinate with different teams, provide clear updates to senior leadership, and step in where needed to resolve issues or unblock progress. Acting as the link between strategy and execution, you help turn plans into results and drive our key priorities; Smart Growth, Productivity, and Resilience as part of our journey to become “Future Ready”. This role is a good fit for someone who enjoys bringing structure to complex topics. You should be able to understand business issues quickly, connect with different teams, and help senior leaders make decisions with clear and useful information while keeping momentum across the organization. Key Responsibilities  Support the tracking of our Future Ready Strategy; business priorities, including progress, risks, dependencies, and results  Follow up with stakeholders to make sure agreed actions are completed on time. Raise delivery risks and blockers when needed  Lead and drive cross-department projects  Support and coordinate cross-functional transformation initiatives such as Rapid Productivity  Facilitate Strategic Dialogues (SD) and Planning Dialogues (PD), including preparation, coordination and follow up  Prepare materials, analysis, insights, and presentations for senior leaders  Structure complex business topics into clear recommendations and next steps  Identify opportunities that align with our Future Ready strategy and key priorities  Work closely with business and functional teams to connect people, topics and actions Is this you?  6–10 years of experience in strategy, transformation, consulting, or business management  Strong problem-solving and structuring capabilities, with strong analytical and conceptual thinking  Good communication and stakeholder management skills  High sense of ownership with the ability to work independently and handle confidential matters  Strong PowerPoint skills and the ability to prepare clear presentations for senior leaders.  Experience in insurance or financial services is a plus  Fluent in English and Mandarin  Ability to work with a high degree of autonomy",
+   "keywords": [
+    "business operations",
+    "chief of staff",
+    "strategy and operations",
+    "經營企劃",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504584440",
+   "title": "General Manager - Logistics Industry",
+   "company": "Michael Page",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "* Full P&L ownership of a major express delivery business in Taiwan. * Lead network expansion, operational transformation and market growth. **About Our Client** My client is an established international express delivery and logistics company operating in a highly competitive, service-driven industry. The business is seeking an experienced General Manager to lead its Taiwan operations, with a strong focus on expanding market share, improving delivery network efficiency and driving sustainable profitability. This position requires a leader who understands the complexities of the express delivery industry, from first-mile collection and sorting hubs to transportation networks and last-mile delivery. The successful candidate will combine commercial leadership with hands-on operational expertise to strengthen the business's competitive position and long-term performance. **Job Description** Express Delivery Operations & Network Management * Lead end-to-end express delivery operations, covering pickup, sorting, transportation, distribution and last-mile delivery. * Optimise delivery network capacity, route efficiency, service coverage and operational productivity. * Improve delivery speed, service reliability and cost efficiency across the network. * Drive operational improvements through automation, digitalisation and process optimisation. * Strengthen operational risk management and ensure business continuity. Commercial Growth & P&L Leadership * Take full ownership of the Taiwan business's financial performance, including revenue, profitability, operating costs and market share. * Develop and execute business strategies to strengthen competitiveness in the express delivery market. * Identify opportunities to expand customer segments, delivery volumes and service offerings. * Balance commercial growth with network efficiency and sustainable profitability. * Monitor market trends, customer expectations and competitor developments to identify new growth opportunities. Customer & Stakeholder Management * Build and maintain relationships with key corporate customers, business partners and relevant external stakeholders. * Drive improvements in delivery performance, customer satisfaction and retention. * Strengthen the company's market presence and reputation for reliable express delivery services. Leadership & Organisational Development * Lead cross-functional teams across operations, commercial and corporate functions. * Establish clear performance targets and accountability throughout the organisation. * Develop management capabilities and build a strong leadership pipeline. * Foster a high-performance culture focused on operational excellence, customer service and commercial results. **The Successful Applicant** The ideal candidate is a commercially driven executive with extensive experience in express delivery, courier services or parcel distribution, combining strong operational knowledge with proven general management capabilities. * Minimum 10 years of experience in the express delivery, courier or logistics industry, with a strong preference for candidates from express parcel delivery businesses. * At least 5 years of senior leadership experience managing sizeable regional or country-level operations. * Proven full P&L management experience, with accountability for revenue growth, profitability and operating costs. * Strong understanding of express delivery networks, including pickup and delivery operations, sorting centres, transportation and last-mile distribution. * Demonstrated ability to improve network efficiency, delivery performance, service quality and cost productivity. * Experience managing cross-functional teams across operations, sales and supporting functions. * Strong commercial acumen and the ability to identify growth opportunities in competitive delivery markets. * Fluent Mandarin is mandatory. * Open to candidates based in Taiwan or Hong Kong, with the willingness to relocate to Taiwan. Nice to have * Leadership experience within established express delivery or courier companies. * Experience managing high-volume parcel delivery operations and geographically distributed networks. * Track record of network optimisation, operational transformation or productivity improvement. * Experience driving business expansion while maintaining operational efficiency and service quality. * Exposure to regional or international management environments. Leadership Attributes * Hands-on and results-oriented, with strong execution capabilities. * Able to balance strategic planning with day-to-day operational management. * Comfortable managing complex operations in a fast-paced, performance-driven environment. * Strong stakeholder management, communication and people leadership skills. * Adaptable, commercially minded and willing to take ownership of challenging business objectives. **What's On Offer** * Lead an established express delivery business with direct accountability for its financial and operational performance. * Shape the company's competitive positioning and growth strategy in Taiwan's express delivery market. * Drive improvements across delivery networks, sorting operations, transportation efficiency and last-mile performance. * Work closely with regional and group leadership while taking ownership of local business execution. * An opportunity for experienced express delivery leaders to take on a country-level general management position in Taiwan. **Quote job ref: JN-122026-7168648**",
+   "keywords": [
+    "business operations",
+    "strategy and operations",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504042690",
+   "title": "Head of Front Support Office Taiwan",
+   "company": "UBS",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "**Job Type** Full Time **Job Reference #** 346530BR **City** Taipei **Key Responsibilities** Do you want to lead the Taiwan Front Support Office and shape how we support Wealth Management day to day? Do you enjoy solving complex onboarding and KYC/CDD challenges by aligning Front Office with control and operations partners? We are looking for a Head of Front Support Office Taiwan to help us: * Lead the Front Support Office function in Taiwan * Oversee daily support for the Wealth Management business * Partner with Front Office and key stakeholders to resolve issues quickly * Keep client activities moving * Oversee client onboarding and KYC delivery * Ensure high quality, timely execution, and clear ownership of outcomes **The team** In our Taiwan Front Support Office team, we provide day-to-day operational and onboarding support to the Wealth Management business. We focus on delivering high-quality, timely client onboarding and KYC outcomes while maintaining strong risk and control standards. You will work closely with Front Office and partners across Business Risk, Compliance, Financial Crime Prevention, and Operations, and help drive process and system changes that improve efficiency and the client experience. **Your Skills And Experience** To succeed in this role, you bring: * Strong Wealth Management background, ideally with exposure to front support, onboarding, KYC, or business management * Deep knowledge of AML/KYC requirements, regulatory expectations, and operational control frameworks * Proven track record influencing Front Office and control/support functions to achieve timely, high-quality outcomes * Strong risk awareness and sound judgment, including the ability to manage and escalate complex issues appropriately * Demonstrated leadership and people-management capability, with a focus on service standards and risk culture * Ability to manage multiple priorities while supporting time-sensitive business and regulatory deliverables * Business-fluent English and Chinese **About Us** UBS is a leading and truly global wealth manager and the leading universal bank in Switzerland. We also provide diversified asset management solutions and focused investment banking capabilities. Headquartered in Zurich, Switzerland, UBS is present in more than 50 markets around the globe. We know that great work is never done alone. That is why we place collaboration at the heart of everything we do. Because together, We are more than ourselves. Want to find out more? Visit ubs.com/careers. **Join us** At UBS, we know that its our people, with their diverse skills, experiences and backgrounds, who drive our ongoing success. We are dedicated to our craft and passionate about putting our people first, with new challenges, a supportive team, opportunities to grow and flexible working options when possible. Our inclusive culture brings out the best in our employees, wherever they are on their career journey. And we use artificial intelligence (AI) to work smarter and more efficiently. We also recognize that great work is never done alone. That is why collaboration is at the heart of everything we do. Because together, We are more than ourselves. We are committed to disability inclusion and if you need reasonable accommodation/adjustments throughout our recruitment process, you can always contact us. **Contact Details** UBS Business Solutions SA UBS Recruiting **Disclaimer / Policy statements** UBS is an Equal Opportunity Employer. We respect and seek to empower each individual and support the diverse cultures, perspectives, skills and experiences within our workforce.",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504591207",
+   "title": "C00520 業務助理管理師",
+   "company": "WNC Corporation",
    "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "*We are a leading company in the wireless broadband communications industry looking for talented professionals with a winning attitude.* **Job Description** * Assist the sales team in handling freight quotations, customer order reception, and scheduling to ensure order information is accurate and error-free. - Coordinate with manufacturing and logistics departments regarding material status and production scheduling, track product shipment progress, and promptly handle shipment and inventory anomalies. - Responsible for processing product sales cash flow and return cash flow, arranging sample and mass production shipments, and preparing related shipping documents and customized serial number reports. - Apply for, maintain, and update customer basic information to ensure data accuracy, and assist in tracking customer credit status and accounts receivable collection. - Consolidate customer forecast demands (FCST) and accurately input them into the MRP system to facilitate smooth material preparation and production. - Assist with internal sales operations within BG/BU, provide after-sales related reports (such as royalty reports), and ensure financial data accuracy. - Follow established company procedures and accept guidance from supervisors or senior colleagues to ensure all operations meet standards. **Education** **Work Experience** **Language** **Skills** Business Reporting、 Customer Information Systems、 Customer Relationship Management (CRM)、 Forecast Management、 KPI Reporting、 Microsoft Excel Functions、 Operational Reporting、 Operational Support And Analysis、 Order Management、 Order Processing、 Pivot Tables And Charts、 Qualitative Data Analysis、 Quantitative Data Analysis、 Resource Planning、 Sales Administration、 Sales Operations、 Sales Orders、 Service Levels、 Standard Operating Procedures Development、 Workflow Management",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504035665",
+   "title": "Project Analyst, Associate",
+   "company": "Qualcomm",
+   "location": "Hsinchu City, Taiwan, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "business operations",
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504855391",
+   "title": "General Manager - Cross-border Ecommerce Logistics (Taiwan & Japan)",
+   "company": "Not Another Headhunting Company",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "Own regional P&L, scale a 10+ person cross-functional team (BD, AM, Marketing, CS), and drive 10x revenue growth over three years. You will help Taiwan and Japan DTC/Shopify merchants solve US and EU return and local warehousing bottlenecks, build two-way Taiwan-Japan cross-border trade from zero to one, and use AI workflows to maximize team output. **Key Responsibilities** * P&L & 10x Growth: Hit revenue, margin, and cost targets to scale regional revenue 10x in three years while maintaining healthy profitability * Business Development (US & EU DTC / Shopify): Win mid-market and enterprise merchants—especially Shopify and Shopify Plus brands—by solving post-purchase returns and local warehousing pain points for US and EU expansion * Two-Way TW-JP Expansion (0-to-1): Identify market opportunities, design the business model, and execute go-to-market plans for two-way Taiwan-Japan cross-border trade, including returns, local fulfillment, and reverse logistics * Marketing & Partnerships: Lead local campaigns, trade events, PR, and lead generation, and build co-marketing and strategic partnerships across the ecommerce ecosystem (Shopify agencies, payment gateways, first-mile carriers, platforms) * Account Management & Customer Service: Grow retention, repeat volume, and upsell/cross-sell through Account Management; set high standards for post-purchase exceptions and return support through Customer Service to drive referrals * Cross-Regional & Cross-Functional Alignment: Build a high-execution culture and talent pipeline across Taipei and Japan; align with Hong Kong, SEA, US, and EU teams; and feed market needs into product, tech, and global operations **Qualifications** * Industry & Management Experience: 10+ years in cross-border ecommerce, cross-border logistics/supply chain, or ecommerce SaaS, with 3+ years managing multi-functional teams across sales, marketing, or CS operations * P&L & New Business Track Record: Direct regional or business-unit P&L ownership with strong command of revenue growth, CAC, and gross margin, plus hands-on experience launching new lanes or business lines from scratch * US & EU DTC Ecosystem: Deep understanding of US and EU ecommerce, Shopify operations, buyer return behavior, and merchant logistics/after-sales cost structures * AI-Enabled Execution: Practical experience applying AI tools and automation to daily workflows—such as outbound prospecting, lead qualification, marketing content, smart CS replies, and data analysis—to keep headcount lean and productivity high * Proven Scaling (1-to-10): Track record of doubling business (greater than 100% YoY growth) or scaling new markets in a fast-paced, results-driven scale-up * Languages: Native/fluent Mandarin and business-fluent Japanese (capable of leading Japan staff and negotiating with enterprise clients and partners), plus fluent English for cross-regional work with Hong Kong, SEA, US, and EU teams We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+   "keywords": [
+    "business operations",
+    "strategy and operations",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504564407",
+   "title": "Senior Executive, UWOP Dept.",
+   "company": "Chubb",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "**Job Description** The IPL Senior Executive is a key operational role within the COG function, responsible for end-to-end management of policy retention, commission and incentive processing, collections, renewal administration, and Xiaomi extended warranty operations. The incumbent will also serve as the operational lead for new business project administration, including the Mico project and other emerging OPC initiatives.",
+   "keywords": [
+    "business operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503365163",
+   "title": "Operation Management Senior Advisor",
+   "company": "Dell Technologies",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-19",
+   "salary": "None-None",
+   "jd": "**Operation Management PM** Global supply at one of the world's largest technology companies is no small challenge. It's complex, fast moving, ever changing and above all exciting. It keeps our people on their toes. Our Global Supply Management team within Materials and Procurement takes charge of global supply planning for specific platforms and commodity areas. Focused on business goals and objectives, we take the lead in supplier selection, product delivery specifications and quality. We succeed through our ability to develop and maintain strong working relationships with global internal and external supply chain partners. **What you'll achieve:** Responsible for establishing and maintaining robust manufacturing processes for AI L10 products across ODM operations. This role ensures material readiness, drives cross-functional alignment on delivery commitments, and provides performance visibility through structured dashboards to enable data-driven decision-making and continuous improvement. Join us to do the best work of your career and make a profound social impact as a **Senior Advisor** on our **Global Supply Management** team responsibilities in **Taipei, Taiwan** . **Responsibilities** **You will:** * On-site of OEM production floor - Field role (Location: Taoyuan) * Own end-to-end AI server L10 operations, including production and shipment coordination with ODM, and alignment with Service/DSP/Procurement teams * Drive key account production performance (FPY, Cycle Time) and lead continuous improvement initiatives * Lead NUDD readiness reviews with PG/GOE and ensure smooth new product introduction to production floor * Partner with ODM cross-functional teams to set up and optimize facility and production processes * Act as technical focal point (electronics/power) to diagnose production issues and coordinate rapid resolution with ODM/PG/GOE * Support new production setup and ramp-up **Qualifications** **Take the first step towards your dream career** Every Dell Technologies team member brings something unique to the table. Here's what we are looking for with this role: **Essential Requirements** * 8+ years of related experience in a professional role or equivalent experience * Experience with sourcing processes, supplier performance management,Manufacturing Program skill and quality/delivery metrics. * Proficiency with ERP/MRP and Excel/BI tools; ability to translate data into actions. * Strong written and verbal communication and stakeholder coordination skills. * Ability to manage multiple projects, deadlines, and cross-functional priorities. **Desirable Requirements** * Bachelor's degree in Supply Chain, IT, Electronic and Automation Engineering related field * Experience with ODM or supplier operation management **About Us** **Who We Are** We believe that each of us has the power to make an impact. That's why we put our team members at the center of everything we do. If you're looking for an opportunity to grow your career with some of the best minds and most advanced tech in the industry, we're looking for you. Dell Technologies is a unique family of businesses that helps individuals and organizations transform how they work, live and play. Join us to build a future that works for everyone because Progress Takes All of Us. Dell Technologies is committed to the principle of equal employment opportunity for all employees and to providing employees with a work environment free of discrimination and harassment. **Read the full Equal Employment Opportunity Policy** . Visit our **Culture Code** page to learn more about how we work and lead.",
+   "keywords": [
+    "business operations",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4505158304",
+   "title": "Premier Proposition Manager",
+   "company": "HSBC",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
+   "salary": "None-None",
+   "jd": "**Job Summary** International Wealth and Premier Banking (IWPB) is our new global business combining Retail Banking and Wealth Management; and Global Private Banking, to become one of the world’s largest global wealth managers with USD1.4 trillion in assets. Our dedicated colleagues serve millions of customers worldwide across the entire spectrum of private wealth, ranging from personal banking for individuals and families, through to business owners, investors and ultra-high-net-worth individuals. We provide products and services such as bank accounts, credit cards, personal loans and mortgages, as well as asset management, insurance, wealth management and private banking, that best suit our customers’ needs. * People Responsibility: N * Reports To: SVP Premier Proposition * Role Purpose: To lead the local adaptation and continuous improvement of the Premier proposition while growing the customer base, combining HSBC’s international wealth capabilities with local customer and market needs. The role will create alignment across functions and markets, so customers receive a consistent, compelling, and well-executed Premier experience. **Job Contents** * Own the local Premier proposition strategy and country priorities * Lead the Premier customer acquisition and onboarding agenda, with accountability for supporting delivery of NTB targets. * Own the design and continuous improvement of account-opening, fulfilment, and early-activation journeys. * Translate customer, competitor and market insight into proposition enhancements, campaigns, and customer journeys. * Lead the development and implementation of Premier value propositions, benefits, experiences, and service models. * Partner with Product, Wealth, Digital, Marketing, Distribution and Operations teams to deliver proposition initiatives and improve acquisition conversion. * Monitor proposition performance, customer engagement, profitability, and adoption, identifying opportunities for improvement. * Maintain appropriate governance and controls across acquisition, onboarding, communications, and customer-experience initiatives. **Qualification/License Requirement** − University or above graduated − At least 5 years working experiences in banking, segment management or marketing field − Strong knowledge of banking business and products − Strong interpersonal/ communication/ negotiate skill − Logistic thinking with good analytical and planning ability − Good command in both spoken and written English − License Requirement: NIL",
+   "keywords": [
+    "chief of staff",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504414895",
+   "title": "Product Program Manager",
+   "company": "NVIDIA",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
+   "salary": "None-None",
+   "jd": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our product acts as the brains of computers, robots, and self-driving cars that can understand the world. The PPM team focuses on engineering development activities; we manage multiple complex programs that support the development and TTM of new products for desktop gaming, automotive, datacenter, and pro visualization market segments. The role of PPM organization gives an individual the principal responsibility of overseeing and coordinating the program and rollout, the mission is to cover all stages of program development, including schedule planning, resource allocation, cohesive program execution, change management, and cycle closure with post-mortems. **What You'll Be Doing** * This person is responsible for providing the project lifecycle development process from project kickoff to production release. * Manages multiple complex programs that support the development of new products. * Coordinates project activities; assigns tasks and provides mentorship to specific functions of the project. * Lead project execution meetings, weekly communications, and coordinate peers and operations with specified objectives; conduct project review and create detailed reports for execution teams, and call out to management as needed. * Initiate and develop a comprehensive project schedule; ensure key deliverables align to BU key achievements for the TTM launch. * Work with design /validation and cross-functional teams to ensure quality assurance activities; coordinate global resources and give direction and support to project teams. * Identify threats impact to projects, tackle day-to-day project problems and provide mitigation strategies quickly. * Leading changes, develop a revised project scope when project POR changed, monitor and track progress to minimize project risk. * Key participant in after-action review activities, discuss and drive process changes as needed, implement lesson learned at the end of each project. * Provide a continuous review of validation sample forecast, and monitor sample delivery to internal and external. **What We Need To See** * Bachelor’s degree in business, electrical engineering or a related field, or equivalent experience. * 5 years of project management and related experience. * Proven ability to solve problems creatively. * Strong familiarity with project management software tools, methodologies, and best practices. * Excellent oral and written communication skills, strong interpersonal skill. , , JR2032020",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503156545",
+   "title": "Manager, Product Management, Business & Market Insights",
+   "company": "Mastercard",
+   "location": "Da'an District, Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
+   "salary": "None-None",
+   "jd": "**About Mastercard** Mastercard is a trusted partner for the world’s economies. Across payments, we build, power and secure solutions that move value—from money and data to insights and digital assets, at scale. Through our global network, technology and standards, and together with our partners, we connect and empower people, businesses and governments across 200+ countries and territories to participate with confidence, unlock opportunity, and realize their potential. Because realizing potential is priceless. **Title And Summary** Manager, Product Management, Business & Market Insights Services within Mastercard is responsible for acquiring, engaging, and retaining customers by managing fraud and risk, enhancing cybersecurity, and improving the digital payments experience. We provide value-added services and leverage expertise, data-driven insights, and execution. **Overview** From data to outcomes: Business & Market Insights (B&MI) makes commerce smarter by bringing clarity in a world of limitless information. We help businesses run, optimize, and innovate for better performance today and new value unlocked tomorrow, empowering transformation with confidence. Role * Develop product and service strategies for Business & Market Insights and Customer Implementation Services solutions for Taiwan market and support AI Agent strategy for GC division * Become the expert on best practices and continue to seek out new methods, business models, marketing tactics and technologies to keep at the forefront of the industry & our solution set * To create alliances and influence stakeholders. Works closely with Sales/ Account Management/ Product Management/ Customer Delivery, Customer Experience departments; Global Products, and Global Sales Force teams to design the product strategy and ensure delivery with excellence consistently. * Participate in planning, forecasting, and budgeting efforts. * Manage special administrative and operational projects * Requirements Definition & Solutions Quality Assurance * Oversee and manage delivery methods and tools for business requirements definition, for new issuer implementations, issuer enhancements, internal infrastructure projects and product development work. **Responsibilities Include** * Develop and manage product requirements definition, submission and approval process. * Ensuring consistent and accurate requirements are developed, keeping development costs down by leveraging existing functionality to the extent possible. * Oversee existing and enhancements to data exchange feeds between internal and external Service Providers * Oversee and manage delivery methods and tools for the configuration of systems for new issuer implementations, issuer enhancements, internal infrastructure projects and product development work. * Insuring systems are correctly configured to meet business needs in a timely fashion * Manage the audit process, insuring compliance to any guidelines. **All About You** Bachelor’s degree required, Masters preferred * Knowledge of the marketplace and clients’ needs * Significant experience in one or more of the following areas and/or functions: * Information Technology * AI Agent Production-level Application * Product Management * Strategic Consulting * Bankcards & Payments * Financial Services * Complex Program Management - Extensive expertise in implementing complex projects across organizational boundaries, many cultures and stays aligned to expected outcomes. * Analytics Expertise – In depth understanding of data analytics, technical systems, their interfaces and their effective use, product management and the interface with engineering to drive product excellence * Effective Communication Skills – Strong written and verbal communication skills and the ability to effectively communicate to many audiences, from low level technical resources to client marketing leads. **Corporate Security Responsibility** All activities involving access to Mastercard assets, information, and networks comes with an inherent risk to the organization and, therefore, it is expected that every person working for, or on behalf of, Mastercard is responsible for information security and must: * Abide by Mastercard’s security policies and practices; * Ensure the confidentiality and integrity of the information being accessed; * Report any suspected information security violation or breach, and * Complete all periodic mandatory security trainings in accordance with Mastercard’s guidelines.",
+   "keywords": [
+    "chief of staff",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503139183",
+   "title": "Country Manager, Taiwan",
+   "company": "NetApp",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "**Own Every Moment at NetApp** At NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud. Ready to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function. **Job Summary** We are seeking a dynamic and results-oriented Leader to manage and drive Taiwan business for NetApp. This is a pivotal role responsible for driving overall business growth, building strong customer and channel relationships, and establishing our company as a market leader in Taiwan. The ideal candidate will possess a deep understanding of Taiwan business, a proven track record in building and leading high-performing teams, with an established network of executive relationships with customers, key industry partners, as well as top talent. Job Requirements * Senior leadership experience in Taiwan and a consistent track record of overachievement in a sales leadership role is a must. * 15+ years of sales and people management experience, leading and growing a technology infrastructure business in Taiwan, as part of a technology MNC. * Demonstrated strong understanding of data infrastructure storage technologies and competitive landscape in the Taiwan marketplace. * Strong leadership and people management skills with a proven ability to build and motivate high-performing teams. * Excellent communication, influencing, negotiation, and interpersonal skills, with the ability to build strong relationships with customers and partners. * Possesses an established network of executive relationships with customer decision makers, key industry partners, as well as top talent. * Proven experience in public speaking and media interviews. * Strong business acumen and financial analysis skills. * Experience in developing and executing strategic plans. * Experience with consultative sales methodologies such as MEDDPICC. Responsibilities: * Develop and execute a comprehensive business plan to achieve revenue, profitability, and growth targets in Taiwan. * Provide management oversight to sales managers within the Region to drive all pertinent issues related to sales strategy and goal attainment . * Identify new market opportunities and develop strategies to penetrate new customer segments and expand market share. * Review and improve organizational effectiveness by developing processes, coach high-performing employees, and establishing a highly motivational work environment, to achieve objectives for sales, profitability, and market share. * Establish and maintain strong relationships with key customers and partners, ensuring customer satisfaction and loyalty. * Identify and pursue strategic partnerships and alliances to enhance market position and drive growth. * Oversee day-to-day operations, ensuring efficient and effective management and execution of business processes, budgeting, forecasting, and financial reporting. * Recruit, hire, and develop top talent to support business growth. * Foster a positive, inclusive, high-performance culture that aligns with the company's values. * Serve as the company spokesperson, representing the company effectively in public speaking engagements, media interviews, and industry events. At NetApp, we embrace a hybrid working environment designed to strengthen connection, collaboration, and culture for all employees. This means that most roles will have some level of in-office and/or in-person expectations, which will be shared during the recruitment process. **Equal Opportunity Employer:** NetApp is firmly committed to Equal Employment Opportunity (EEO) and to compliance with all federal, state and local laws that prohibit employment discrimination based on age, race, color, gender, sexual orientation, gender identity, national origin, religion, disability or genetic information, pregnancy, protected veteran status, and any other protected classification. **Why You'll Thrive at NetApp** At NetApp, you won't wait for the perfect moment—you'll make it. The early planning, the extra thought, the bold idea that turns good into great: That's how our people operate and how we continue to push the boundaries of data infrastructure. NetApp is the trusted partner for organizations transforming data into opportunity. As the only enterprise-grade storage service natively embedded in Google Cloud, AWS, and Microsoft Azure, we empower customers to run everything from traditional workloads to enterprise AI with unmatched performance, resilience, and security. **Our culture** We celebrate mold breakers, bold thinkers, and problem solvers. We reward initiative, impact, and ownership. We provide flexibility so you can balance professional ambition with your personal life. Here, differences are not just welcomed—they drive everything we do. If you're ready to innovate, rise to the challenge, and own every moment - make your next move your best one. Apply now. **Submitting an Application** To ensure a streamlined and fair hiring process for all candidates, our team only reviews applications submitted through our company website. This practice allows us to track, assess, and respond to applicants efficiently. Emailing our employees, recruiters, or Human Resources personnel directly will not influence your application. **AI Disclosure** For select roles, some stages of our hiring process may use artificial intelligence tools to help evaluate applications and candidate selection. These tools support—rather than replace—human decision-making.",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498365598",
+   "title": "[凱基金控] 商業分析師",
+   "company": "凱基金控 KGI Financial",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "Join us to build a leading financial company in Asia! Job Family 數位創新/Digital and Innovation (Job Family)、 數據整合/Data & Analytics (Job Family) **Job Description** **本職位存在的目的 (Purpose of the role)** 主導並協調金控及子公司發展集團共同行銷業務，以提供集團客戶全方位金融服務，促進集團業務成長並提升集團整體經營綜效。 **本職位最主要的3 – 5項工作職責 (3 - 5 Major Responsibilities)** * 依據集團業務策略方向，協調並協助子公司開辦集團共銷業務專案，且定期追蹤專案成效。 * 協調資訊單位建置開發共銷業務專案相關系統，並執行驗收與權限管理。 * 緊密與子公司進行跨團隊合作，有效協調子公司間執行共銷業務之困難與爭議，達到雙贏。 **基本條件及能力要求 (Minimum Requirements)** 學歷 (education) : 大學(含)以上，商業、管理相關科系尤佳。 工作經驗 (work experience) : 7年以上相關經驗，有銀行、證券實際業務經驗優先考慮。 **專業能力 (professional Capabilities)** 具備金控公司發展共同行銷業務經驗者優先考慮。 具備良好溝通及組織能力。 具備金融產業相關基礎規範知識。 具備專案管理能力或相關經驗。 專業證照 (professional license) : 有專案管理師證照尤佳。PMP Certificate is a plus。 10 Education – Degree / Field of Study Work Shift 正常工時 (Regular) - 需打卡 (Taiwan)",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503606536",
+   "title": "Content Project Manager",
+   "company": "wmedia Global",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-20",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503126510",
+   "title": "Supply Planning Manager",
+   "company": "Palo Alto Networks",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
+   "salary": "None-None",
+   "jd": "**Our Mission** At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. **Who We Are** In order to be the cybersecurity partner of choice, we must trailblaze the path and shape the future of our industry. This is something our employees work at each day and is defined by our values: Disruption, Collaboration, Execution, Integrity, and Inclusion. We weave AI into the fabric of everything we do and use it to augment the impact every individual can have. If you are passionate about solving real-world problems and ideating beside the best and the brightest, we invite you to join us! This role is remote, but distance is no barrier to impact. Our hybrid teams collaborate across geographies to solve big problems, stay close to our customers, and grow together. You will be part of a culture that values trust, accountability, and shared success where your work truly matters. **Job Summary** Supply Planning Manager * Location: Taipei / Hsinchu, Taiwan (Hybrid: Remote & Onsite at ODM Partners) * Function: Operations & Supply Chain * Employment Type: Full-Time Our Mission At Palo Alto Networks®, everything starts and ends with our mission: Being the cybersecurity partner of choice, protecting our digital way of life. We envision a world where each day is safer and more secure than the one before. These aren't easy goals to accomplish, but we're not here for easy—we're here for better. We are a company built on challenging and disrupting the status quo, and we are looking for innovators who are as committed to shaping the future of secure networking and hardware technology as we are. Your Career As a **Supply Planning Manager** based in Taiwan, you will play a pivotal role within our Supply Base & Materials Management organization. You will orchestrate end-to-end material and supply assurance for our next-generation hardware portfolios, bridging New Product Introduction (NPI) ramps into high-volume production. Acting as the key operational interface and escalation bridge between Palo Alto Networks and our ODM/JDM partners in Taiwan, you will spearhead buffer inventory strategies, identify cost-reduction opportunities, and resolve site-level supply bottlenecks in real time. Crucially, you will represent the modern vanguard of operations: highly fluent in artificial intelligence (AI), machine learning models, and advanced analytical tools to drive predictive supply modeling, mitigate allocation risks, and conduct deep-dive cost analyses. Key Responsibilities NPI & Production Supply / Material Planning * Lead end-to-end supply planning and clear-to-build (CTB) tracking across both NPI proto/pilot phases and sustained mass-production builds. * Partner cross-functionally with Supply Base Management, Hardware Engineering, and Demand Planning to support critical program milestones. * Oversee ODM BOM management and component procurement for NPI build schedules. ODM Build & Buffer Strategy Management * Architect and implement strategic inventory policies, including VMI stock, safety stock levels, and raw material buffer agreements across ODM manufacturing locations. * Oversee and drive ODM supply and manufacturing strategies for master production schedules, supplier MRPs, and factory capacity against dynamic rolling forecasts. * Oversee material liability reconciliation, monitor on-hand inventory levels, and ensure contract compliance regarding liability windows and that supplier is meeting material replenishment SLAs. Component Cost Tracking & Margin Optimization * Support Cost team tracking of component-level PPV and total COGS across hardware BOMs. * Coordinate with Supply Base Management team to identify and drive opportunities for secondary sourcing, alternate component qualifications, and other cost optimization opportunities at ODMs. Onsite ODM Engagement & Escalation Point * Quickly mobilize cross-functional resources to troubleshoot manufacturing stoppages, test yield drops, logistics snags, or supplier de-commits. * Serve as the primary, boots-on-the-ground escalation authority at ODM manufacturing and engineering sites in Taiwan. * Maintain and provide metrics on EMS/ODM performance, execution to commit, on-time delivery, materials availability, inventory liabilities and manufacturing operations data. Present executive summary of material metrics and quarterly business reviews (QBR) AI-Driven Analysis & Process Modernization * Leverage generative AI tools, predictive machine learning models, and advanced data analytics platforms (e.g., Python, SQL, Tableau/Power BI, LLM-based assistants) to automate routine reporting and synthesize supply market intelligence. * Build scenario-based risk models simulating multi-tier component shortages, geopolitical bottlenecks, and demand spikes to establish resilient continuity plans. * Pioneer the deployment of AI-enabled operational workflows within supply chain operations to elevate speed, precision, and decision-making accuracy. **Qualifications** Your Experience **Qualifications & Core Requirements** * Education: Bachelor’s or master’s degree in supply chain management, Engineering, Business or related technical disciplines. * Experience: 6+ years of progressive supply planning, global supply management, or materials management experience within high-tech hardware, enterprise networking, cloud infrastructure, or telecommunications equipment. * ODM Management: Extensive experience partnering directly with Taiwan-based ODMs/EMS providers. * AI & Technical Toolset Fluency: * Demonstrated proficiency in deploying modern AI tools, LLM frameworks, and analytical models for deep-level scenario modeling, cost regressions, and supply chain optimization. * Hands-on knowledge of enterprise ERP/MRP systems (e.g., SAP, Oracle), PLM systems (e.g., Arena, Agile), and advanced BI visualization tools. * Language Proficiency: Fluent in English and Mandarin (written and spoken) * Work Arrangement: Willingness to operate on a hybrid schedule, alternating between remote work and regular onsite presence at ODM manufacturing across Taiwan. **Preferred Qualifications** * Background in semiconductor commodities (CPUs, ASICs, FPGAs, DRAM/SSDs, power components) and hardware manufacturing processes * Strong presentation and communication skills with the ability to summarize complex supply network problems into actionable executive summaries. **Our Commitment** We’re trailblazers that dream big, take risks, and challenge cybersecurity’s status quo. It’s simple: we can’t accomplish our mission without diverse teams innovating, together. We are committed to providing reasonable accommodations for all qualified individuals with a disability. If you require assistance or accommodation due to a disability or special need, please contact us at accommodations@paloaltonetworks.com. Palo Alto Networks is an equal opportunity employer. We celebrate diversity in our workplace, and all qualified applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or other legally protected characteristics. All your information will be kept confidential according to EEO guidelines. Is role eligible for Immigration Sponsorship?: Yes",
+   "keywords": [
+    "strategy and operations",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503656930",
+   "title": "Business & Insights Strategic Supervisor",
+   "company": "JTI",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "At JTI we celebrate differences, and everyone truly belongs. **46,000 people from all over the world** are continuously building their unique success story with us. **83% of employees feel happy** working at JTI. To make a difference with us, all you need to do is bring your **human best.** What will your story be? Apply now! **Learn more jti.com** This position will remain open until filled. Location Taipei, Taiwan Professional Area Marketing Contract Type Permanent Professional Level Experienced Reporting to Business & Strategic Insights Lead **Business & Strategic Insights Supervisor** The Business & Strategic Insights Supervisor serves as a strategic partner to the business, integrating business performance analytics and consumer insights to strengthen decision-making, shape commercial priorities, and unlock growth opportunities. **Business Performance Analytics** This role provides a holistic view of business performance, conducting in-depth analyses and connecting multiple sources of sales data to identify key trends, diagnose performance drivers, and uncover opportunities and risks. Beyond analysis and reporting, the incumbent is expected to actively engage with cross-functional stakeholders and turn these insights into initiatives that address performance gaps and drive commercial growth. **Consumer Insights** This role also serves as the in-market expert in consumer insights, developing a comprehensive understanding of consumer behaviors, motivations, and their implications for the business. The incumbent integrates findings from quantitative and qualitative consumer research to uncover key drivers, barriers, and switching patterns, translating these insights into strategic recommendations that inform decisions across portfolio strategy, brand development, and trade communication. **Strategic Partnership & Commercial Optimization** The role partners closely with Marketing and Sales stakeholders to provide analytical consultation on performance measurement, ROI analysis, and other quantitative evaluations to address business challenges and assess the effectiveness of commercial initiatives. The incumbent combines market knowledge and consumer insights, working collaboratively and creatively with cross-functional stakeholders to develop enhancement plans, optimize existing initiatives, and identify new opportunities to drive business growth. **As the Business & Strategic Insights Supervisor in the area of Marketing, you will** * Lead in-depth business analytics across regions, channels, and other relevant dimensions to identify key trends, diagnose performance gaps, and uncover the underlying drivers, opportunities, and risks. * Translate complex data and insights into clear business implications and strategic recommendations, actively engaging cross-functional stakeholders to develop initiatives that address business challenges and drive business growth. * Work closely with SI team members to drive consumer, brand, and product research. Transform management needs into relevant research designs, and proactively engage with third-party agencies to perfect and execute the projects. Generate insights from research results and deliver commercially sound analysis and recommendations to management. * Work with the Strategic Insights Lead and planning team to enhance the planning process through clear documentation of assumptions, growth drivers, and key discussion points, and partner with BI to visualize and automate processes and insights where relevant. * Other Ad-hoc projects as assigned by Strategic Insights Lead. **Requirements** * Minimum 5 of experience in either consulting, strategy, business analytics, commercial planning or similar capacity ideally within FMCG, Retail, or Consumer-tech industries * University or above. Economics/Business Administration/Psychology/Social Science related background is preferred * Proven experience in translating data into business strategy and storytelling * Strong numerical and analytical skills — able to quickly interpret complex data, run back-of-the-envelope calculations, and connect numbers to commercial implications. * Hands-on experience on basic market and financial modeling * Advanced proficiency in Excel but some foundational knowledge on Power BI /data visualization tools * Strong writing, presentation and communication skills * Fluent in both English and Mandarin * Functional Skills + Proven team player with the ability to communicate effectively across functions. + Highly curious, with a proactive attitude toward challenging the status quo. + Able to quickly extract and synthesize insights from large datasets. + Strong analytical skills and solid understanding of financial P&L. + Experienced in strategy development and business planning. + Proficient in AI tools, Microsoft PowerPoint and Excel. + Excellent interpersonal and stakeholder management skills. Are you ready to join us? Build your success story at JTI. Apply now! Next Steps After applying, if selected, please anticipate the following within 1-3 weeks of the job posting closure Phone screening with Talent Advisor > Assessment tests > Interviews > Offer. Each step is eliminatory and may vary by role type. At JTI, we strive to create a diverse and inclusive work environment. As an equal-opportunity employer, we welcome applicants from all backgrounds. If you need any specific support, alternative formats, or have other access requirements, please let us know.",
+   "keywords": [
+    "strategy and operations",
+    "經營企劃",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504578379",
+   "title": "Commercial Analyst",
+   "company": "PEAK Wind",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations",
+    "經營企劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4505136738",
+   "title": "Senior Technical Program Manager",
+   "company": "GMI Cloud",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
    "salary": null,
    "jd": "nan",
    "keywords": [
@@ -149,10 +387,93 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4504560577",
-   "title": "Business Development Manager Taiwan",
-   "company": "Ivoclar",
+   "url": "https://www.linkedin.com/jobs/view/4503651917",
+   "title": "(Taipei) IT Solutions & AI Project Manager",
+   "company": "YAGEO Group",
+   "location": "New Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": null,
+   "jd": "工作內容 負責推動集團 IT Solutions 與 AI 專案，從業務需求分析、解決方案評估、專案規劃到導入推廣，協助企業運用 IT 技術、生成式 AI、AI Agent、自動化及數據分析提升營運效率與商業價值。 此職位將與全球業務單位、IT 團隊及外部合作夥伴合作，推動 IT 解決方案、AI 應用及相關專案與投資管理。 主要職責 IT Solutions 與 AI 專案管理 * 負責 IT Solutions 與 AI 專案規劃、執行、進度追蹤及成果管理。 * 與業務單位合作，發掘 IT 改善與 AI 應用機會，評估可行性及商業價值。 * 協調技術團隊進行 IT／AI 解決方案評估、PoC 驗證及導入。 * 推動成功案例跨部門及跨區域應用。 AI 應用推廣 * 推動 Microsoft Copilot、Cowork、AI Agent 等企業 AI 工具應用。 * 規劃使用者教育訓練、經驗分享及應用推廣活動。 * 鼓勵並協助使用者自主建立 AI 應用。 * 追蹤 AI 使用情況、導入成效及改善機會。 專案預算與效益管理 * 參與 IT Solutions 與 AI 相關預算規劃、費用管理及成本分析。 * 協助評估專案投資效益及資源配置。 * 追蹤 AI 授權使用率、成本及相關效益。 * 定期彙整專案進度、預算及成果報告。 技術評估與治理 * 持續關注企業 IT Solutions 與 AI 技術應用趨勢。 * 與 Infrastructure、Application、Data Team 合作評估 IT 與 AI 解決方案。 * 協助建立 AI Governance、使用規範及最佳實務。 * 與外部供應商及技術夥伴合作推動 AI 專案。 跨部門與全球協作 * 協調 APAC、EMEA、AMER 跨區域 IT 與 AI 專案。 * 與業務單位、IT 團隊及外部合作夥伴保持良好溝通。 * 協助管理外部供應商及專案交付成果。",
+   "keywords": [
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504582337",
+   "title": "AI & Algorithms Engineer, Early Career Talent Programme",
+   "company": "Confidential",
    "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503667626",
+   "title": "(竹北) AI-empowered Security Operation",
+   "company": "Winbond",
+   "location": "Hsinchu City, Taiwan, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": null,
+   "jd": "nan",
+   "keywords": [
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504835821",
+   "title": "[ 外商IC設計 ] Staff MLE (AI Infra)",
+   "company": "Robert Walters",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": null,
+   "jd": "An exceptional opportunity for you to join a pioneering team in Taipei as a Staff MLE, where your expertise will be valued across the entire AI stack—from model development to silicon integration. Unlike traditional roles that focus on a single layer, this position empowers you to work end-to-end, optimising training and inference performance on GPU and AI-accelerator infrastructure, adapting models to real hardware constraints, and collaborating closely with cross-functional teams. **Salary:** Competitive and based on experience **Location:** Taipei **Keywords:** collaborate, supportive leadership, inclusive, flexible working opportunities, knowledgeable, dependable, training opportunities, growth leadership, generous pensions contributions This is an exceptional opportunity for you to join a pioneering team in Taipei as a Staff Machine Learning Engineer, where your expertise will be valued across the entire AI stack—from model development to silicon integration. Unlike traditional roles that focus on a single layer, this position empowers you to work end-to-end, optimising training and inference performance on GPU and AI-accelerator infrastructure, adapting models to real hardware constraints, and collaborating closely with cross-functional teams. You will have the rare chance to influence the full cycle of AI silicon, gaining exposure that most ML engineers at larger organisations never experience. The environment is highly supportive, offering flexible working opportunities and a commitment to professional growth through ongoing training. If you are passionate about bridging algorithms, systems-level software, and hardware, this role offers unparalleled access to cutting-edge technology and collaborative networks. * Work across the full stack of AI—from model design and optimisation to silicon integration—offering unique exposure not available in most companies. * Enjoy flexible working opportunities and a supportive leadership culture that values knowledge sharing and professional development. * Collaborate with expert teams in hardware, firmware, and QA to deliver AI features end-to-end, ensuring your impact is felt throughout the organisation. **What You'll Do** As a Staff Machine Learning Engineer based in Taipei, you will immerse yourself in every aspect of the AI lifecycle. Your day-to-day responsibilities will involve optimising both training and inference workflows on advanced GPU clusters and AI-accelerator platforms. You will design innovative models—ranging from deep learning frameworks to recommendation systems—and ensure their successful transition into production. By hardening NPU cores for deployment in silicon and tailoring inference engines for real-world constraints such as latency and power consumption, you will play a pivotal role in shaping next-generation hardware. Your work will also extend below the application layer; whether it’s developing embedded Linux solutions or RTOS implementations like Zephyr, you’ll ensure that AI features operate reliably on physical devices. Automated test harnesses will be part of your toolkit for closing feedback loops during hardware bring-up or manufacturing tests. Additionally, you’ll apply machine learning methods to enhance security through log analysis or penetration testing. Success in this role hinges on your ability to collaborate effectively with multidisciplinary teams—including hardware engineers and QA specialists—to deliver robust AI solutions from inception through deployment. * Optimise training and inference performance across GPU and AI-accelerator infrastructure, including MLOps pipelines, ensuring seamless integration between software and hardware. * Design, train, and evaluate machine learning models such as deep learning architectures, large language models, computer vision systems, or recommendation engines, taking them from conception into production environments. * Harden and extend NPU cores by building upon open RVV/tensor core platforms like CoralNPU, transforming prototypes into robust production silicon solutions. * Build or optimise inference engines and serving runtimes tailored to real hardware constraints including latency, memory usage, and power efficiency. * Work below the application layer when necessary by developing BMC firmware, embedded Linux solutions, or RTOS implementations such as Zephyr to guarantee reliable operation of AI features on actual systems. * Develop automated test and verification harnesses that close the loop for AI-assisted RTL/DV processes, hardware bring-up procedures, or manufacturing tests. * Apply machine learning techniques to security challenges including AI-driven log analysis, intrusion detection, penetration testing assistance, or firmware/hardware security enhancements. * Collaborate closely with RTL/hardware engineers, firmware developers, and QA professionals to ship AI features from initial training through deployment and ongoing monitoring. **What You Bring** To excel as a Staff Machine Learning Engineer in Taipei you will bring substantial hands-on experience spanning artificial intelligence and machine learning engineering. Your academic background should include at least a Master’s degree—with preference given to those holding a PhD—demonstrating your commitment to advanced research methodologies. You will have worked extensively with distributed GPU clusters for both training and inference optimisation within MLOps frameworks. Your expertise covers designing complex models—whether deep neural networks or recommendation systems—and successfully deploying them into operational environments using robust data pipelines. A strong understanding of chip-aware ML practices is essential; you know how to tailor inference engines for specific silicon platforms while adjusting model architectures for quantisation requirements. Ideally you possess deep practical knowledge in at least two specialty domains: NPU/AI-accelerator development; low-level system software; runtime optimisation; automated test harness creation; or cyber security applications leveraging machine learning. Your interpersonal skills enable effective collaboration with diverse teams while your dependability ensures consistent delivery of high-quality results. * 5–7+ years of hands-on experience in artificial intelligence or machine learning engineering with proven track record across multiple projects. * A Master’s degree is required while a PhD is preferred for candidates seeking deeper research engagement within the field. * Extensive hands-on experience with AI/ML infrastructure including GPU clusters for distributed training as well as optimisation of inference-serving pipelines within MLOps environments. * Demonstrated proficiency in model development encompassing design, training, evaluation of machine learning models such as deep learning architectures or large language models. * Experience deploying models into production settings involving feature engineering, data pipeline construction, and operational deployment strategies. * Expertise in chip-aware machine learning practices such as optimising inference engines for specific hardware platforms or adapting model architecture/quantisation techniques to meet chip constraints. * Deep practical knowledge in at least two of five specialty areas: NPU/AI-accelerator development (hardening/extending NPU cores), systems-level software (BMC firmware/embedded Linux/RTOS), inference engine/runtime optimisation against hardware constraints, test/verification harness creation (agent-driven RTL/DV test runners/hardware bring-up/MFG test harnesses), cyber security applications (AI-driven log/intrusion analysis/penetration testing/firmware/hardware security). **What Sets This Company Apart** The organisation offers an inspiring environment where collaboration thrives among knowledgeable professionals dedicated to advancing AI technology from model conception all the way down to silicon implementation. Employees b",
+   "keywords": [
+    "AI implementation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504814915",
+   "title": "Industry Manager (Railway Trackside) 產業經理",
+   "company": "Moxa",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-21",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "經營企劃",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4504407713",
+   "title": "(Senior) Trade Marketing Specialist",
+   "company": "ZEISS Group",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-22",
+   "salary": "None-None",
+   "jd": "【 **Main Tasks** 】 * Channel Strategy & Category Development: 1. Strategic Planning: Formulate actionable sales and profit growth initiatives based on core brand products and unique channel characteristics. 2. Campaign Execution: Design and manage in-channel promotional, merchandising, and brand image activities. 3. Budget Management: Compile and control budgets for campaigns and projects, while conducting cost-benefit analyses. 4. Market Research: Gain insights into channel partners' needs and closely monitor competitor movements. * Analysis & Planning 1. Conduct monthly market intelligence analyses, including sales performance, pricing, and competitor dynamic track-ing. 2. Formulate annual, quarterly, and monthly channel marketing plans based on data analysis and team discussions to ensure sales targets are met; align regularly with brand and sales teams to make timely adjustments according to market situation. * Execution & Review 1. Execute marketing activities diligently in accordance with the annual plan and within the assigned budget. 2. Track the performance of consumer promotions and premium/gift campaigns, conduct ROI analyses, and provide optimization recommendations for future adjustments. 3. Collaborate with the sales team to track overall channel performance and key product sales trends, adapting cam-paign plans based on real-time sales performance. 4. Design and produce channel POSM and DMs, ensuring in-store displays comply with brand standards; monitor the sales team's execution to ensure compliance with merchandising guidelines and maximize brand exposure. 5. Monitor cross-channel pricing to maintain market price stability and integrity. 【 **Experience** 】 Minimum of 3–5 years of proven experience in consumer goods (FMCG/CPG) trade/channel marketing. 【 **Other Skills** 】 1. Core Competencies: Deep understanding of market dynamics and consumer insights, with a solid track record in campaign planning and project management. 2. Communication: Strong communication, interpersonal, and negotiation skills. 3. Analytical & Organizational Skills: Excellent analytical capabilities with high attention to organization and detail. 4. Soft Skills & Attributes: Creative, highly collaborative, and capable of working independently and staying resilient under high pressure. 5. Language Proficiency: Professional working proficiency in both written and spoken English.",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4486355998",
+   "title": "Associate Product Manager / Product Manager - Talent Community",
+   "company": "Zuellig Pharma",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-21",
    "salary": "None-None",
    "jd": "nan",
@@ -162,39 +483,26 @@
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502929189",
-   "title": "[L'OREAL Taiwan] Product Manager, Aesop",
-   "company": "L'Oréal",
+   "url": "https://www.linkedin.com/jobs/view/4504596059",
+   "title": "Senior Manager Application Marketing Server BBU/CBU",
+   "company": "Infineon Technologies",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
+   "datePosted": "2026-12-21",
    "salary": "None-None",
-   "jd": "nan",
+   "jd": "Contribute to the application strategy and develop application-related content for Bluebooks Your role Key responsibilities in your new role * Contribute to the application strategy and develop application-related content for Bluebooks * Develop and continuously maintain the application roadmap, including commercial and business-case assessments * Capture application requirements and translate them into future product needs for Product Line roadmaps (P2S: Product-to-System) * Monitor market and competitor trends and offerings at the application level; consolidate regional inputs into a comprehensive application market analysis * Build and maintain the market model, segmented by application, product group, and region * Help define the application value proposition, including clear value drivers for the Infineon offering * Develop and update go-to-market (G2M) collateral showcasing Infineon’s system offering (reference designs and products), including power switches (Si/SiC/GaN), gate drivers, MCUs, auxiliary power supplies, current sensors, BMS, and security ICs Your profile **Qualifications And Skills To Help You Succeed** * A bachelor's degree in Electronics, Science, or a related disciplines required * A minimum of 5 years of relevant professional experience in datacenter server rack applications, with preferred expertise in Battery Backup Units (BBU) and Capacitor Bank Units (CBU) * Demonstrated strength in decision-making, leadership, and the ability to communicate effectively across all levels of the organization * Proven ability to establish and maintain professional relationships with internal stakeholders and key customers, including Server ODMs and OEMs * Experience functioning as a system and product strategist, with the ability to develop and shape roadmaps in alignment with future business demands * A strong technical foundation complemented by a business-oriented mindset, reflecting a balanced blend of technical knowledge and marketing acumen * Willingness to travel internationally, with a particular focus on Greater China and the APAC region * Professional proficiency in both English and Chinese is required #WeAreIn for driving decarbonization and digitalization. As a global leader in semiconductor solutions in power systems and IoT, Infineon enables game-changing solutions for green and efficient energy, clean and safe mobility, as well as smart and secure IoT. Together, we drive innovation and customer success, while caring for our people and empowering them to reach ambitious goals. Be a part of making life easier, safer and greener. Are you in? We are on a journey to create the best Infineon for everyone. We strive to create the best Infineon for everyone by embracing diversity and inclusion. We welcome applicants for who they are and offer a workplace built on trust, openness, respect and equal opportunity. Our hiring decisions are based on skills and experience. Even if you don’t meet every requirement, we encourage you to apply. Please let your recruiter know if you need any accommodations during the interview process. Learn more about our various contact channels and about Diversity & Inclusion at Infineon. chelsea.chen@infineon.com",
    "keywords": [
     "策略規劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4502903954",
-   "title": "【116年度研發替代役】AI演算法工程師(內湖)",
-   "company": "Compal",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4503667627",
+   "title": "(竹北) AI & InfoSec Technology Department Manager",
+   "company": "Winbond",
+   "location": "Hsinchu City, Taiwan, Taiwan",
+   "datePosted": "2026-12-21",
    "salary": null,
    "jd": "nan",
-   "keywords": [
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4503946571",
-   "title": "AI/ML Engineer",
-   "company": "Farooq77 AI",
-   "location": "Ren'ai District, Taiwan, Taiwan",
-   "datePosted": "2026-12-18",
-   "salary": "70.0-200.0 USD",
-   "jd": "Full-time * Hybrid * Active AI/ML Engineer micro1 is hiring an AI/ML Engineer to build secure, scalable, production-grade artificial intelligence and machine learning systems for mission-critical government initiatives and micro1's proprietary AI infrastructure. The role focuses on large language models, retrieval-augmented generation, multi-agent orchestration, secure cloud environments, data pipelines, APIs, and modern AI engineering practices. Application source and hiring organization This listing is hosted on Micro1's application platform. The platform is not necessarily the hiring employer. Farooq77 does not infer an employer name from the application domain; check the original listing for the employer identity, eligibility, compensation, and project terms. Salary USD70 - USD200 / hour Department AI & Machine Learning Engineering **Experience** Experienced Curated by Farooq77 Jobs Role fit snapshot Engagement Full-time hybrid | micro1 application platform Experience Recorded experience: Experienced Core expertise AI & Machine Learning Engineering | Artificial Intelligence | Machine Learning | Large Language Models Named tools Python | AWS Listing dates Posted 2026-08-26 | Employer closing date not confirmed Compensation Recorded compensation: $70-$200/hour Independent candidate guidance * Farooq77 What this Micro1 role really calls for The strongest evidence connects implementation choices to correctness, maintainability, testing, security, and reproducibility. Listing a language or framework alone does not show how you solve engineering problems. The work described in this listing * Design, implement, and optimize production-grade AI and machine learning models using LLMs, RAG, and prompt engineering. * Develop and orchestrate multi-agent systems using frameworks such as LangGraph and LangChain. * Integrate and deploy AI solutions in secure cloud environments, including AWS GovCloud, Google GovCloud, Azure IL5+, Vertex AI, and AWS Bedrock. **Requirements To Check Against Your Experience** * Proficiency in Python for AI and machine learning development. * Experience developing REST APIs and integrating software development kits. * Hands-on production experience with large language models, RAG systems, and prompt engineering. * Familiarity with multi-agent orchestration, tool use, LangGraph, and LangChain. Prove engineering quality, not just familiarity with a stack Prepare a small, non-confidential code sample or project walkthrough. Explain the problem, design trade-offs, tests, edge cases, and how you would diagnose a failure. This is Farooq77’s independent interpretation of the published role details, not a statement from Micro1 or a guarantee about its screening process. Confirm project scope, eligibility, compensation, workload, assessment steps, and current availability on the original application page. **Responsibilities** * Design, implement, and optimize production-grade AI and machine learning models using LLMs, RAG, and prompt engineering. * Develop and orchestrate multi-agent systems using frameworks such as LangGraph and LangChain. * Integrate and deploy AI solutions in secure cloud environments, including AWS GovCloud, Google GovCloud, Azure IL5+, Vertex AI, and AWS Bedrock. * Build robust data pipelines, manage ETL processes, and develop metadata catalogs and ontologies for AI training and inference. * Create and maintain REST APIs and SDK integrations for reliable data and model interactions. * Collaborate with product, security, and engineering teams to deliver secure and scalable systems using modern DevOps and CI/CD practices. * Document technical decisions and communicate complex AI and engineering concepts clearly to technical and non-technical stakeholders. **Skills** PythonArtificial IntelligenceMachine LearningLarge Language ModelsLLMsRetrieval-Augmented GenerationRAGPrompt EngineeringMulti-Agent SystemsAgentic AILangGraphLangChainAWSAWS GovCloudGoogle GovCloudAzureVertex AIAWS BedrockData PipelinesETLREST APIsSDK IntegrationMetadata CatalogsOntologiesCI/CDSecure CodingDevOps **Requirements** * Proficiency in Python for AI and machine learning development. * Experience developing REST APIs and integrating software development kits. * Hands-on production experience with large language models, RAG systems, and prompt engineering. * Familiarity with multi-agent orchestration, tool use, LangGraph, and LangChain. * Strong understanding of cloud AI services and secure environments such as AWS GovCloud, Google GovCloud, Azure IL5+, Vertex AI, and AWS Bedrock. * Experience building and maintaining data pipelines, ETL processes, ontologies, and metadata catalogs. * Strong understanding of secure coding practices and modern DevOps workflows, including CI/CD pipelines. * Exceptional written and verbal communication skills for technical collaboration and documentation. * Experience with AI and agentic platforms such as Anthropic for Gov, OpenAI Enterprise, Gemini Enterprise, or Grok Enterprise is preferred. * Knowledge of metadata catalog platforms, MCP, and advanced API development techniques is advantageous. * Prior exposure to government or highly regulated cloud environments and compliance standards is preferred. **Benefits** * Full-time AI and machine learning engineering opportunity. * Opportunity to contribute to mission-critical government AI initiatives. * Work on micro1's proprietary AI infrastructure and advanced agentic AI systems. * Hands-on work with frontier LLM, RAG, and multi-agent technologies. * Experience deploying AI systems across secure and government-focused cloud environments. * Opportunity to collaborate with product, security, and engineering teams on production-grade AI systems. Before you apply * Confirm that your location is eligible for the role. * Confirm the employment or contract type. * Verify the current compensation at the official source. * Review the required skills and experience. * Check that the listing is still open before applying. * Never pay a fee to submit a job application. This listing is curated by Farooq77 and may originate from a third-party employer or platform. The application link may include referral or tracking parameters. The official application source is the final authority for role details, eligibility, compensation, and availability. Apply Now →",
    "keywords": [
     "AI導入"
    ]
