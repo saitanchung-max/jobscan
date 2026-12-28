@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-21T01:03:13.608Z",
+ "checked_at": "2026-12-28T02:02:56.544Z",
  "summary": {
   "closed": 18,
-  "unknown": 33,
-  "open": 4
+  "unknown": 32,
+  "open": 5
  },
  "results": [
   {
@@ -179,7 +179,7 @@
    "company": "KGI銀行",
    "title": "數位科技策略人才",
    "status": "closed",
-   "evidence": "matched: Page not found"
+   "evidence": "HTTP 404"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4429775029/",
@@ -242,7 +242,7 @@
    "company": "Shopee",
    "title": "AI Project Management/BI",
    "status": "closed",
-   "evidence": "HTTP 404"
+   "evidence": "matched: 找不到頁面"
   },
   {
    "url": "https://www.cake.me/companies/cathayins/jobs/ba18b0",
@@ -284,7 +284,7 @@
    "company": "待確認",
    "title": "經營分析管理師",
    "status": "closed",
-   "evidence": "matched: Page not found"
+   "evidence": "HTTP 404"
   },
   {
    "url": "https://www.linkedin.com/jobs/view/4431460650",
@@ -360,8 +360,8 @@
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Taipei/C----_589266WD",
    "company": "PwC Consulting",
    "title": "AI數位轉型顧問",
-   "status": "unknown",
-   "evidence": "HTTP 429, thin content"
+   "status": "open",
+   "evidence": "HTTP 200, content ok"
   },
   {
    "url": "https://www.104.com.tw/job/877ha",
