@@ -1,249 +1,229 @@
 {
  "source": "jobspy(linkedin+indeed)",
- "scanned_at": "2026-12-30T07:08:31Z",
+ "scanned_at": "2026-12-31T07:13:13Z",
  "group_stats": {
-  "linkedin:business operations": 0,
+  "linkedin:business operations": 10,
   "indeed:business operations": 0,
   "linkedin:chief of staff": 25,
   "indeed:chief of staff": 0,
-  "linkedin:strategy and operations": 25,
+  "linkedin:strategy and operations": 10,
   "indeed:strategy and operations": 0,
-  "linkedin:digital transformation": 0,
-  "indeed:digital transformation": 5,
-  "linkedin:AI implementation": 25,
-  "indeed:AI implementation": 10,
+  "linkedin:digital transformation": 25,
+  "indeed:digital transformation": 10,
+  "linkedin:AI implementation": 0,
+  "indeed:AI implementation": 13,
   "linkedin:經營企劃": 10,
-  "indeed:經營企劃": 0,
+  "indeed:經營企劃": 4,
   "linkedin:策略規劃": 25,
-  "indeed:策略規劃": 2,
-  "linkedin:AI導入": 25,
+  "indeed:策略規劃": 6,
+  "linkedin:AI導入": 10,
   "indeed:AI導入": 0
  },
- "total_listed": 90,
- "new_count": 17,
+ "total_listed": 71,
+ "new_count": 15,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506283717",
-   "title": "Solution Operations & Service Strategy Manager_Delta Solution Office(Taipei)",
-   "company": "Delta Electronics",
-   "location": "Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4507572180",
+   "title": "C50030 PM產品主任",
+   "company": "WNC Corporation",
+   "location": "Hsinchu County, Taiwan, Taiwan",
+   "datePosted": "2026-12-31",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507396439",
+   "title": "Associate Director, Cluster Strategy & Transformation Lead",
+   "company": "MSD Taiwan",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "**Job Description** **THE OPPORTUNITY** The Associate Director, Cluster Strategy & Transformation Lead is a critical leadership role for the Hong Kong, Macau, and Taiwan Cluster. The role will shape the Cluster’s enterprise strategy and lead strategic planning and program delivery, while accelerating simplification, automation, innovation, and new ways of working. The incumbent will partner with the Cluster Leadership Team as a strategic thought partner, translate strategy into roadmaps, execution KPIs, and key projects, and lead cross-functional strategic and operational programs. The role will also build the simplification and automation pipeline, drive adoption of digital, AI-enabled, and productivity tools, and scan external healthcare, AI, and technology trends to build collaborations that create measurable business, customer, and patient value. **What You Will Do** **Enterprise Strategy & Strategic Program Management** * Partner with the Cluster Leadership Team to shape the Cluster’s enterprise strategy, pressure-test strategic choices, and optimize short- and long-term value creation * Lead the annual strategic planning process, including development of a bold 5-year strategic plan, and translate strategy into roadmaps and key projects * Serve as a strategic thought partner to the MD and COD, leading special strategic & operational projects as needed, framing the Cluster’s most critical strategic questions into clear recommendations, decision pathways, and executable action plans * Serve as project management lead for key strategic and operational programs, ensuring clear scope, disciplined execution, proactive risk management, stakeholder alignment, and cross-functional delivery * Lead the organization to define and track execution KPIs, leading indicators, and lagging indicators against the Cluster’s strategic priorities, ensuring clear ownership, targets, and regular review so progress is measurable and course corrections are timely * Support storytelling for critical business reviews, translating complex strategic priorities, performance insights, and key decisions into clear, compelling senior-leadership narratives **Simplification, Automation & Technology Adoption** * Build and manage a practical simplification and automation pipeline, prioritizing opportunities based on business value, feasibility, compliance considerations, workload reduction, and stakeholder impact. * Lead simplification and standardization initiatives across recurring commercial processes, forming cross-functional teams where needed to deliver measurable improvements. * Translate business pain points into clear process redesign, automation use cases, AI & technology adoption, business requirements, pilots, and scalable operating solutions. * Partner with Commercial Excellence and DHH Team to implement approved digital, AI-enabled, and productivity solutions into daily business operations. * Track and communicate transformation benefits, including cycle-time reduction, quality improvement, capacity release, service experience, and adoption progress. **Technology Collaboration & Innovation Opportunities** * Systematically scan external healthcare, AI, and technology trends to identify emerging changes, opportunities, and potential implications for Cluster commercial operations and customer engagement. * Translate external trends and business pain points into practical innovation opportunities, collaboration concepts, pilot proposals, and clear business use cases. * Build and coordinate internal and external technology collaboration projects where there is clear business relevance, measurable value, and alignment with compliance and company priorities. * Engage cross-functional stakeholders across Commercial, Medical, Access, Compliance, Legal, IT/Digital, and external partners to shape pilots, define success measures, manage risks, and support implementation. **Commercial Service Management** * Act as the primary business owner for internal and third-party service providers, proactively managing service levels, quality standards, issue resolution, and continuous improvement against evolving business needs. * Identify recurring pain points, bottlenecks, duplication, and low-value activities, and convert them into prioritized service improvement and transformation actions. **What You Must Have** * Bachelor’s degree or above in Business Administration, Life Sciences, Pharmacy, Operations Management, Technology, or a related field; MBA or advanced degree preferred. * 8+ years of experience in commercial operations, commercial excellence, transformation, project management, consulting, technology adoption, digital innovation, or related roles. * Proven ability to shape enterprise or business unit strategy, translate complex business issues into clear strategic choices, and convert recommendations into executable roadmaps * Demonstrated ability to lead simplification and standardization initiatives, form cross-functional teams where needed, and deliver measurable improvements in speed, quality, productivity, and user experience. * Strong technology and AI business adoption capability, with proven experience identifying use cases, partnering with digital/technology teams or external collaborators, and embedding digital, automation, or AI-enabled solutions into business operations. * Ability to scan external healthcare, AI, and technology trends and convert insights into practical innovation opportunities, pilots, collaboration projects, or business use cases. * Strong project management capabilities. * Proven people leadership experience, with the ability to coach, upskill, and transform team through changing business expectations. * Strong stakeholder management and influencing skills. * Good understanding of pharmaceutical commercial operations, healthcare environment, compliance expectations, customer engagement needs, and business execution requirements. * Strong analytical, problem-solving, communication, and storytelling skills, with high ownership, learning agility, and change leadership. * Fluent in English and Mandarin. **CORE COMPETENCIES** * Service excellence and customer orientation * Simplification, automation, and continuous improvement * Technology and AI agility, with the ability to translate emerging tools into practical business use cases * Proven ability to drive technology adoption into business operations and build effective internal and external collaborations * Cross-functional influence and stakeholder partnership * People leadership and capability building * Change leadership and communication * Ethical Leadership mindset and operational risk awareness * Strategic problem solving with practical execution **Additional location(s) Compensation Information** **Required Skills** Adaptability, Agile Project Management, Business Decisions, Cluster Management, Continuous Improvement Techniques, Data-Driven Decision Making, Employee Performance Evaluations, Influencing Skills, Market Research, Operation Risk Management, People Management, Pharmaceutical Market, Portfolio Management, Problem Solving, Project Management, Resource Allocation, Risk Management, Service Improvement, Services Management, Stakeholder Management, Strategic Planning **Preferred Skills** Current Employees apply HERE Current Contingent Workers apply HERE **Search Firm Representatives Please Read Carefully** Merck & Co., Inc., Rahway, NJ, USA, also known as Merck Sharp & Dohme LLC, Rahway, NJ, USA, does not accept unsolicited assistance from search firms for employment opportunities. All CVs / resumes submitted by search firms to any employee at our company without a valid written search agreement in place for this position will be deemed the sole property of our company. No fee will be paid in the event a candidate is hired by our company as a result of an agency referral where no pre-existing agreement is in place. Where agency agreements are in place, introductions are position spec",
+   "keywords": [
+    "chief of staff",
+    "strategy and operations",
+    "digital transformation",
+    "經營企劃",
+    "策略規劃",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4506517313",
+   "title": "Digital Transformation Strategist",
+   "company": "United Microelectronics Corporation (UMC)",
+   "location": "Hsinchu City, Taiwan, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "**Digital Transformation Strategist – Digital Transformation Office (DTO)** We are building a Digital Transformation Office to help shape and accelerate enterprise-wide transformation across business, R&D, manufacturing, and corporate functions. We are looking for a Digital Transformation Strategist who can work with senior leaders and cross-functional teams to turn complex, ambiguous business problems into clear transformation priorities, actionable strategies, and scalable solutions. This is not a traditional IT strategy or research role. The strategist will work directly on real business problems—from identifying where transformation can create value, to shaping new ways of working, evaluating digital and AI opportunities, and helping move ideas from strategy into execution. **What you will do** · Work with senior leaders and business teams to identify critical business problems, transformation opportunities, and strategic priorities. · Structure ambiguous problems, develop hypotheses, conduct analysis, and translate findings into clear recommendations and executable transformation initiatives. · Develop enterprise and functional transformation strategies across areas such as Sales, R&D, Manufacturing, Supply Chain, Corporate Functions, Data, and AI. · Assess how AI, digital technologies, data, process redesign, and new ways of working can improve business performance—not simply where new systems can be deployed. · Translate business pain points into well-defined transformation opportunities, including target outcomes, workflows, capability requirements, and potential solutions. · Develop business cases, value hypotheses, prioritization frameworks, and transformation roadmaps. · Work closely with business, DTO PMs, Digital/IT teams, and external partners to move strategic concepts into pilots and scaled implementation. · Identify common patterns across functions and help develop reusable transformation methodologies, capabilities, and solutions. · Prepare clear, decision-oriented materials and recommendations for senior management. · Challenge existing assumptions constructively and bring an external perspective on technology, business models, and transformation practices. **What we are looking for** · Strong structured problem-solving and analytical skills; able to take an unclear question and independently develop a logical approach. · Strong business judgment and ability to connect technology opportunities with business value. · Comfortable working across unfamiliar domains and learning new businesses quickly. · Ability to synthesize complex information into clear insights, choices, and recommendations. · Strong executive communication and stakeholder management skills. · Comfortable challenging assumptions and influencing without formal authority. · High ownership; able to move from analysis to action rather than stopping at recommendations. · Intellectual curiosity about AI, digital technologies, business transformation, and how organizations work. **Preferred background** · Approximately 2–10+ years of relevant experience in strategy consulting, corporate strategy, digital transformation, product strategy, technology strategy, or similar roles. · Experience working on complex cross-functional transformation or strategy problems. · Experience in semiconductor, technology, manufacturing, or other complex B2B industries is helpful but not required. · Experience with AI/data-related transformation is a plus. · MBA or other advanced degree is welcome but not required. **You may be a good fit if…** You enjoy being handed a problem that does not yet have a clear answer. You naturally ask “What problem are we actually trying to solve?” before asking which technology to deploy. And you are equally comfortable working through a messy problem with a frontline team and turning it into a crisp recommendation for senior management.",
+   "keywords": [
+    "chief of staff",
+    "digital transformation",
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507354592",
+   "title": "Strategic Alliance & BD Director",
+   "company": "GMI Cloud",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "**About GMI Cloud** GMI Cloud is a fast-growing, AI-native infrastructure company delivering high-performance GPU compute, inference services, and infrastructure for AI agents. Following 8x ARR growth, GMI Cloud continues to scale rapidly across the U.S. and APAC. As a Reference Platform NVIDIA Cloud Partner (NCP) and a validated leading NCP across both markets, we power production AI for leading AI-native companies including Fireworks AI, Cartesia, Reflection, and OpenRouter. One cloud for compute, inference, and agents. **Job Summary** We are looking for a Strategic Alliance & BD Director, based in Taiwan, to build and run GMI Cloud’s global partner ecosystem. You will close strategic alliances, grow partner-sourced revenue, and secure the GPU supply, data center capacity and power we need to expand. **Key Responsibilities** **1. Alliance strategy and ecosystem development** * Define the global partner strategy and tiering model across technology, infrastructure, channel and financing partners. * Identify, prioritize and close strategic alliances with GPU/silicon vendors, server OEMs/ODMs, AI data center (AIDC) and colocation operators, network and telco carriers, and system integrators. * Own executive-level relationships with key partners such as NVIDIA, Dell, Wistron, Quanta and Gigabyte. **2. Business development and revenue growth** * Originate and close partner-led and co-sell deals for GPU cloud, bare-metal, inference and managed AI services. * Build and maintain a qualified pipeline of enterprise, AI-native, sovereign and neocloud customers sourced through alliances. * Structure commercial models: reseller, referral, white-label, capacity-sharing and joint go-to-market. **3. Capacity, supply and infrastructure partnerships** * Secure GPU supply, data center capacity and power through partners such as AIDC operators and OEM channels. * Negotiate MSAs, SLAs, hosting and service orders with GMI Legal, Finance and Operations, using GMI’s standard templates as the baseline. * Support financing and structured-deal partnerships that enable capacity expansion. **4. Product and market development** * Turn partner and customer feedback into product requirements for the GPU cloud and platform roadmap. * Shape joint offerings and solution packages with partners, from reference architectures to launch plans. * Run market-entry plays in new regions, including APAC, North America and the Middle East. **5. Governance and cross-functional execution** * Lead partner QBRs, joint business plans and pipeline reviews; report alliance performance to executive leadership. * Coordinate Sales, Product, Engineering, Marketing, Legal and Finance to deliver on partner commitments. * Represent GMI Cloud at industry events, partner summits and ecosystem programs. **Required Qualifications** * 10+ years in business development, alliances or partnerships in cloud, semiconductors, data center, telecom or enterprise infrastructure; 5+ years at director level or equivalent. * Proven record of closing multi-million-dollar strategic deals and growing partner-sourced revenue. * Working knowledge of GPU cloud, AI infrastructure, AIDC and the AI compute supply chain. * Experience negotiating complex commercial agreements (MSA, SLA, hosting, capacity and supply contracts). * Executive presence with senior counterparts at global technology and infrastructure companies. * Bachelor’s degree or above in engineering, business or a related field.",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507396717",
+   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
+   "company": "Sanofi",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "**About The Job** We are an innovative global healthcare company with a focus on immunology that extends to innovation in diabetes and transplant medicine. Across different countries, our talented teams are determined to deliver a best-in-class customer experience using the best of digital, artificial intelligence and personal know-how. With a focus on immunology that extends to innovation in diabetes and transplant medicines, we pursue Progress to make a real impact on millions of patients around the world The Medical Excellence Lead for Hong Kong Taiwan is a strategic leadership role responsible for driving medical operation excellence, enhancing patient solutions, and establishing best-in-class medical practices across TWHK markets. This position serves as the operational backbone of medical affairs, ensuring seamless execution of medical strategies while fostering innovation and continuous improvement in patient-centered healthcare delivery. **Main Responsibilities** **Medical Operations Excellence** * Establish operational frameworks for medical activities including medical information, scientific communications, advisory boards, and investigator-initiated studies to drive consistent excellence across therapeutic areas * Lead cross-functional medical project management, implementing governance structures that ensure strategic prioritization, resource optimization, and timely delivery of medical initiatives * Drive standardization of medical processes and procedures across Taiwan and Hong Kong, establishing best practices that enhance efficiency, compliance, and quality outcomes * Oversee medical budget planning and resource allocation, ensuring optimal utilization of resources to maximize medical impact **Medical Excellence & Scientific Leadership** * Champion medical excellence initiatives that elevate scientific rigor, evidence generation, and thought leadership positioning across the TWHK medical organization * Establish frameworks for local evidence generation including real-world evidence studies, investigator-sponsored research, and publication strategies that support medical objectives Lead medical capability building programs to enhance team competencies in scientific communication, medical writing, data analysis, and stakeholder engagement * Drive medical innovation and digital transformation initiatives that modernize medical operations, enhance HCP engagement, and improve patient outcomes * Implement quality assurance systems for medical activities, ensuring compliance with regulatory requirements, industry codes, and internal standards **Patient Solutions & Access** * Manage, monitor and track the quality of patient support and assistance programs * Support the establishment of medical education frameworks that enhance healthcare provider knowledge and improve patient care standards * Develop and oversee comprehensive patient support program (PSP) strategy addressing patient access barriers, affordability concerns, and treatment adherence across therapeutic areas * Support patient assistance program (PAP) operations, ensuring eligible patients receive financial or co-payment support to access Sanofi therapies * Establish patient support frameworks including patient education programs, treatment support services, and patient advocacy initiatives * Collaborate with market access and commercial teams to develop integrated patient support strategies that enhance patient outcomes * Ensure regulatory compliance of all patient support programs in accordance with Taiwan and Hong Kong regulations, industry codes, and Sanofi policies * Drive patient insights generation to inform program design, identify unmet support needs, and optimize patient journey experiences * Build partnerships with patient organizations, NGOs, and healthcare providers to enhance patient support program reach and effectiveness **Stakeholder Engagement & Leadership** * Serve as medical liaison with Global Medical Operations, Regional Medical Hub, and cross-functional teams to ensure strategic alignment and knowledge sharing * Lead medical compliance governance ensuring all medical activities adhere to ethical standards, regulatory requirements, and industry best practices **Team Leadership & Development** * Establish team performance expectations and accountability frameworks aligned with regional medical objectives * Foster a culture of excellence, innovation, and patient-centricity within the medical team * Lead team development initiatives including training programs, capability building, and cross-functional collaboration **Performance Management & Measurement** Establish KPIs and measurement frameworks for medical operations, tracking performance against strategic objectives and driving accountability * Implement continuous improvement processes based on performance data, stakeholder feedback, and industry benchmarks * Monitor team productivity and deliverable quality, ensuring consistent excellence across all medical functions **Ethics and Compliance** * At all times ensure consistency with voluntary and compulsory codes of conduct, appropriate legislation and compliance with internal SOPs. * Promote awareness, understanding and alignment of activities to our compliance standards. * Coordinate the development and review of medical affairs SOPs and guidelines as appropriate * Ensure the Sanofi business is conducted fully meeting ethics and compliance requirements. * Perform other duties as assigned by the Supervisor. * Sanofi employee must understand of own roles and responsibilities in avoiding health risk (Health), preventing accidents (Safety) and environment protection (Environment). Involved in any such activities must comply with HSE policy. **About You** **Education** * Medical, Pharmacy, or PhD Degree **Experience & Knowledge** * At least 5 years professional experience in the pharmaceutical or biotech industry, demonstrated experience in medical operations, project management, medical excellence or patient programs management. * 1-3 years in leadership roles with demonstrated experience in medical operations, project management, or medical excellence * Strong project management skills with experience in cross-functional team leadership * Deep understanding of regulatory environments in Taiwan and Hong Kong, particularly regarding patient support programs * People leadership and team development capabilities * Fluent Mandarin is required **Core Competencies/Skills** * Excellent stakeholder management and relationship-building capabilities with diverse audiences * Data-driven decision making with strong analytical and problem-solving skills * Change management expertise with ability to drive transformation initiatives * Strong written communication for reports, strategies, and documentation * Patient support program management and operations Budget management and financial planning capabilities * Regulatory and compliance expertise in Taiwan and Hong Kong markets, including patient support program regulations * Performance management and talent development systems *Why choose us?* * Bring the miracles of science to life alongside a supportive, future-focused team. * Discover endless opportunities to grow your talent and drive your career, whether it’s through a promotion or lateral move, at home or internationally. * Enjoy a thoughtful, well-crafted rewards package that recognizes your contribution and amplifies your impact. * Take good care of yourself and your family, with a wide range of health and wellbeing benefits including health insurance, out-patient benefits along with a range of family friendly policies such as maternity, paternity, and solo parent leaves to name a few. **Pursue** *Progress* . **Discover** *Extraordinary* . Progress doesn’t happen without people – people from different backgrounds, in different locations, doing different roles, all united by one thing: a desire to make miracles happen. You can be one of those people. Chasing chan",
+   "keywords": [
+    "chief of staff"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4506516277",
+   "title": "Digital Transformation Project Manager",
+   "company": "United Microelectronics Corporation (UMC)",
+   "location": "Hsinchu City, Taiwan, Taiwan",
    "datePosted": "2026-12-30",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
     "chief of staff",
-    "strategy and operations"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506503246",
-   "title": "Program Director - Core Banking",
-   "company": "HCLTech",
-   "location": "Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4505714899",
+   "title": "Digital Solutions Business Analyst",
+   "company": "Molex",
+   "location": "Xinyi District, Taipei City, Taiwan",
+   "datePosted": "2026-12-31",
+   "salary": "None-None",
+   "jd": "**What You Will Do** Develop a deep understanding of manufacturing operations and processes, including production execution, quality management, product traceability, warehouse and logistics operations, and production planning. Collaborate with business teams across global manufacturing sites to gather and analyze business requirements, identify process pain points, and explore opportunities for process improvement and digitalization. Lead the implementation and rollout of Manufacturing Execution Systems (MES) and Digital Factory solutions across global manufacturing sites. Drive the adoption of standardized business processes and best practices across different manufacturing sites. Work closely with Production, Quality, Engineering, Supply Chain, and IT teams to drive project execution and resolve business and operational challenges. Plan and facilitate requirements-gathering sessions, project meetings, workshops, and end-user training. Participate in requirements analysis, User Acceptance Testing (UAT), system go-live activities, and continuous improvement initiatives. Facilitate knowledge sharing and best-practice exchange across manufacturing sites to support the development of globally standardized processes. Contribute to global manufacturing digital transformation initiatives by leveraging digital solutions to drive continuous business and operational improvement. **Who You Are (Basic Qualifications)** Bachelor's degree or above in Industrial Engineering, Manufacturing Engineering, Information Technology, Supply Chain Management, or a related field. Minimum 5 years of experience in MES, manufacturing digitalization, or manufacturing operations systems. Strong understanding of manufacturing operations and processes within discrete manufacturing environments. Hands-on experience in MES implementation, rollout, or continuous system optimization. Solid knowledge of manufacturing processes and applications, including production execution, process management, quality management, and product traceability. Familiarity with MES integration with other manufacturing-related systems, such as ERP and PLM, and the associated business processes. Experience in digital transformation projects involving manufacturing operations improvement, system optimization, or organizational change management. Strong business analysis and logical thinking skills, with the ability to understand business requirements and translate them into actionable solutions. End-to-end understanding of manufacturing operations, including how Production, Quality, Supply Chain, and other functions interact and collaborate. Understanding of system integration concepts and digital manufacturing applications. Excellent communication and stakeholder management skills, with the ability to collaborate effectively with business teams, IT teams, and external partners. Proven experience working on cross-functional and cross-regional projects, with the ability to coordinate stakeholders and drive successful project execution. Fluency in written and spoken English, with the ability to independently lead global project meetings, requirements-gathering sessions, workshops, end-user training, and cross-regional communications. Strong interest in manufacturing digitalization and continuous improvement, with a willingness to continuously learn and develop new capabilities. Travel Requirement: Frequent business travel to the United States and Mexico is required. **What Will Put You Ahead** Experience implementing or rolling out MES platforms such as Siemens Opcenter, Camstar, Apriso, or SAP ME. Experience in multi-site MES deployments or global project execution. Background in Business Analysis or manufacturing operations improvement. Familiarity with business processes and operating models in the electronics manufacturing industry. **Who We're Looking For** We are not looking for a traditional MES engineer whose primary focus is system development. We are looking for someone who understands manufacturing operations and business processes and can serve as a bridge between manufacturing sites and digital transformation teams. Through business analysis, digital solution implementation, and continuous optimization, you will help enhance digital manufacturing capabilities across our global operations. If you are passionate about manufacturing operations improvement, smart manufacturing, digital transformation, and global collaboration, this role offers an opportunity to expand your expertise from business analysis and digital solution implementation to solution architecture and strategic planning, while making a meaningful impact in a global manufacturing environment. We welcome you to join our team. *At Koch companies, we are entrepreneurs. This means we openly challenge the status quo, find new ways to create value and get rewarded for our individual contributions. Any compensation range provided for a role is an estimate determined by available market data. The actual amount may be higher or lower than the range provided considering each candidate's knowledge, skills, abilities, and geographic location. If you have questions, please speak to your recruiter about the flexibility and detail of our compensation philosophy.* **Who We Are** At Koch, employees are empowered to do what they do best to make life better. Learn how our business philosophy helps employees unleash their potential while creating value for themselves and the company. Additionally, everyone has individual work and personal needs. We seek to enable the best work environment that helps you and the business work together to produce superior results.",
+   "keywords": [
+    "digital transformation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507381747",
+   "title": "Sr. Consultant",
+   "company": "Microsoft",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "**Overview** Microsoft Industry Solutions Delivery is a global organization hosting over 6,000 strategic sellers, industry and security experts, elite engineers, world-class data scientists and architects, consultants, and delivery specialists. Together with our partners, we help Microsoft’s most strategic customers worldwide to address their specific challenges and provide comprehensive and industry-specific solutions that meet their unique needs. Our organization is at the forefront of innovation, driving value across the entirety of the customers’ digital and AI transformation journey through repeatable and customized cutting-edge solutions powered by Microsoft Cloud and AI. We take pride in embodying Microsoft's mission of empowerment, promoting a growth mindset, inspiring excellence, and fostering a culture of inclusivity where everyone is encouraged to share their unique perspectives and be their authentic selves. By joining our team, you'll have the opportunity to contribute to life-changing innovations that impact billions of people worldwide. **Responsibilities** Our organization is at the forefront of innovation, driving value across the entirety of the customers’ digital and AI transformation journey through repeatable and customized cutting-edge solutions powered by Microsoft Cloud and AI. We take pride in embodying Microsoft's mission of empowerment, promoting a growth mindset, inspiring excellence, and fostering a culture of inclusivity where everyone is encouraged to share their unique perspectives and be their authentic selves. By joining our team, you'll have the opportunity to contribute to life-changing innovations that impact billions of people worldwide. * Demonstrate the ability to articulate value propositions for the most strategic Microsoft products and services and uses business, technology and industry strategies to define customer/partner requirements and constraints * Demonstrate expertise in a specific solution, or several products, feature functions, or services and drive opportunities to accelerate the adoption of the Microsoft Cloud * Drive and support innovation focusing on industry solutions and customer business outcomes on the Microsoft platform * Ensure solutions align with the intent of the architecture allowing for clear build test specifications and development of operations guides for the customer * Identify business and technical risks in programs, assesses their impact and proposes mitigations and contingencies * Provide stakeholder assistance throughout deployment to avoid/resolve technical issues * Balance Configure-Before-Customize principles with the goals of maximum customer/partner value and with the use of Microsoft core/baseline assets, people, products and tools and develop project plans that use the full project life cycle accounting for current & future business value of each solution while defining all technical dependencies for project **Qualifications** * Bachelor's Degree in Computer Science, Engineering, Finance, Business, or related field AND 3+ years leadership experience in relevant area of business OR equivalent experience. * Proven experience delivering enterprise application solutions on cloud platforms, preferably Microsoft Azure * Hands‑on experience in application development, integration, and modernization * Practical experience applying AI‑assisted development or AI capabilities within application solutions, such as: + Integrating AI services or APIs into applications + Using AI tools to enhance development productivity, testing, or solution quality * Familiarity with data platforms that support AI workloads (e.g., Azure SQL, Fabric, Databricks, Synapse) * Experience participating in end‑to‑end project delivery, including requirements analysis, solution design, build, test, and deployment * Ability to translate business requirements into technical and AI‑enabled application solutions * Experience identifying technical and solution risks, including data, AI, or integration risks, and proposing mitigations * Effective communication skills in English (verbal and written), with the ability to explain technical and AI concepts to non-technical stakeholders. This role is designed to support government customers operating in a regulated environment. As a result, the position is subject to government procurement contracts and/or applicable legal requirements. This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about **requesting accommodations.**",
+   "keywords": [
+    "digital transformation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507505139",
+   "title": "Digital Solution Specialist",
+   "company": "MSD Taiwan",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-30",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "chief of staff"
+    "digital transformation",
+    "AI導入"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495926442",
-   "title": "Sr. HR Business Partner_人力資源處(台北)",
+   "url": "https://www.linkedin.com/jobs/view/4507397004",
+   "title": "Solution Architect",
+   "company": "Microsoft",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "digital transformation",
+    "AI導入"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4506292312",
+   "title": "Senior Solution Program Manager – Data Center & Energy_Delta Solution Office(Taipei)",
    "company": "Delta Electronics",
    "location": "Taipei City, Taiwan",
    "datePosted": "2026-12-30",
    "salary": "None-None",
-   "jd": "**【Responsibilities】** * Conduct Business Group organizational design to align BG long-term strategic goals, organizational diagnosis, job evaluation, and organization set up * Responsible for Business Group level strategic talent management, includes succession planning, HIPO talents, IDP tracking and one-on-one feedback/coaching * Facilitate organizational transformation and enhance business performance based on organizational dynamics, capabilities and capacities * Develop Business Group compensation guidelines to align with performance,execute and assess annual compensation process, analyze data, and generate report * Participant Business Group M&A project on HR related tasks, including due diligence, risk assessment, retention program design, change management, and PMI **【Qualifications】** 1. Bachelor degree in human resources or business management 2. More than 12 years HR related experience (at least 3 years in high-tech industry) 3. Good communication/interpersonal skills to work with various stakeholders 4. Professional proficiency in English (TOEIC 800+)",
+   "jd": "nan",
    "keywords": [
-    "chief of staff"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506226911",
-   "title": "Product Management Lead, Platforms and Data Services – Vice President - TAIPEI, TAIWAN",
-   "company": "Citi",
+   "url": "https://www.linkedin.com/jobs/view/4507314729",
+   "title": "Controls & Process Excellence Manager",
+   "company": "Robert Walters",
    "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "Position Summary The Country Product Manager of Platforms and Data Services (PDS) in Taiwan is a key and strategic role. This position is part of the Services division, which provides global solutions that help corporations, financial institutions, and public sector clients optimize operations and drive their business forward. We are looking for a client-obsessed product manager to lead the strategic vision and execution of commercialization for the full suite of Digital Platform offerings for our transaction banking clients in Taiwan. The product manager will manage the adoption of Citi’s digital banking capabilities, using our platforms (CitiDirect, CitiConnect), Onboarding, Data, and AI solutions as “building blocks” to solve client business challenges, helping to drive their operational efficiency and business growth. This role requires a blend of deep product management expertise, strong client focus, extensive collaboration, and rigorous financial and risk management. Effective negotiation, advanced communication, and strong interpersonal skills are essential for influencing stakeholders and prioritizing initiatives. What you will do * Oversee the strategic roadmap, development, launch, and marketing for all PDS products to gain maximum benefit and drive adoption across client segments in Taiwan. * Act as the subject matter expert for all PDS products, including CitiDirect, CitiConnect (API, Host-to-Host, ERP Integrators), Onboarding, Data, and AI. * Partner with the sales head, client executives, and coverage teams to execute go-to-market strategies and address client pain points and issues. * Execute client value propositions, positioning, segmentation, and channel strategies to achieve preferred partner status with Citi clients. * Manage day-to-day product responsibilities, including product delivery, client experience, and adherence to in-country regulatory and compliance obligations. * Contribute to the achievement of acquisition targets, product financial performance, revenue goals, and expense management. * Represent Taiwan as the voice of its clients, influencing and delivering product enhancements and managing the innovation roadmap. * Represent Citi in industry working groups to help execute on country-wide digitization agendas. * Appropriately assess risk when business decisions are made, demonstrating consideration for the firm's reputation and safeguarding Citigroup, its clients, and assets by driving compliance with applicable laws, rules, and regulations. What you will get * A high-profile and highly visible role. * Being a product manager of the ever-growing, fast-paced, and strategic digital product space in banking. * Client-facing and industry-leading opportunities. * Experience in building digital products as a market leader. * Growth opportunities within the market and across PDS. Who are we looking for * 6-10 years of relevant experience, preferably in a financial services Product or Platform Management function. * Experience in transaction banking, corporate banking, digital banking, or digital product management is highly desirable. * A problem solver with a roll-up-your-sleeves and can-do attitude. * Proven experience in the successful implementation of large or complex projects while managing cross-functional stakeholders. * A strong communicator, with consistently clear and concise written and verbal skills (fluency in English and Mandarin Chinese language is mandatory). * Demonstrated analytical, problem-solving, and decision-making skills. * Ability to work under pressure and manage deadlines or unexpected changes in expectations or requirements. * Ability to work unsupervised and adjust priorities quickly as circumstances dictate. * Pluses / Nice-to-haves: Knowledge of corporate onboarding; knowledge of connectivity between banks and corporate/FI ERPs/TMS's; experience managing systems/digital solutions/platforms used by corporate clients. Education * Bachelor’s degree/University degree or equivalent experience. * Master’s degree preferred. ------------------------------------------------------ **Job Family Group:** Implementation ------------------------------------------------------ **Job Family:** Build Management ------------------------------------------------------ **Time Type:** Full time ------------------------------------------------------ **Most Relevant Skills** Please see the requirements listed above. ------------------------------------------------------ **Other Relevant Skills** For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ *Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law.* *If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review* *Accessibility at Citi.* *View Citi’s EEO Policy Statement and the Know Your Rights poster.*",
-   "keywords": [
-    "chief of staff"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506506060",
-   "title": "Supply Chain Business Mgr 5",
-   "company": "Lam Research",
-   "location": "Taoyuan City, Taoyuan City, Taiwan",
    "datePosted": "2026-12-30",
    "salary": "None-None",
    "jd": "nan",
    "keywords": [
-    "strategy and operations"
+    "digital transformation"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4494801802",
-   "title": "大溪/桃園/士林｜AI Server｜經營管理分析",
-   "company": "Inventec",
-   "location": "Daxi District, Taoyuan City, Taiwan",
-   "datePosted": "2026-12-29",
+   "url": "https://www.linkedin.com/jobs/view/4506296616",
+   "title": "Sales and Operations Planning (S&OP) Manager",
+   "company": "The HEINEKEN Company",
+   "location": "Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
    "salary": "None-None",
-   "jd": "* 伺服器事業群(server) BU單位(business unit)經營績效分析及建議 * BU財務預測(rolling financial forecast) * 成本與費用控管(Cost/Spending Analysis and Control) * 年度預算計畫審核與控管 * 內部營運流程規劃及優化 * 協助管理報表系統化 * 系統化報表財務分析(Tableau, SAP..) # 最終任用薪資以內部核定為準(依據學經歷敘薪)。",
+   "jd": "nan",
    "keywords": [
-    "strategy and operations",
     "經營企劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506279879",
-   "title": "Smart Manufacturing Automation Engineer｜智慧製造自動化工程師（EAP / SECS-GEM）",
-   "company": "Kinsus Interconnect Technology Corp.",
-   "location": "Taoyuan City, Taoyuan City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4507368352",
+   "title": "Assistant Manager – Commercial Strategy & RGM &Transformation",
+   "company": "Diageo",
+   "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-30",
    "salary": "None-None",
-   "jd": "**🔥We're Hiring | Equipment Automation & Smart Manufacturing Engineer!🔥** **🚩Job Description | 職缺介紹** Join KINSUS and shape the future of smart manufacturing! We are looking for passionate engineers to drive EAP implementation, SECS/GEM integration, and AMHS automation applications, enhancing manufacturing efficiency through equipment connectivity, data integration, and process optimization. Be part of our journey toward smarter, more connected, and efficient manufacturing! 加入景碩科技，一起推動智慧製造的未來！ 我們正在尋找對自動化技術充滿熱忱的工程人才，參與 EAP 系統導入、SECS/GEM 通訊整合及 AMHS 自動化應用，透過設備連線、數據整合與流程優化，提升製造效率與系統穩定性。 邀請您與我們一起打造更智慧、更高效的製造環境！ 📍 Location: Taoyuan, Taiwan **✨Job Responsibilities | 職務內容** 1. Implement Equipment Automation Program (EAP) systems, including equipment connectivity integration and software deployment. 2. Develop and integrate equipment production data collection and automation applications. 3. Analyze SECS/GEM communication specifications, review technical documentation, and support system integration. 4. Design and optimize equipment automation workflows to enhance production efficiency and system stability. 5. Support the development of equipment error-proofing (Poka-Yoke) and abnormality control mechanisms. 6. Collaborate with cross-functional teams to drive smart manufacturing, automation, and digital transformation initiatives. 1. 負責機台連線自動化（EAP）系統導入及程式上線執行。 2. 建置設備生產數據收集、整合及自動化應用。 3. 協助 SECS/GEM 通訊規格分析、技術文件確認及系統整合。 4. 規劃並優化設備自動化作業流程，提升生產效率與系統穩定度。 5. 協助設備防呆及異常卡控機制規劃與相關文件整理。 6. 跨部門合作推動智慧製造、自動化及數位轉型專案。 **👍Qualifications | 需求條件** 1. Bachelor's degree or above in Computer Science, Electrical/Electronic Engineering, Automation, Industrial Engineering, Mechanical Engineering, or related fields. 2. Knowledge or experience in programming, automation integration, or system analysis. 3. Familiarity with SECS/GEM, EAP, MES, or AMHS systems is a plus. 4. Experience in semiconductor manufacturing, electronics manufacturing, or smart factory implementation is preferred. 5. Strong logical thinking, problem-solving, and cross-functional collaboration skills. 6. Willingness and flexibility to work across multiple manufacturing sites. ✔ 資訊工程、電機電子、自動控制、工工、機械等相關科系。 ✔ 具程式開發、自動化整合或系統分析能力。 ✔ 熟悉 SECS/GEM、EAP、MES、AMHS等相關系統者佳。 ✔ 具半導體廠、電子製造業或智慧工廠建置經驗者優先。 ✔ 具邏輯思考與問題分析能力，樂於跨部門合作。 ✔ 具跨廠區工作意願及彈性，能配合不同廠區作業需求。",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4505873123",
-   "title": "AI Outcome Customer Engineer, Google Cloud",
-   "company": "Google",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "In most instances, this position requires in-person interviews as part of the hiring process. **Minimum qualifications:** * Bachelor’s degree or equivalent practical experience. * 5 years of experience with cloud native architecture in a customer-facing or support role. * Experience with technical delivery strategies and interfacing with product or engineering organizations. * Experience reading or debugging code in a general purpose coding language (e.g., Java, Python, JavaScript) * Experience in system design or orchestration frameworks (e.g., LangGraph, AutoGen, CrewAI). * Experience with enterprise integrations (APIs, enterprise content management (ECMs), identity), Cloud infrastructure, or AI/ML model deployments. **Preferred qualifications:** * Experience orchestrating specialized technical resources to execute complex builds. * Experience in handling technical problems, deciphering ambiguity, diagnosing bugs, and emerging with credible architectural solutions. * Experience engaging with, presenting to, and influencing technical stakeholders or executive leaders. * Excellent executive communication skills, with the ability to translate deep technical integration issues into business impact. **About The Job** As an AI Outcome Customer Engineer, you will work as an enterprise architect, technical debugger, engineering liaison and technical delivery manager. You will bridge the gap between pre-sales agreement shaping and post-sales execution. Entering the agreement cycle during the technical evaluation phase for strategic AI accounts, you will ensure that solutions are shaped strictly through the lens of adoption, rapid activation, and viable delivery. Aligned with the Forward Deployed Engineering (FDE) organization, you will architect how these technical assets actually integrate into the customer's IT ecosystem (connectors, identity, data residency, legal constraints). It's an exciting time to join Google Cloud’s Go-To-Market team, leading the AI revolution for businesses worldwide. You’ll excel by leveraging Google's brand credibility—a legacy built on inventing foundational technologies and proven at scale. We’ll provide you with the world's most advanced AI portfolio, including frontier Gemini models, and the complete Vertex AI platform, helping you to solve business problems. We’re a collaborative culture providing direct access to DeepMind's engineering and research minds, empowering you to solve customer challenges. Join us to be the catalyst for our mission, drive customer success, and define the new cloud era—the market is yours. **Responsibilities** * Partner with Account teams and practice Customer Engineer (CEs) during technical evaluation phases to assess project feasibility, shape proposals for long-term adoption, and validate FDE engagement requests. * Lead upfront technical design for enterprise-grade AI solutions, ensuring seamless and secure integration of models, agents, and connectors into existing customer data pipelines, identity providers, and compliance boundaries. * Dive into code-level context to diagnose and resolve complex customer implementation issues, identify core product bugs, and test workarounds to clear execution roadblocks. * Serve as the definitive liaison to core Product and Engineering teams, troubleshooting systemic deployment blockers and translate real-world field feedback into actionable feature requests. * Steer implementation strategy through technical authority and architectural foresight while owning the technical reality of delivery alongside customer-facing teams. Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form .",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4493868791",
-   "title": "士林｜AI｜Software Engineer",
-   "company": "Inventec",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4505870457",
-   "title": "DATA SOLUTIONS ASSOCIATE MANAGER",
-   "company": "JTI",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "nan",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506239106",
-   "title": "Senior Software Infrastructure Engineer – AI Agents & LLM Infrastructure",
-   "company": "Footprint-AI",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "**Company Description** Footprint-AI builds secure, efficient, and scalable infrastructure for enterprise AI. Our technology enables organizations to deploy, execute, and govern AI agents and large language models across on-premises, cloud, and hybrid environments. We develop infrastructure across three core areas: secure agent execution environments, agent orchestration and runtime systems, and high-performance LLM inference. By combining open-source technologies with our proprietary optimization and security technologies, we help enterprises adopt AI while maintaining control over their data, infrastructure, and operational risks. Our customers span financial services, manufacturing, and other industries where security, reliability, and performance are critical. **Role Description** We are looking for a Senior Software Infrastructure Engineer to design and build the underlying infrastructure that powers enterprise AI agents and large language models. You will work at the intersection of distributed systems, operating systems, container security, GPU computing, and AI infrastructure. Rather than simply operating existing infrastructure, you will develop core platform components that enable AI agents to execute securely, interact with enterprise systems, and run efficiently at scale. **Key Responsibilities** Agent Sandbox & Secure Execution * Design and implement isolated execution environments for autonomous AI agents. * Develop sandbox lifecycle management, resource isolation, network controls, and filesystem access policies. * Build runtime security and observability capabilities using technologies such as Linux namespaces, cgroups, seccomp, and eBPF. * Develop secure, multi-tenant execution infrastructure for enterprise and on-premises deployments. Agent Harness & Runtime Infrastructure * Design and develop runtime infrastructure that supports autonomous AI agents and coding agents. * Build agent execution lifecycle management, tool integrations, session management, and workflow orchestration. * Integrate agent runtimes with sandbox environments, MCP servers, enterprise systems, and model endpoints. * Develop mechanisms for permission enforcement, execution tracing, auditability, and human-in-the-loop controls. * Improve the reliability, scalability, and recoverability of long-running agent workloads. LLM Inference Infrastructure * Build and optimize LLM serving infrastructure using frameworks such as vLLM and SGLang. * Optimize inference performance across GPU architectures, focusing on throughput, latency, memory utilization, and resource efficiency. * Explore and implement inference optimization techniques, including continuous batching, prefix caching, KV cache management, quantization, and parallelism. * Develop scalable model serving, scheduling, routing, monitoring, and resource management capabilities. * Support LLM deployments across cloud, hybrid, on-premises, and air-gapped environments. Platform Engineering & Open Source * Design and maintain Kubernetes-native infrastructure for AI workloads. * Develop APIs, infrastructure automation, CI/CD pipelines, and observability systems. * Evaluate emerging open-source technologies and contribute improvements to relevant upstream projects. * Collaborate with AI researchers and software engineers to translate experimental technologies into production-ready infrastructure. Qualifications * Strong software engineering experience in systems programming, infrastructure engineering, backend development, or distributed systems. * Proficiency in one or more programming languages such as Go, Rust, Python, or C/C++. * Solid understanding of Linux internals, process management, networking, and operating system fundamentals. * Hands-on experience with containers, Kubernetes, and cloud-native infrastructure. * Experience designing, debugging, and optimizing distributed or high-performance systems. * Familiarity with infrastructure security, resource isolation, and multi-tenant architectures. * Strong problem-solving skills and the ability to independently investigate complex technical challenges. * Bachelor's degree or higher in Computer Science, Engineering, or a related field, or equivalent practical experience. * Preferred Qualifications Experience in one or more of the following areas: * Container runtimes and isolation technologies, such as containarium, gVisor, Kata Containers, or Firecracker. * Linux security and observability technologies, including eBPF, seccomp, namespaces, and cgroups. * AI agent runtimes, agent harnesses, coding agents, or Model Context Protocol (MCP). * LLM inference engines, such as vLLM, SGLang, or TensorRT-LLM. * GPU computing, CUDA, distributed inference, or GPU performance profiling. * Kubernetes operators, custom schedulers, or distributed resource management. * Open-source software contributions. * Why Join Footprint-AI? * Build core infrastructure for the emerging generation of autonomous AI agents. * Work on challenging engineering problems across runtime security, distributed systems, and GPU computing. * Contribute to the open-source AI infrastructure ecosystem. * Develop technologies that address real-world enterprise security, governance, and performance requirements. * Take ownership of architectural decisions and shape the future of our AI infrastructure products",
-   "keywords": [
-    "AI implementation",
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506290427",
-   "title": "Technology Strategy & Intelligence Analyst _ CTO Office (Taipei)",
-   "company": "Delta Electronics",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-30",
-   "salary": "None-None",
-   "jd": "**Job description:** We are looking for a technology-oriented professional with a strong technical background and experience in analyzing emerging technology trends, technology ecosystems, and their potential business impact. ◎ Identify the high impact opportunity for business growth and plan the technological strategy in the fields of power electronics, emerging computing, optoelectronics, materials, and bioinformatics. ◎ Research industries and market trends, competition, technology trends…etc. ◎ Study and participation in standard developing organizations ◎ Evaluate startups for strategic collaboration. ◎ Analyze, evaluate and synthesize the industry and technology trends by public information and internal database information, interviews with internal and external experts of the enterprise and conduct reports. ◎ Work closely with members of CTO Office and ecosystem to explore, promote and design the roadmap of advanced technologies development in view of Delta’s growth strategy. **Qualifications:** 1. The bachelor's degree is in physics, optoelectronics, electronics/electrical engineering, materials, or bioinformatics related departments, and the master’s degree is preferably in science and technology management, financial management, or business management. 2. At least 1 year of working experience in industry analysis, market research or marketing management. 3. 5+ years of work experience in semiconductor, ICT industry or biomedical industry. 4. Preferably working experience in the Intellectual Property field 5. Strong information organization and analytic skills. 6. Self-motivated and able to work independently and within a team. 7. Open to explore topics with high uncertainty preferred. 8. Proficiency of communications in both Chinese and English.",
+   "jd": "**Job Description** **About the Sales Team** Sales is where our brands meet the real world. This team builds the relationships that bring our products to life, partnering closely with customers across markets, channels and occasions to make sure our brands are part of moments that matter. It’s a dynamic, people-focused environment where curiosity, commercial thinking and strong relationships make the difference. You’ll have the opportunity to grow your network, develop your skills and see the direct impact of your work every day. **About The Role** * Purpose of Role\\*\\* * Drive commercial performance and revenue growth through data-driven analysis, pricing recommendations, business insights and reporting excellence. * The role serves as a key business partner to Commercial, Marketing and Finance teams by transforming complex data into actionable insights, supporting pricing and promotional decisions, and enabling fact-based decision making. * The position is responsible for identifying growth opportunities, monitoring business performance and ensuring high-quality commercial data and reporting standards across the organization. * Accountabilities\\*\\* * Lead commercial analysis across 5 RGM levers through cross functional initiatives and embed into commercial plan/ BPM process. * Conduct pricing assessments and recommend pricing actions based on market dynamics, competitive landscape and business performance. * Evaluate promotional effectiveness and return on investment (ROI) to support future commercial decisions. * Support innovation pricing and business case evaluation. * Identify revenue and margin improvement opportunities through data analysis and business diagnostics. * Facilitate the development of commercial plan to deliver the AOP in line with brand, category and commercial strategy. * Translate data into meaningful commercial insights and deliver actionable insights through regular business reviews. * Support business cases and ad-hoc analytical projects. * Ensure accuracy, consistency and efficiency of commercial reporting. * Partner with Commercial, Marketing and Finance teams. **Experience / Skills Required** * Qualifications and Experience Required\\*\\* * 5-8 years of experience in Revenue Growth Management, Commercial Finance, Business Analytics or Commercial Excellence functions. * Bachelor's degree in Business, Economics, Finance, Statistics, Data Analytics or related disciplines. * MBA or advanced business qualification is advantageous. * FMCG experience preferred. * Strong analytical background with experience handling large and complex datasets. * Demonstrated brilliant execution to high standards. * Deep personal accountability for great performance. * Experience working with and leading a team, whether directly or indirectly. * Experience working cross-functionally with Sales, Marketing and Finance teams. * Fluency in English and written communication skills. **Working with Us** Flexibility is key to our success. Talk to us about what flexibility means to you, so that you’re supported to manage your wellbeing and balance your priorities from day one. We recognise and value performance, offering our people a highly competitive Rewards and Benefits package including: Our purpose is crafting iconic drinks chosen for life’s moments. And it’s our people, with their different experiences, perspectives and talents, who make that possible. We value diversity in its broadest sense and want everyone to feel they can belong, contribute and strive for their personal best. You’ll work alongside people with different backgrounds, experiences and perspectives — challenging, supporting and learning from one another as one outstanding team. Together, we’re constantly learning and improving, combining the strength of our people, capabilities and iconic brands to raise the bar, grow and win. Wherever you join us, you’ll have the opportunity to contribute, make an impact and play your part in making life’s moments mean a little more. Ready to bring your best? This could be your opportunity. *If you require a reasonable adjustment, please ensure that you capture this information when you submit your application.* ***Recruitment Scam Warning*** *Protecting candidates is very important to us. All communications regarding your application will come from an email address ending in @diageo.com. In our recruitment process, we'll never ask for money.* **Worker Type** Regular **Primary Location:** Taipei **Additional Locations :** **Job Posting Start Date** 2026-12-30",
    "keywords": [
     "策略規劃"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4506280773",
-   "title": "Assistant Brand Manager, Adult Nutrition",
-   "company": "Nestlé",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-30",
+   "url": "https://www.linkedin.com/jobs/view/4506599385",
+   "title": "AI 工程師 / 架構師 / 專案經理",
+   "company": "凱基證券 KGI SECURITIES",
+   "location": "Taipei City, Taipei City, Taiwan",
+   "datePosted": "2026-12-31",
    "salary": "None-None",
    "jd": "nan",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4507347471",
-   "title": "International Marketing Specialist (Nutraceuticals)",
-   "company": "Bora Pharmaceuticals",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-30",
-   "salary": "None-None",
-   "jd": "**Job Summary** Responsible for developing and executing marketing strategies across designated international markets, driving global market expansion and business development for branded functional ingredients. Through market intelligence, digital marketing, localized content, international trade shows, and channel partnerships, this role aims to enhance global brand visibility, generate qualified business leads, and support international sales growth. The position also works closely with Sales, R&D, and New Product Development (NPD) teams to translate market insights into commercially viable ingredient innovations, new product concepts, and marketing strategies. **Key Responsibilities** * Market Research & Trend Analysis: Conduct market research on global dietary supplements and functional ingredients, analyzing industry trends, competitive landscapes, and market demands. Prepare regular market intelligence reports to support business strategies and new product development decisions. * International Marketing Planning & Execution: Develop localized marketing strategies based on regional market characteristics and customer needs. Plan and execute online and offline marketing initiatives, including digital marketing, social media, international trade shows, and brand collaborations. * Channel & Partner Marketing: Collaborate with international sales teams, distributors, and channel partners to support joint marketing initiatives, product launches, and market expansion. Coordinate applications for international industry awards and government funding programs. * Marketing Performance & Optimization: Monitor marketing campaign performance, lead generation, and conversion rates. Prepare regular performance reports and leverage data-driven insights to optimize marketing strategies and resource allocation. * Content Marketing: Manage and maintain corporate website content. Develop ingredient brochures, presentation slides, and trade show materials. Create EDMs and marketing content, translating scientific research and product benefits into compelling, commercially relevant messages. * Ingredient Branding & Trademark Management: Support ingredient brand positioning, naming, and identity development. Coordinate domestic and international trademark applications, registration tracking, and renewals to ensure effective brand asset management. * Cross-functional Collaboration & Project Management: Work closely with international Sales, R&D, * Regulatory Affairs (RA), and NPD teams to align market needs with product innovation. Coordinate internal and external resources to support new ingredient development, product positioning, and international marketing initiatives. **Requirement:** * Bachelor's degree or above in Marketing, Business Administration, Food Science, Nutrition, Biotechnology, or a related field. * 2–3+ years of experience in B2B, international, product, or digital marketing. Experience in dietary supplements, functional ingredients, biotech, or the food industry is a plus. * Strong English skills in listening, speaking, reading, and writing; able to independently write English marketing copy and communicate with overseas partners. * Hands-on experience with B2B digital marketing, including LinkedIn, eDM, SEO, website content management, and marketing performance analysis. * Skilled in marketing planning, product positioning, and creating presentations and marketing materials; able to turn technical and research data into market-oriented content. * Experience planning and executing overseas trade shows and industry events is a plus. * Strong cross-functional communication, project management, and problem-solving skills; able to work independently and track progress.",
-   "keywords": [
-    "策略規劃"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4507320858",
-   "title": "(Sr.) Digital Twin Engineer - (3D/Omniverse/Computer Vision))",
-   "company": "Cooler Master Talents",
-   "location": "Taipei City, Taiwan",
-   "datePosted": "2026-12-30",
-   "salary": "None-None",
-   "jd": "**【 About the Role 】** 在 Cooler Master，我們正在重新定義軟硬體整合與智慧製造的未來！作為數位孿生工程師，你將站在 NVIDIA Omniverse 平台與 Physical AI（物理 AI）的最前線，將前沿的 3D 視覺化技術、LLM Agent 與具身智能（Robotics / Isaac Sim）深度融合。你將與頂尖的跨領域團隊並肩作戰，構建從物理世界到虛擬場景、從高真度模擬到 AI 決策的完整工業數位孿生生態系。 **【Why Join Us? 】** * **前沿技術落地：** 全面導入 NVIDIA Omniverse、USD 核心架構與 Isaac Sim，打造次世代 AI 智慧工廠，並實現研發/生產自動化模擬。 * **資產數位化、Physical AI & 合成資料應用：** 透過 2D/3D 合成資料生成（Synthetic Data Generation）與機器人模擬，解決真實世界數據稀缺問題，推動生成式 AI 與具身智能真實落地。 * **跨領域技術樞紐：** 連結工業設計（CAD/BIM）、電腦圖學（Graphics）與深度學習（AI/MLOps），成為引領 Cooler Master 資產數位虛擬化的關鍵技術推手。 **【Key Responsibilities 】** 1. **數位孿生生態系建構：** 結合 NVIDIA Omniverse 與 Cooler Master 產品生態，開發從高真度 3D 視覺化到 AI 智慧決策的工業級數位孿生解決方案。 2. **USD 3D 資產 Pipeline 優化：** 將工業級 CAD/BIM 模型精準轉換為高效能 USD (Universal Scene Description) 格式，優化 RTX 渲染效能與物理真實感（PBR）。 3. **程序化與自動化工具開發：** 使用 Python/C++ 開發程序化建模（Procedural Generation）工具與 3D 資產自動佈置腳本，提升大型場景建構效率。 4. **合成資料（Synthetic Data）生成：** 設計並建構 3D 虛擬訓練環境，產生高品質的合成數據，驅動 Computer Vision 與 AI 模型的訓練與驗證。 5. **AI/LLM 與機器人模擬整合：** 研究並導入最新的 NVIDIA SDKs，將 LLM Agent 與 Isaac Sim 整合至虛擬場景，實作智慧機器人與自動化流程之仿真部署。 6. **系統效能與品質導向：** 於「視覺真實度」與「實時執行效能」之間取得最佳平衡，建立技術規範與資產標準化流程。 **【 Basic Qualifications 】** * **工作經驗： 3** 年以上相關電腦視覺開發經驗，具備電腦圖學、物理模擬或 AI 工程原理基礎知識。 * **核心程式語言：** 精通 **Python** （Omniverse 核心開發語言），具備 **C++** 開發經驗者佳。 * **熟悉 Digital Twin 與 USD 架構：** 具備Digital Twin專案實務經驗(不限NVIDIA Omniverse/Metropolis)及 USD (Universal Scene Description) 架構。 * **3D 工具與渲染技術：** 熟悉工業 CAD/BIM 軟體（如 SolidWorks、Revit） **或** 3D 創作軟體（如 Blender、Maya、3ds Max）。理解 PBR 材質、光照、UV 展開及法線貼圖等視覺與圖學原理。 * **軟實力與語言：** 具備良好的技術 **中英文** 閱讀與溝通能力，能順暢閱讀國外原廠 API 文件，並具備跨團隊（客戶、美術專家、AI 研發團隊）溝通協調與問題解決能力。 **【 Preferred Qualifications 】** 1. 具備智慧工廠、工業自動化或智慧製造相關產業背景。具備NVIDIA Omniverse相關專案落地經驗者優先錄取。 2. 熟悉工業模擬與工程分析工具（如 CAE、CFD、FEA 等）。 3. 具備 Computer Vision、PyTorch、MLOps 或深度學習專案實作經驗者優先安排面試。 -- **【 About the Role 】** At Cooler Master, we are reimagining the future of hardware-software integration and smart manufacturing. As a Senior Digital Twin Engineer, you will stand at the forefront of NVIDIA Omniverse and Physical AI, seamlessly blending high-fidelity 3D visualization, LLM Agents, and robotics simulation (Isaac Sim). You will collaborate with cross-functional teams to build an end-to-end industrial digital twin ecosystem—bridging physical reality and virtual simulation to power next-generation AI-driven decision systems. **【 Why Join Cooler Master? 】** * **Cutting-Edge Tech Stack:** Deeply leverage NVIDIA Omniverse, USD architecture, and Isaac Sim to shape next-generation smart factory simulations. * **Real-World Physical AI Impact:** Harness 2D/3D Synthetic Data generation and robotics simulation to overcome real-world data scarcity and deploy embodied AI solutions. * **Cross-Disciplinary Innovation:** Bridge industrial CAD/BIM engineering, computer graphics, and generative AI/MLOps into scalable, enterprise-grade applications. **【 Key Responsibilities 】** 1. **Digital Twin Ecosystem Architecture:** Integrate NVIDIA Omniverse with Cooler Master's product portfolio to deliver end-to-end industrial digital twin solutions—from 3D visualization to AI-driven decision engines. 2. **USD & 3D Pipeline Optimization:** Transform industrial CAD/BIM assets into optimized Universal Scene Description (USD) formats, ensuring maximum real-time physics fidelity and RTX photorealistic rendering. 3. **Procedural Generation & Automation:** Develop Python/C++ scripts and procedural generation engines to automate 3D scene creation and asset layouts. 4. **Synthetic Data Generation (SDG):** Design 3D simulation environments to generate high-quality synthetic datasets for training and validating Computer Vision and AI models. 5. **AI/LLM & Isaac Sim Integration:** Implement the latest NVIDIA SDKs to integrate LLM Agents and robotics simulation (Isaac Sim) into virtual environments for AI model deployment and validation. 6. **Performance & Quality Standards:** Drive resource assessment and technical trade-offs between rendering fidelity and system performance, establishing unified production guidelines. **【 Qualifications 】** * **Experience:** **3+** years of relevant computer vision engineering experience with a solid grasp of computer graphics, physical simulation, or foundational AI engineering principles. * **Programming Languages:** Proficient in **Python** (primary language for Omniverse); C++ experience is strongly preferred. * **3D & Digital Twin experience:** Hands-on experience with Digital Twin projects (Not necessarily with the NVIDIA Omniverse platform) and the core USD (Universal Scene Description) framework. * **Software & Rendering Skills:** * Proficiency in CAD/BIM software (SolidWorks, Revit) **or** 3D DCC tools (Blender, Maya, 3ds Max). * Solid understanding of PBR texturing, lighting, UV unwrapping, and normal mapping principles. * **Soft Skills & Language:** Working knowledge of technical **Chinese/English** capability to read API documentation and technical specifications; strong problem-solving skills and cross-functional communication abilities (engaging with domain experts, artists, and AI R&D teams). **【 Preferred Qualifications 】** 1. Background in Smart Factory, Industrial Automation, or Advanced Manufacturing. Actual NVIDIA Omniverse platform experience with manufacturing site implementation is highly preferred. 2. Experience with engineering simulation tools (e.g., CAE, CFD, FEA). 3. Hands-on experience with computer vision, PyTorch, MLOps, or Deep Learning pipelines.",
-   "keywords": [
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4494802780",
-   "title": "桃園｜AI Server｜伺服器先進製程系統(自動化)開發高級專員/研發副理/技術副理",
-   "company": "Inventec",
-   "location": "Taoyuan District, Taoyuan City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "* 大學、研究所理工相關科系畢業。 * 智能系統、自動化系統或光學自動化系統共經驗5年以上。 * 本工作內容包含在製造伺服器製程上設計新自動化系統架構的評估、設計、開發監督、視覺應用設計或有3D機構review等。 * 對於開發自動化系統規格評估、流程設計、測試計畫、分析、監控專案並偶爾能支持驗證活動、佈署系統活動有興趣者。 * 英文成績多益650分以上。 * 有紀律、邏輯清晰、善於團隊溝通。 * 能配合國外出差，時間1個月內。",
-   "keywords": [
-    "AI導入"
-   ]
-  },
-  {
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4493867830",
-   "title": "士林｜AI軟體工程師",
-   "company": "Inventec",
-   "location": "Taipei, Taipei City, Taiwan",
-   "datePosted": "2026-12-29",
-   "salary": "None-None",
-   "jd": "我們正在尋找對人工智慧充滿熱情並渴望在快速發展的技術領域中發揮影響力的AI軟體工程師。加入我們的團隊，您將有機會參與前沿技術的研發和應用，推動公司的技術創新與進步。 工作內容： * 參與並追蹤最新的AI技術，提出改進方案，持續導入新AI技術，提升系統和應用場景 * 跨部門團隊合作，了解需求並轉化為AI解決方案 * 參與AI平台的建置和維護 * 參與AI應用的開發，開發符合需求的軟體功能",
    "keywords": [
     "AI導入"
    ]
