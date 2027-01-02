@@ -1,8 +1,8 @@
 {
- "merged_at": "2027-01-01T07:36:35Z",
+ "merged_at": "2027-01-02T07:05:49Z",
  "per_source": {
   "cake_new.json": {
-   "scanned_at": "2027-01-01T07:29:18.609Z",
+   "scanned_at": "2027-01-02T06:58:12.597Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
@@ -89,14 +89,14 @@
    }
   },
   "104_new.json": {
-   "scanned_at": "2027-01-01T07:30:58Z",
+   "scanned_at": "2027-01-02T06:59:54Z",
    "total_listed": 0,
    "new_count": 0,
    "group_stats": {
-    "策略規劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
-    "經營企劃": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "策略規劃": "BLOCKED: HTTP 200, content-type=text/html",
+    "經營企劃": "BLOCKED: HTTP 200, content-type=text/html",
     "營運管理": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
-    "數位轉型": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
+    "數位轉型": "BLOCKED: HTTP 200, content-type=text/html",
     "AI導入": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
     "策略幕僚": "BLOCKED: HTTP 403, content-type=text/html; charset=UTF-8",
@@ -104,26 +104,26 @@
    }
   },
   "jobspy_new.json": {
-   "scanned_at": "2027-01-01T07:36:34Z",
-   "total_listed": 56,
-   "new_count": 3,
+   "scanned_at": "2027-01-02T07:05:48Z",
+   "total_listed": 69,
+   "new_count": 12,
    "group_stats": {
     "linkedin:business operations": 10,
     "indeed:business operations": 0,
     "linkedin:chief of staff": 10,
     "indeed:chief of staff": 0,
-    "linkedin:strategy and operations": 10,
+    "linkedin:strategy and operations": 25,
     "indeed:strategy and operations": 0,
-    "linkedin:digital transformation": 25,
+    "linkedin:digital transformation": 10,
     "indeed:digital transformation": 8,
-    "linkedin:AI implementation": 10,
-    "indeed:AI implementation": 8,
+    "linkedin:AI implementation": 20,
+    "indeed:AI implementation": 6,
     "linkedin:經營企劃": 0,
     "indeed:經營企劃": 4,
-    "linkedin:策略規劃": 10,
-    "indeed:策略規劃": 7,
-    "linkedin:AI導入": 20,
-    "indeed:AI導入": 2
+    "linkedin:策略規劃": 25,
+    "indeed:策略規劃": 6,
+    "linkedin:AI導入": 0,
+    "indeed:AI導入": 4
    }
   }
  },
@@ -132,48 +132,162 @@
   "cake_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺",
   "104_new.json: total_listed=0，橫跨全部 8 組關鍵字 — 極可能是被封鎖或解析失敗，不是真的零筆新職缺"
  ],
- "new_count": 3,
+ "new_count": 12,
  "new_jobs": [
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4507581777",
-   "title": "AWS & AI Solution Architect (Presales)",
-   "company": "Michael Page",
-   "location": "Taipei, Taipei City, Taiwan",
+   "url": "https://www.linkedin.com/jobs/view/4507556216",
+   "title": "生產管理副總 / Vice President of Manufacturing Operations (台灣地區)",
+   "company": "LeanTeq 濂達科技",
+   "location": "Taoyuan City, Taiwan",
    "datePosted": "2026-12-31",
    "salary": "None-None",
-   "jd": "* Lead enterprise-scale AWS and GenAI transformation initiatives. * Influence technical strategy and work directly with clients. **About Our Client** Our client is a technology consulting and cloud solutions provider specializing in enterprise cloud transformation and AI adoption. The company partners with organizations across financial services, e-commerce, and manufacturing, helping businesses modernize their technology infrastructure and implement practical AI solutions. **Job Description** * Enterprise Technical Advisory: Act as a trusted technology advisor to senior executives, IT leaders, and business stakeholders, guiding strategic cloud and AI initiatives. * Solution Architecture: Lead the design of scalable AWS and GenAI solutions, from initial discovery and proof of concept (PoC) through production deployment. * Stakeholder Management: Navigate complex enterprise environments, align competing priorities, and facilitate technical decision-making. * Cloud Security & Compliance: Develop architectures that address enterprise requirements for data privacy, security, governance, and regulatory compliance. * Technical Consulting: Translate business challenges into actionable technical strategies and communicate architectural recommendations effectively. * Cross-functional Collaboration: Partner with engineering, delivery, and commercial teams to ensure successful solution implementation. * Technology Innovation: Evaluate emerging AWS and GenAI technologies and develop reusable architectural frameworks and best practices. **The Successful Applicant** **A Successful 'Ai Solution Architect' Should Have** * Strong experience in Solutions Architecture, Cloud Architecture, or Technical Consulting, preferably within enterprise environments. * Solid understanding of AWS cloud services or other cloud, architecture design, and cloud-native technologies. * Practical knowledge of Generative AI, enterprise AI applications, and AI solution deployment. * Proven ability to translate complex business requirements into secure, scalable technical solutions. * Experience engaging with senior executives, IT leadership, and cross-functional stakeholders. * Familiarity with enterprise security, compliance, data privacy, and governance requirements. * Strong communication, presentation, and stakeholder-influencing skills. * Ability to operate effectively in ambiguous, fast-changing environments. * A consultative mindset with the ability to balance technical feasibility, business priorities, and long-term client relationships. **What's On Offer** * Opportunity to lead high-impact enterprise cloud and Generative AI initiatives. * Direct exposure to senior business and technology leaders. * Involvement in end-to-end solution architecture, from strategic planning to production implementation. * Opportunities to deepen expertise in AWS, enterprise AI, and cloud transformation. * A collaborative environment combining technical innovation with strategic consulting. If you have the relevant solution architecture capability, please apply. **Quote job ref: JN-122026-7171426**",
+   "jd": "**We’re Hiring｜Vice President of Manufacturing Operations** Join us as a Vice President of Manufacturing Operations and play a pivotal role in shaping the future of our manufacturing organization. As a member of the executive leadership team, you will lead end-to-end manufacturing operations, including Production, Quality Assurance, Laboratory, Warehouse, and Logistics functions, overseeing an organization of more than 650 employees. This role goes beyond operational management. We are looking for a strategic and transformational leader who can drive Operational Excellence, Quality Leadership, Organizational Capability, and Sustainable Growth while partnering closely with senior executives to deliver long-term business success and strengthen our global competitiveness. **About the Role** This role is responsible for leading the company's end-to-end manufacturing operations, including Production, Laboratory, Warehouse & Logistics, and Quality Assurance functions, overseeing an organization of more than 650 employees. As a key strategic leader, you will drive operational excellence, quality leadership, organizational effectiveness, and sustainable growth. Beyond ensuring stable day-to-day manufacturing performance, you will play a critical role in shaping long-term operational strategy, optimizing productivity, strengthening quality competitiveness, developing leadership talent, and supporting the company's continued business expansion. **Key Responsibilities** **1. Manufacturing Strategy & Operations Management** * Develop mid-to-long-term manufacturing strategies and annual operational objectives aligned with corporate goals and market demands. * Establish and drive operational performance metrics to ensure organizational effectiveness and achievement of business targets. * Lead cross-site resource planning and optimization, including workforce, equipment, production capacity, and operational investments. * Participate in annual business planning, budgeting, strategic initiatives, and key management decision-making processes. **2. Production Management & Laboratory Capacity Planning** * Oversee overall manufacturing operations to ensure production capacity, product quality, laboratory testing capabilities, and on-time delivery performance meet business objectives. * Develop capacity expansion plans, capital investment strategies, laboratory capability enhancement programs, and resource allocation plans to support future business growth. * Drive Lean Manufacturing, Six Sigma, and continuous improvement initiatives while integrating laboratory analysis and process improvement activities to enhance productivity, process stability, and cost efficiency. * Establish risk management and early-warning mechanisms to minimize production disruptions and operational risks **.** **3. Quality Management & Customer Satisfaction** * Define and implement quality strategies that promote a culture of quality excellence and continuous improvement. * Lead customer audits, quality issue resolution, corrective action programs, and quality improvement projects to enhance customer satisfaction. * Ensure compliance with ISO, RBA, and other applicable industry quality standards and regulatory requirements. * Optimize the cost of quality through reductions in defect rates, customer complaints, and quality-related losses. **4. Warehouse & Supply Chain Operations** * Oversee warehouse operations, including the receiving, storage, inventory control, and distribution of critical materials and components. * Develop and implement effective inventory management strategies to improve inventory accuracy and turnover. * Enhance warehouse efficiency and logistics processes to improve operational productivity and reduce costs. * Coordinate cross-functional collaboration among manufacturing, logistics, and procurement teams to maximize supply chain effectiveness. **5. Leadership & Talent Development** * Lead and inspire a manufacturing organization of more than 650 employees while fostering a high-performance culture. * Develop succession planning programs and talent pipeline strategies to ensure sustainable organizational growth. * Strengthen leadership, management, and problem-solving capabilities among middle and senior management teams. * Drive organizational transformation and digitalization initiatives to improve operational effectiveness and future competitiveness. **Qualifications** * 15+ years of manufacturing operations experience, including leadership of large-scale manufacturing organizations. * Proven track record managing 500+ employee operations. * Experience as a Plant Manager, Operations Director, VP Manufacturing, or equivalent. * Strong background in Lean Manufacturing, Operational Excellence, and Continuous Improvement. * Exceptional leadership, strategic thinking, and business decision-making skills. * Bachelor's degree or above in Engineering, Industrial Engineering, Business Administration, or related disciplines. * Experience managing highly complex organizations and navigating periods of rapid organizational growth.",
    "keywords": [
-    "digital transformation"
+    "strategy and operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4507576981",
-   "title": "AI Solutions Engineer, Enterprise AI Platform",
-   "company": "Appier",
+   "url": "https://www.linkedin.com/jobs/view/4507815600",
+   "title": "Medical Excellence Lead, Hong Kong and Taiwan",
+   "company": "Sanofi",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-31",
    "salary": "None-None",
-   "jd": "**About Appier** Appier (TSE: 4180) is an AI-native Agentic AI as a Service (AaaS) company that empowers businesses to create value through cutting-edge AdTech and MarTech solutions. Founded in 2012 with the vision of \"Making AI Easy by Making Software Intelligent,\" Appier helps businesses turn AI into ROI through its Ad Cloud, Personalization Cloud, and Data Cloud—each powered by Agentic AI that enables autonomous, adaptive, and real-time decision-making. Today, Appier operates 17 offices across APAC, the US, and EMEA, and is listed on the Tokyo Stock Exchange. Learn more at www.appier.com. **About The Role** As an AI Solutions Engineer on our enterprise AI platform team, you will help semiconductor, electronics, and hardware manufacturing companies put AI to work. You will interview the people who do the work, break down what they need, and guide them through implementing our platform until it is part of their daily operations. Your industry experience is the most important thing you will bring. You know how these companies run, what a problem really costs them, and which ideas will hold up in practice. Our software engineers will work alongside you on the technical build. This role focuses on making AI work for customers, rather than on selling it. Seniority and title are determined by job-related skills, experience, and evaluation following the interview. This position is based in Taipei, Taiwan. **Responsibilities** * Lead interviews and on-site sessions with people at every level, from the production floor and R&D to IT and executives, to learn how work gets done today and where it gets stuck. * Break down broad goals such as \"we want to use AI\" into specific use cases with requirements, priorities, and success criteria the customer agrees to. * Judge where AI is worth applying, based on business value and on the customer's data, processes, security rules, and people, and advise against it where it is not. * Lead the implementation of our platform with customers from pilot to production, working with our software engineers on integration and technical delivery. * Redesign workflows with customer teams, and support them with training and hands-on guidance until they can run the new way of working on their own. * Measure results against the agreed success criteria, and present them to working teams and executives in business terms. * Manage expectations, scope, and risks across the customer's business, IT, and security teams and their systems integrators. * Bring industry insight back to our product and engineering teams, and turn what works into reusable playbooks and templates. **About You** **Minimum qualifications** * 5+ years of experience working in or directly with semiconductor, electronics, or hardware manufacturing companies. * Deep knowledge of at least one area of how these companies work, such as process or yield engineering, manufacturing operations, quality, supply chain, product R&D, software or firmware development, or IT. * Understanding of how decisions get made in these companies, including how departments work together, what confidentiality rules require, and why new tools succeed or fail. * Experience leading or playing a key role in AI adoption, smart manufacturing, or digital transformation projects, from first proposal to daily use; work inside your own company counts equally, such as an internal AI lab rolling out tools to other teams. * Strong discovery skills, including leading interviews, noticing what is left unsaid, and turning unclear requests into priorities tied to cost, time, quality, or revenue. * Ability to build trust with stakeholders from engineers to senior executives, handle disagreement well, and explain complex topics at the level each audience needs. * Engineering sense, including following how systems and data fit together and judging feasibility with engineers; software development experience is not required. * Regular use of AI tools in your own work (e.g. ChatGPT, Claude, Gemini), and a practical sense of what they do well and where they fail. * Fluency in Mandarin and professional working proficiency in English. * Willingness to travel and work on-site with customers regularly. **Preferred Qualifications** * Experience in a customer-facing role, such as field application engineering, technical consulting, or program management. * Experience across more than one function or company in the hardware supply chain. * Familiarity with enterprise and factory systems (e.g. ERP, PLM, MES) or on-premise deployments. * Hands-on technical skills (e.g. Python, SQL, APIs), or experience building AI agents or workflows. * Japanese or Korean language skills. **Why join us** * Move into AI without starting over. You will work side by side with the engineers and product managers who build the platform, and you do not need a software background. * Join early and shape the work. You will help define how we work with customers in this industry, and what you learn will influence the product. * Perks and benefits. We offer health insurance for all employees, an office in the central business district, your choice of Mac or Windows, a well-stocked pantry, and frequent team gatherings. **How To Apply** Along with your CV, please include a short description of a time you changed how a team or company worked, what made it difficult, and what your role was.",
+   "jd": "**About The Job** We are an innovative global healthcare company with a focus on immunology that extends to innovation in diabetes and transplant medicine. Across different countries, our talented teams are determined to deliver a best-in-class customer experience using the best of digital, artificial intelligence and personal know-how. With a focus on immunology that extends to innovation in diabetes and transplant medicines, we pursue Progress to make a real impact on millions of patients around the world The Medical Excellence Lead for Hong Kong Taiwan is a strategic leadership role responsible for driving medical operation excellence, enhancing patient solutions, and establishing best-in-class medical practices across TWHK markets. This position serves as the operational backbone of medical affairs, ensuring seamless execution of medical strategies while fostering innovation and continuous improvement in patient-centered healthcare delivery. **Main Responsibilities** **Medical Operations Excellence** * Establish operational frameworks for medical activities including medical information, scientific communications, advisory boards, and investigator-initiated studies to drive consistent excellence across therapeutic areas * Lead cross-functional medical project management, implementing governance structures that ensure strategic prioritization, resource optimization, and timely delivery of medical initiatives * Drive standardization of medical processes and procedures across Taiwan and Hong Kong, establishing best practices that enhance efficiency, compliance, and quality outcomes * Oversee medical budget planning and resource allocation, ensuring optimal utilization of resources to maximize medical impact **Medical Excellence & Scientific Leadership** * Champion medical excellence initiatives that elevate scientific rigor, evidence generation, and thought leadership positioning across the TWHK medical organization * Establish frameworks for local evidence generation including real-world evidence studies, investigator-sponsored research, and publication strategies that support medical objectives Lead medical capability building programs to enhance team competencies in scientific communication, medical writing, data analysis, and stakeholder engagement * Drive medical innovation and digital transformation initiatives that modernize medical operations, enhance HCP engagement, and improve patient outcomes * Implement quality assurance systems for medical activities, ensuring compliance with regulatory requirements, industry codes, and internal standards **Patient Solutions & Access** * Manage, monitor and track the quality of patient support and assistance programs * Support the establishment of medical education frameworks that enhance healthcare provider knowledge and improve patient care standards * Develop and oversee comprehensive patient support program (PSP) strategy addressing patient access barriers, affordability concerns, and treatment adherence across therapeutic areas * Support patient assistance program (PAP) operations, ensuring eligible patients receive financial or co-payment support to access Sanofi therapies * Establish patient support frameworks including patient education programs, treatment support services, and patient advocacy initiatives * Collaborate with market access and commercial teams to develop integrated patient support strategies that enhance patient outcomes * Ensure regulatory compliance of all patient support programs in accordance with Taiwan and Hong Kong regulations, industry codes, and Sanofi policies * Drive patient insights generation to inform program design, identify unmet support needs, and optimize patient journey experiences * Build partnerships with patient organizations, NGOs, and healthcare providers to enhance patient support program reach and effectiveness **Stakeholder Engagement & Leadership** * Serve as medical liaison with Global Medical Operations, Regional Medical Hub, and cross-functional teams to ensure strategic alignment and knowledge sharing * Lead medical compliance governance ensuring all medical activities adhere to ethical standards, regulatory requirements, and industry best practices **Team Leadership & Development** * Establish team performance expectations and accountability frameworks aligned with regional medical objectives * Foster a culture of excellence, innovation, and patient-centricity within the medical team * Lead team development initiatives including training programs, capability building, and cross-functional collaboration **Performance Management & Measurement** Establish KPIs and measurement frameworks for medical operations, tracking performance against strategic objectives and driving accountability * Implement continuous improvement processes based on performance data, stakeholder feedback, and industry benchmarks * Monitor team productivity and deliverable quality, ensuring consistent excellence across all medical functions **Ethics and Compliance** * At all times ensure consistency with voluntary and compulsory codes of conduct, appropriate legislation and compliance with internal SOPs. * Promote awareness, understanding and alignment of activities to our compliance standards. * Coordinate the development and review of medical affairs SOPs and guidelines as appropriate * Ensure the Sanofi business is conducted fully meeting ethics and compliance requirements. * Perform other duties as assigned by the Supervisor. * Sanofi employee must understand of own roles and responsibilities in avoiding health risk (Health), preventing accidents (Safety) and environment protection (Environment). Involved in any such activities must comply with HSE policy. **About You** **Education** * Medical, Pharmacy, or PhD Degree **Experience & Knowledge** * At least 5 years professional experience in the pharmaceutical or biotech industry, demonstrated experience in medical operations, project management, medical excellence or patient programs management. * 1-3 years in leadership roles with demonstrated experience in medical operations, project management, or medical excellence * Strong project management skills with experience in cross-functional team leadership * Deep understanding of regulatory environments in Taiwan and Hong Kong, particularly regarding patient support programs * People leadership and team development capabilities * Fluent Mandarin is required **Core Competencies/Skills** * Excellent stakeholder management and relationship-building capabilities with diverse audiences * Data-driven decision making with strong analytical and problem-solving skills * Change management expertise with ability to drive transformation initiatives * Strong written communication for reports, strategies, and documentation * Patient support program management and operations Budget management and financial planning capabilities * Regulatory and compliance expertise in Taiwan and Hong Kong markets, including patient support program regulations * Performance management and talent development systems *Why choose us?* * Bring the miracles of science to life alongside a supportive, future-focused team. * Discover endless opportunities to grow your talent and drive your career, whether it’s through a promotion or lateral move, at home or internationally. * Enjoy a thoughtful, well-crafted rewards package that recognizes your contribution and amplifies your impact. * Take good care of yourself and your family, with a wide range of health and wellbeing benefits including health insurance, out-patient benefits along with a range of family friendly policies such as maternity, paternity, and solo parent leaves to name a few. **Pursue** *Progress* . **Discover** *Extraordinary* . Progress doesn’t happen without people – people from different backgrounds, in different locations, doing different roles, all united by one thing: a desire to make miracles happen. You can be one of those people. Chasing chan",
    "keywords": [
-    "digital transformation",
-    "AI implementation",
-    "AI導入"
+    "strategy and operations"
    ]
   },
   {
    "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4507592233",
-   "title": "AI Solutions Engineer, AI Platform for Hardware Industry",
-   "company": "Appier",
+   "url": "https://www.linkedin.com/jobs/view/4500669134",
+   "title": "NPI Materials Program Manager",
+   "company": "Lenovo",
    "location": "Taipei, Taipei City, Taiwan",
    "datePosted": "2026-12-31",
    "salary": "None-None",
-   "jd": "**AI Solutions Engineer, Enterprise AI Platform** **About Appier** Appier (TSE: 4180) is an AI-native Agentic AI as a Service (AaaS) company that empowers businesses to create value through cutting-edge AdTech and MarTech solutions. Founded in 2012 with the vision of \"Making AI Easy by Making Software Intelligent,\" Appier helps businesses turn AI into ROI through its Ad Cloud, Personalization Cloud, and Data Cloud—each powered by Agentic AI that enables autonomous, adaptive, and real-time decision-making. Today, Appier operates 17 offices across APAC, the US, and EMEA, and is listed on the Tokyo Stock Exchange. Learn more at www.appier.com. **About The Role** As an AI Solutions Engineer on our enterprise AI platform team, you will help semiconductor, electronics, and hardware manufacturing companies put AI to work. You will interview the people who do the work, break down what they need, and guide them through implementing our platform until it is part of their daily operations. Your industry experience is the most important thing you will bring. You know how these companies run, what a problem really costs them, and which ideas will hold up in practice. Our software engineers will work alongside you on the technical build. This role focuses on making AI work for customers, rather than on selling it. Seniority and title are determined by job-related skills, experience, and evaluation following the interview. This position is based in Taipei, Taiwan. **Responsibilities** * Lead interviews and on-site sessions with people at every level, from the production floor and R&D to IT and executives, to learn how work gets done today and where it gets stuck. * Break down broad goals such as \"we want to use AI\" into specific use cases with requirements, priorities, and success criteria the customer agrees to. * Judge where AI is worth applying, based on business value and on the customer's data, processes, security rules, and people, and advise against it where it is not. * Lead the implementation of our platform with customers from pilot to production, working with our software engineers on integration and technical delivery. * Redesign workflows with customer teams, and support them with training and hands-on guidance until they can run the new way of working on their own. * Measure results against the agreed success criteria, and present them to working teams and executives in business terms. * Manage expectations, scope, and risks across the customer's business, IT, and security teams and their systems integrators. * Bring industry insight back to our product and engineering teams, and turn what works into reusable playbooks and templates. **About You** **Minimum qualifications** * 5+ years of experience working in or directly with semiconductor, electronics, or hardware manufacturing companies. * Deep knowledge of at least one area of how these companies work, such as process or yield engineering, manufacturing operations, quality, supply chain, product R&D, software or firmware development, or IT. * Understanding of how decisions get made in these companies, including how departments work together, what confidentiality rules require, and why new tools succeed or fail. * Experience leading or playing a key role in AI adoption, smart manufacturing, or digital transformation projects, from first proposal to daily use; work inside your own company counts equally, such as an internal AI lab rolling out tools to other teams. * Strong discovery skills, including leading interviews, noticing what is left unsaid, and turning unclear requests into priorities tied to cost, time, quality, or revenue. * Ability to build trust with stakeholders from engineers to senior executives, handle disagreement well, and explain complex topics at the level each audience needs. * Engineering sense, including following how systems and data fit together and judging feasibility with engineers; software development experience is not required. * Regular use of AI tools in your own work (e.g. ChatGPT, Claude, Gemini), and a practical sense of what they do well and where they fail. * Fluency in Mandarin and professional working proficiency in English. * Willingness to travel and work on-site with customers regularly. **Preferred Qualifications** * Experience in a customer-facing role, such as field application engineering, technical consulting, or program management. * Experience across more than one function or company in the hardware supply chain. * Familiarity with enterprise and factory systems (e.g. ERP, PLM, MES) or on-premise deployments. * Hands-on technical skills (e.g. Python, SQL, APIs), or experience building AI agents or workflows. * Japanese or Korean language skills. **Why join us** * Move into AI without starting over. You will work side by side with the engineers and product managers who build the platform, and you do not need a software background. * Join early and shape the work. You will help define how we work with customers in this industry, and what you learn will influence the product. * Perks and benefits. We offer health insurance for all employees, an office in the central business district, your choice of Mac or Windows, a well-stocked pantry, and frequent team gatherings. **How To Apply** Along with your CV, please include a short description of a time you changed how a team or company worked, what made it difficult, and what your role was.",
+   "jd": "We are Lenovo. We do what we say. We own what we do. We WOW our customers. Lenovo is a US$83 billion revenue global technology powerhouse, ranked #153 in the Fortune Global 500, and serving millions of customers every day in 180 markets. Focused on a bold vision to deliver Smarter Technology for All, Lenovo has built on its success as the world’s largest PC company with a full-stack portfolio of AI-enabled, AI-ready, and AI-optimized devices (PCs, workstations, smartphones, tablets), infrastructure (server, storage, edge, high performance computing and software defined infrastructure), software, solutions, and services. Lenovo’s continued investment in world-changing innovation is building a more equitable, trustworthy, and smarter future for everyone, everywhere. Lenovo is listed on the Hong Kong stock exchange under Lenovo Group Limited (HKSE: 992) (ADR: LNVGY). This transformation together with Lenovo’s world-changing innovation is building a more inclusive, trustworthy, and smarter future for everyone, everywhere. To find out more visit www.lenovo.com, and read about the latest news via our StoryHub. The NPI Materials Program Manager is responsible for managing the Plan of Record for supply readiness for a given set of platforms. This role works cross-functionally across Development, Procurement, Supply Chain, NPI, and the CSP Business Unit to develop supply strategies to minimize risk and improve cycle time; to run the execution of risk buys and material purchases; and to adjust all parts in (API) dates based on material availability. This role also acts as the primary focal for customer communications (both verbally via meeting presentations and also via reporting) and is the customer’s first escalation point. **Key Responsibilities** * Supply Strategy + Define material assumptions, key activities, and unique requirements or process for new products during the RFP phase. + Partner with Procurement and development to develop a program’s supply chain map, including identifying suppliers, locations, and part lead times. In early phases, use this activity to organize strategy on design choices and risk buy timing. + Define opportunities for taking advanced positions on long-lead time and/or constrained materials ahead of award, or at various later stages depending on program risk and need. + Develop and execute second-source (and Non-China, Non-Taiwan) supplier strategies to minimize schedule risk and meet customer metrics. * Supply Execution + Collect the total demand picture (Development, Customer, Spares/FRU’s, One Time PO’s). + Identify long lead-time parts and execute the risk buy process to procure materials. + Support and coordinate the critical shortage items for Development demand. + Track squared sets commits and work with Procurement GSM teams to align on risk commit all parts in (API) dates. + Communicate material status internally, lead supply escalations, and track key materials milestones. + Track key metrics and hold partner teams accountable for achievement/compliance. + Coordinate and track key parts for Test Infrastructure. * External Communication + Focal for customer communication, acting as the single point of contact for NPI materials for their set of programs. + Responsible for coordinating across all departments to ensure the completion of MRR reports, including Customer volume, ODM volume, and Lenovo lab volume. Responsible for presenting to the customer. **Required Experience** * Experience in a customer-facing role * PMP certification a bonus * 10-15 years of experience in Supply Chain or Planning, preferably in the Technology sector * PCBA Background * Bachelor's Degree in Supply Chain, Engineering, or a related field. * Critical Thinking Problem Solving * Effective Communication Skills * Highly Analytical * Bias for Action * Experience leading Cross-Functional teams/Projects *We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, religion, sexual orientation, gender identity, national origin, status as a veteran, and basis of disability or any federal, state, or local protected class.*",
    "keywords": [
-    "AI implementation",
-    "AI導入"
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507554636",
+   "title": "Global Supply Planning Manager",
+   "company": "GN Group",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-31",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500038452",
+   "title": "ASIC Planning Manager, Amazon Leo",
+   "company": "Amazon",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-31",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4506516178",
+   "title": "Garena - Regional Operations Associate - Delta Force",
+   "company": "Garena",
+   "location": "Taipei–Keelung Metropolitan area",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "strategy and operations"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4505358628",
+   "title": "系統架構師",
+   "company": "博睿股份有限公司 Berry Co., Ltd.",
+   "location": "Taipei City, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "AI implementation"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4466847333",
+   "title": "(Associate) Brand Manager, HCV",
+   "company": "AbbVie",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2027-01-01",
+   "salary": "None-None",
+   "jd": "**Company Description** **About AbbVie** AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com. Follow @abbvie on LinkedIn, Facebook, Instagram, X and YouTube. **Job Description** PRIMARY FUNCTION/OBJECTIVE Lead the comprehension of patient experience insights across the Brand and In Field Team and develop the Patient Journey to focus the Brand Team on the delivery of patient-centric strategies including MCM engagement and customization within AbbVie business code of conduct, policies and all applicable laws and regulations. **Core Job Responsibilities** * Collaborate with Brand Team and In-Field Team members, facilitate cross-stakeholder discussions (with Health Care Professional (HCP) and non HCP stakeholders) and synthesize the insights gained to identify target segments, to determine brand positioning, to drive Close Loop Marketing engagement and customization and to populate Brand Plan Insights Chapter. * Secure input and cross stakeholder viewpoints in order to develop a robust and accurate Patient Journey; propose strategic objectives for the Brand Team review based on Patient Journey findings and challenge and critique Brand Team strategies in order to ensure patient-centricity. * Ensure all functional deliverables are consistent with branding and deliver emotional messages aligned to Brand Story. * Guide the design and implementation of all marketing activities and include innovative marketing tactics, traditional and non-traditional partnerships, multi-channel opportunities and multi- stakeholder initiatives in order to meet strategic brand objectives. * Ensure all in-field materials, strategies and tactics are aligned in order to drive momentum of strategic brand objectives. * Lead the development of marketing inputs to Strategic Brand Plan, consolidate the 1-year tactical Brand Plan and coordinate preparation of the Long Range Plan to drive brand success. * Monitor brand KPIs, manage budget and brand P&L, track ROI measurements for all marketing activities in order to achieve or exceed brand plan objectives. * Support the In-field Team for maximizing the differentiating engagement to win market share * Take accountability and responsibility for Brand Team activities and processes. **Qualifications** * Bachelor’s degree or above * At least 3 years of experience in pharmaceutical sales & marketing * Relevant experience with proven track record of success in marketing within biotech / pharmaceutical industry is a plus * Ability to translate strategies into actionable and realistic marketing actions * Ability to lead, motivate and coordinate cross functional teams * Solid working knowledge of healthcare environment and evolving landscape * Solid knowledge of strategic and tactical marketing principles and techniques including digital knowledge * Solid knowledge on finance principles and processes * English language proficiency verbally and in writing * Primary Care marketing experience, especially in Hepatitis, GI or Meta/ Cardiovascular will be a plus. * Demonstrated sales track record of success within biotech / pharmaceutical industry, especially in Hepatitis, GI or Meta/ Cardiovascular will be a plus. Additional Information AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community. Equal Opportunity Employer/Veterans/Disabled. US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more: https://www.abbvie.com/join-us/reasonable-accommodations.html",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4431719791",
+   "title": "Product Marketing Director",
+   "company": "ABB",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2027-01-01",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4506714053",
+   "title": "Regional Product Manager, DvLED & Projector",
+   "company": "ViewSonic",
+   "location": "New Taipei City, Taiwan",
+   "datePosted": "2026-12-31",
+   "salary": "None-None",
+   "jd": "**\\*Please note that applicants should currently reside in Taiwan, as this position does not provide relocation support.** **What You'll Do:** A regional Product Manager driving DvLED and Projector growth across APAC, combining deep product expertise with strong commercial acumen. Leads the end-to-end product lifecycle, pricing, forecasting, and go-to-market strategy while collaborating with sales teams, channel partners, and business units to expand market presence, enable sales, develop ecosystems, and deliver sustainable revenue growth across diverse APAC markets. **Key Responsibilities:** 1. **Business Ownership** - Drive APAC revenue, profitability, and market share for the DvLED and Projector categories. 2. **Product & Pricing Strategy** - Develop regional product roadmaps for DvLED and Projector. Manage product lifecycles, portfolios, and regional pricing to maximize profitability. Provide regional product requirements to the business development team. 3. **Forecasting & Supply** - Own demand forecasting and collaborate with the supply chain team to ensure product availability. Maintain healthy inventory levels to meet KPIs. 4. **Go-To-Market & Launches** - Lead regional product launches and develop market-specific GTM strategies. 5. **Sales Enablement & Marketing** - Equip Sales and Country Teams with product knowledge, competitive positioning, business insights, and commercial tools. Train sales teams and channel partners, develop sales toolkits, and strengthen channel capability. Partner with Marketing to support product and demand generation programs. 6. **Strategic Project Development** - Drive high-value DvLED and Projector opportunities across key verticals and build SI/consultant ecosystem relationships. 7. **Market Intelligence -** Monitor competitors, track market trends, and deliver data-driven business recommendations. **Required Qualifications** : * Minimum 5 years of experience in Product Management, Product Marketing, Business Development, Commercial Management, or Solution Sales * Background in DvLED or projectors (exposure to both is a strong plus), ProAV, Digital Signage, Display Solutions, or related industries preferred * Experience managing multi-country regional markets, multiple product lines, cross-functional teams, and channel ecosystems * Proven track record of delivering business growth through both complex, large-scale project opportunities and channel/run-rate business * Fluent in English, written and spoken; able to travel within APAC **Preferred Qualifications:** * **Product & Portfolio Management** - End-to-end product lifecycle skills including launch planning, portfolio management, forecast management, and solution marketing. * **Commercial & Financial Acumen** - Pricing strategy, channel pricing structure, promotion and rebate programs, margin optimization, revenue planning, and business case development to drive profitability. * **Strategy & Market Intelligence** - Strategic thinking, competitive analysis across DvLED, projector, and large-format display categories, data analysis, and market intelligence to identify and act on growth opportunities. * **Collaboration & Stakeholder Influence** - Cross-functional teamwork, negotiation, presentation, and channel/partnership development to align and mobilize internal and external stakeholders.",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507348837",
+   "title": "Business Development Director for Medical Device",
+   "company": "Adecco",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "策略規劃"
+   ]
+  },
+  {
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507347956",
+   "title": "Business Development Director for Automotive Industry",
+   "company": "Adecco",
+   "location": "Taipei, Taipei City, Taiwan",
+   "datePosted": "2026-12-30",
+   "salary": "None-None",
+   "jd": "nan",
+   "keywords": [
+    "策略規劃"
    ]
   }
  ]
